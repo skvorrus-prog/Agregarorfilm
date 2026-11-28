@@ -6886,11 +6886,11 @@
     "digital_release_date": "2026-08-03",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    },
    {
     "id": "tt43732886",
@@ -8556,6 +8556,36 @@
  },
  "11-28": {
   "2026": [
+   {
+    "id": "m_82b9579ffffb",
+    "title": "Убийство: Секреты Мейпл-стрит",
+    "original_title": "Murder for Mortgage: Secrets on Maple Street",
+    "year": 2024,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_07be068b3ecf",
+    "title": "Кутюр",
+    "original_title": "Coutures",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt34688195/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.6,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
    {
     "id": "m_0af66bdd5352",
     "title": "Ледяной драйв 2: Возмездие",
