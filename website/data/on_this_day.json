@@ -2,6 +2,21 @@
  "11-27": {
   "2026": [
    {
+    "id": "tt30768979",
+    "title": "ఆదర్శ కుటుంబం హౌస్ నెం: 47 - AK47",
+    "original_title": "ఆదర్శ కుటుంబం హౌస్ నెం: 47 - AK47",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+    "digital_release_date": "2026-11-27",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "m_61a920f390f2",
     "title": "Квазимодо, душа Парижа",
     "original_title": "Quasimodo, l'âme de Paris / The Hunchback, Soul of Paris",
@@ -1394,8 +1409,8 @@
     "imdb_rating": 6.2,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
    }
@@ -8557,6 +8572,21 @@
  "11-29": {
   "2026": [
    {
+    "id": "m_011205233db0",
+    "title": "Сборщик мусора",
+    "original_title": "Kalakal",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt36695282/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.0,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "m_62acb268dce1",
     "title": "Кейт Мосс и Фрейд",
     "original_title": "Moss & Freud",
@@ -8565,7 +8595,7 @@
     "digital_release_date": null,
     "imdb_rating": 5.4,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "REMUX",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
