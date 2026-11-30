@@ -17,6 +17,21 @@
     "has_ru_audio": false
    },
    {
+    "id": "m_4bd89888dfbe",
+    "title": "Мальчик",
+    "original_title": "El niño / The Child",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt0456396/img",
+    "digital_release_date": "2026-11-27",
+    "imdb_rating": 7.4,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
     "id": "m_61a920f390f2",
     "title": "Квазимодо, душа Парижа",
     "original_title": "Quasimodo, l'âme de Paris / The Hunchback, Soul of Paris",
@@ -54,21 +69,6 @@
     "poster": "https://images.metahub.space/poster/small/tt31579651/img",
     "digital_release_date": null,
     "imdb_rating": 5.5,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_4bd89888dfbe",
-    "title": "Мальчик",
-    "original_title": "El niño / The Child",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt0456396/img",
-    "digital_release_date": null,
-    "imdb_rating": 7.4,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
     "best_resolution": "1080p",
