@@ -235,6 +235,21 @@
     "has_ru_audio": false
    },
    {
+    "id": "tt29611136",
+    "title": "Wicker",
+    "original_title": "Wicker",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt29611136/img",
+    "digital_release_date": "2026-11-24",
+    "imdb_rating": 7.4,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
     "id": "m_b28f268f15b7",
     "title": "Фьорд",
     "original_title": "Fjord",
@@ -277,21 +292,6 @@
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": true
-   },
-   {
-    "id": "tt29611136",
-    "title": "Wicker",
-    "original_title": "Wicker",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt29611136/img",
-    "digital_release_date": null,
-    "imdb_rating": 7.4,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": true,
     "has_ru_audio": true
    },
    {
