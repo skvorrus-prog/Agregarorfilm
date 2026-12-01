@@ -1,4 +1,68 @@
 {
+ "11-29": {
+  "2026": [
+   {
+    "id": "tt39126701",
+    "title": "Holiday Ever After: A Disney World Wish Come True",
+    "original_title": "Holiday Ever After: A Disney World Wish Come True",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+    "digital_release_date": "2026-11-29",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "tt43675661",
+    "title": "WWE Survivor Series: WarGames 2026",
+    "original_title": "WWE Survivor Series: WarGames 2026",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+    "digital_release_date": "2026-11-29",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_011205233db0",
+    "title": "Сборщик мусора",
+    "original_title": "Kalakal",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt36695282/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.0,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_62acb268dce1",
+    "title": "Кейт Мосс и Фрейд",
+    "original_title": "Moss & Freud",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt20355310/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.4,
+    "imdb_vote_count": null,
+    "best_quality": "REMUX",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   }
+  ]
+ },
  "11-27": {
   "2026": [
    {
@@ -152,7 +216,7 @@
     "best_quality": "WEB-DL",
     "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
+    "has_hdr": true,
     "has_ru_audio": true
    },
    {
@@ -204,6 +268,21 @@
  },
  "11-24": {
   "2026": [
+   {
+    "id": "tt39201392",
+    "title": "All for Christmas",
+    "original_title": "All for Christmas",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+    "digital_release_date": "2026-11-24",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
    {
     "id": "tt9213874",
     "title": "Заводчица",
@@ -301,7 +380,7 @@
     "year": 2026,
     "poster": "https://images.metahub.space/poster/small/tt45368240/img",
     "digital_release_date": null,
-    "imdb_rating": 7.9,
+    "imdb_rating": 8.8,
     "imdb_vote_count": null,
     "best_quality": "unknown",
     "best_resolution": "unknown",
@@ -2416,7 +2495,7 @@
     "digital_release_date": "2026-10-25",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "BluRay",
     "best_resolution": "2160p",
     "has_4k": true,
     "has_hdr": true,
@@ -8569,16 +8648,46 @@
    }
   ]
  },
- "11-29": {
+ "12-01": {
   "2026": [
    {
-    "id": "m_011205233db0",
-    "title": "Сборщик мусора",
-    "original_title": "Kalakal",
+    "id": "m_ebf884d44036",
+    "title": "Голубая луна",
+    "original_title": "Blue Moon",
     "year": 2025,
-    "poster": "https://images.metahub.space/poster/small/tt36695282/img",
+    "poster": "https://images.metahub.space/poster/small/tt32536315/img",
     "digital_release_date": null,
-    "imdb_rating": 5.0,
+    "imdb_rating": 6.8,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_89fe623b9dc8",
+    "title": "Родственные души",
+    "original_title": "Nonostante",
+    "year": 2024,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_64c1cfea8ca0",
+    "title": "Однажды на Ближнем Востоке",
+    "original_title": "Huan ying lai Long can guan / Once Upon a Time in the Middle East",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34386754/img",
+    "digital_release_date": null,
+    "imdb_rating": 8.3,
     "imdb_vote_count": null,
     "best_quality": "WEBRip",
     "best_resolution": "1080p",
@@ -8587,18 +8696,33 @@
     "has_ru_audio": false
    },
    {
-    "id": "m_62acb268dce1",
-    "title": "Кейт Мосс и Фрейд",
-    "original_title": "Moss & Freud",
-    "year": 2025,
-    "poster": "https://images.metahub.space/poster/small/tt20355310/img",
+    "id": "m_e6ba08595170",
+    "title": "Клэйфейс",
+    "original_title": "Глиноликий / Clayface",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34890576/img",
     "digital_release_date": null,
-    "imdb_rating": 5.4,
+    "imdb_rating": 7.5,
     "imdb_vote_count": null,
-    "best_quality": "REMUX",
+    "best_quality": "WEB-DL",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_a8be32e86ecd",
+    "title": "Призраки: Одержимость Баттон-Хауса",
+    "original_title": "Ghosts: The Possession of Button House",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt40311603/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": true,
     "has_ru_audio": true
    }
   ]

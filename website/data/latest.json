@@ -1,5 +1,151 @@
 [
  {
+  "id": "tt39126701",
+  "title": "Holiday Ever After: A Disney World Wish Come True",
+  "original_title": "Holiday Ever After: A Disney World Wish Come True",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+  "genres": [
+   "мелодрама",
+   "комедия",
+   "телевизионный фильм"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 85,
+  "imdb_id": "tt39126701",
+  "tmdb_id": 1594516,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 7.5,
+  "tmdb_vote_count": 8,
+  "popularity": 18.7815,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-28",
+  "digital_release_date": "2026-11-29",
+  "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
+  "last_updated_at": "2026-12-01T05:53:13.670503+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "a1161dbabcede570",
+    "movie_id": "tt39126701",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-11-29",
+    "detected_at": "2026-12-01T05:53:06.519573+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Holiday Ever After: A Disney World Wish Come True",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+     "genres": [
+      "мелодрама",
+      "комедия",
+      "телевизионный фильм"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 85,
+     "popularity": 18.7815,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 7.5,
+     "tmdb_vote_count": 8,
+     "theatrical_release_date": "2026-11-28",
+     "digital_release_date": "2026-11-29"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tt43675661",
+  "title": "WWE Survivor Series: WarGames 2026",
+  "original_title": "WWE Survivor Series: WarGames 2026",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
+  "genres": [
+   "боевик",
+   "драма"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 263,
+  "imdb_id": "tt43675661",
+  "tmdb_id": 1741419,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 5.65,
+  "tmdb_vote_count": 10,
+  "popularity": 6.2405,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-28",
+  "digital_release_date": "2026-11-29",
+  "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
+  "last_updated_at": "2026-12-01T05:53:13.503211+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "3dcd6a70fcbf0843",
+    "movie_id": "tt43675661",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-11-29",
+    "detected_at": "2026-12-01T05:53:06.519573+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "WWE Survivor Series: WarGames 2026",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
+     "genres": [
+      "боевик",
+      "драма"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 263,
+     "popularity": 6.2405,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 5.65,
+     "tmdb_vote_count": 10,
+     "theatrical_release_date": "2026-11-28",
+     "digital_release_date": "2026-11-29"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt30768979",
   "title": "ఆదర్శ కుటుంబం హౌస్ నెం: 47 - AK47",
   "original_title": "ఆదర్శ కుటుంబం హౌస్ నెం: 47 - AK47",
@@ -22,7 +168,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 5.3,
   "tmdb_vote_count": 6,
-  "popularity": 9.4133,
+  "popularity": 9.9905,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-10-30",
   "digital_release_date": "2026-11-27",
@@ -94,8 +240,8 @@
   "tmdb_id": 1506401,
   "imdb_rating": 7.4,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.8,
-  "tmdb_vote_count": 6,
+  "tmdb_rating": 7.375,
+  "tmdb_vote_count": 8,
   "popularity": 32.7223,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -213,8 +359,8 @@
   "tmdb_id": 1480665,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.809,
-  "tmdb_vote_count": 68,
+  "tmdb_rating": 6.432,
+  "tmdb_vote_count": 81,
   "popularity": 86.4326,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -453,14 +599,14 @@
   "tmdb_id": 1280115,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.948,
-  "tmdb_vote_count": 97,
-  "popularity": 95.7545,
+  "tmdb_rating": 7.987,
+  "tmdb_vote_count": 112,
+  "popularity": 98.3508,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-24",
   "digital_release_date": "2026-11-25",
   "first_detected_at": "2026-11-25T19:24:52.673935+00:00",
-  "last_updated_at": "2026-11-30T13:57:36.299653+00:00",
+  "last_updated_at": "2026-12-01T05:53:18.718960+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -718,6 +864,61 @@
      "release_group": null,
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "1d65946ceb416932",
+    "movie_id": "tt32213169",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-11-30T18:30:04+00:00",
+    "detected_at": "2026-12-01T05:53:06.519573+00:00",
+    "quality": "WEB-DL",
+    "resolution": "720p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": null,
+    "raw_title": "Путь воина-пацана / Way of the Warrior Kid (2026) WEB-DL 720p от New-Team | D, P | WinMedia, HDrezka Studio",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "720p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": null,
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "0f354be8bb91fa06",
+    "movie_id": "tt32213169",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-01T05:53:06.519573+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Way of the Warrior Kid (2026)",
+    "details": {
+     "title": "Way of the Warrior Kid",
+     "year": 2026,
+     "overview": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+     "poster": "https://images.metahub.space/poster/small/tt32213169/img",
+     "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -742,19 +943,19 @@
   "tmdb_id": 1458300,
   "imdb_rating": 6.6,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.496,
-  "tmdb_vote_count": 119,
-  "popularity": 106.6626,
+  "tmdb_rating": 7.485,
+  "tmdb_vote_count": 137,
+  "popularity": 103.2645,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-11-25",
   "first_detected_at": "2026-11-25T08:49:10.538082+00:00",
-  "last_updated_at": "2026-11-27T01:47:10.763490+00:00",
+  "last_updated_at": "2026-12-01T05:53:14.444235+00:00",
   "status": "WEB_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "1080p",
   "has_4k": false,
-  "has_hdr": false,
+  "has_hdr": true,
   "has_ru_audio": true,
   "events": [
    {
@@ -887,6 +1088,133 @@
      "release_group": "Movie Dubbing",
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "e8f917f1ae15cde8",
+    "movie_id": "m_360d975f51ed",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-11-30T23:42:42+00:00",
+    "detected_at": "2026-12-01T05:53:06.519573+00:00",
+    "quality": "WEBRip",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": null,
+    "raw_title": "Комариный кубок / The Mosquito Bowl (2026) WEBRip 1080p | D, Р | Movie Dubbing, TVShows, HDrezka Studio",
+    "details": {
+     "quality": "WEBRip",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": null,
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "c59f13155e936c49",
+    "movie_id": "m_360d975f51ed",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-01T05:53:06.519573+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "The Mosquito Bowl (2026)",
+    "details": {
+     "title": "The Mosquito Bowl",
+     "year": 2026,
+     "overview": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
+     "poster": "https://images.metahub.space/poster/small/tt36413910/img",
+     "genres": [
+      "Drama",
+      "History",
+      "War"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "tt39201392",
+  "title": "All for Christmas",
+  "original_title": "All for Christmas",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+  "genres": [
+   "мелодрама",
+   "комедия"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 87,
+  "imdb_id": "tt39201392",
+  "tmdb_id": 1599329,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 8.2,
+  "tmdb_vote_count": 5,
+  "popularity": 10.388,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-24",
+  "digital_release_date": "2026-11-24",
+  "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
+  "last_updated_at": "2026-12-01T05:53:13.778797+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "d3c1f2faa544c590",
+    "movie_id": "tt39201392",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-11-24",
+    "detected_at": "2026-12-01T05:53:06.519573+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "All for Christmas",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+     "genres": [
+      "мелодрама",
+      "комедия"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 87,
+     "popularity": 10.388,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 8.2,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-11-24",
+     "digital_release_date": "2026-11-24"
+    }
    }
   ]
  },
@@ -918,7 +1246,7 @@
   "theatrical_release_date": "2026-10-28",
   "digital_release_date": "2026-11-24",
   "first_detected_at": "2026-11-27T01:47:03.815451+00:00",
-  "last_updated_at": "2026-11-27T01:47:10.810670+00:00",
+  "last_updated_at": "2026-12-01T05:53:13.843030+00:00",
   "status": "WEB_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "unknown",
@@ -961,6 +1289,36 @@
      "theatrical_release_date": "2026-10-28",
      "digital_release_date": "2026-11-24"
     }
+   },
+   {
+    "id": "87bd9bc59c76faba",
+    "movie_id": "tt9213874",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-01T05:53:06.519573+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Breeder (2026)",
+    "details": {
+     "title": "Breeder",
+     "year": 2026,
+     "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
+     "poster": "https://images.metahub.space/poster/small/tt9213874/img",
+     "genres": [
+      "Horror",
+      "Thriller"
+     ],
+     "countries": [
+      "United States, Canada"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -983,8 +1341,8 @@
   "tmdb_id": 1802703,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.556,
-  "tmdb_vote_count": 9,
+  "tmdb_rating": 6.6,
+  "tmdb_vote_count": 10,
   "popularity": 8.6407,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-24",
@@ -1255,8 +1613,8 @@
   "tmdb_id": 1829270,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.167,
-  "tmdb_vote_count": 24,
+  "tmdb_rating": 6.019,
+  "tmdb_vote_count": 26,
   "popularity": 8.8903,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-23",
@@ -1326,9 +1684,9 @@
   "tmdb_id": 1611767,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.19,
-  "tmdb_vote_count": 100,
-  "popularity": 58.5805,
+  "tmdb_rating": 6.305,
+  "tmdb_vote_count": 113,
+  "popularity": 48.7215,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-23",
   "digital_release_date": "2026-11-23",
@@ -1400,7 +1758,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 9.0,
   "tmdb_vote_count": 8,
-  "popularity": 17.9285,
+  "popularity": 14.075,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-22",
   "digital_release_date": "2026-11-22",
@@ -1543,7 +1901,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 6.292,
   "tmdb_vote_count": 13,
-  "popularity": 5.4623,
+  "popularity": 4.3652,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-14",
   "digital_release_date": "2026-11-20",
@@ -1683,9 +2041,9 @@
   "tmdb_id": 1615596,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.344,
-  "tmdb_vote_count": 16,
-  "popularity": 46.6299,
+  "tmdb_rating": 6.139,
+  "tmdb_vote_count": 18,
+  "popularity": 35.0978,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-12",
   "digital_release_date": "2026-11-20",
@@ -1902,8 +2260,8 @@
   "tmdb_id": 1568060,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.096,
-  "tmdb_vote_count": 52,
+  "tmdb_rating": 7.1,
+  "tmdb_vote_count": 53,
   "popularity": 42.1706,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-20",
@@ -1980,9 +2338,9 @@
   "tmdb_id": 1595124,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.171,
-  "tmdb_vote_count": 146,
-  "popularity": 111.356,
+  "tmdb_rating": 7.166,
+  "tmdb_vote_count": 154,
+  "popularity": 101.6434,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-20",
   "digital_release_date": "2026-11-20",
@@ -2303,9 +2661,9 @@
   "tmdb_id": 1131943,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.524,
+  "tmdb_rating": 6.584,
   "tmdb_vote_count": 83,
-  "popularity": 24.1613,
+  "popularity": 19.3659,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-18",
   "digital_release_date": "2026-11-18",
@@ -2567,8 +2925,8 @@
   "tmdb_id": 1551025,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.792,
-  "tmdb_vote_count": 178,
+  "tmdb_rating": 6.785,
+  "tmdb_vote_count": 184,
   "popularity": 95.7353,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -7384,266 +7742,6 @@
      "audio": null,
      "language": null,
      "release_group": "TVShows",
-     "is_secondary_signal": true
-    }
-   }
-  ]
- },
- {
-  "id": "tt41611921",
-  "title": "The Holiday Spark",
-  "original_title": "The Holiday Spark",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/imbX2GqQgeX1mAKI297qHdxRlMa.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/oQyFYI8HdaKkB1gNaehbs8D0dIP.jpg",
-  "genres": [
-   "мелодрама"
-  ],
-  "countries": [],
-  "runtime": 86,
-  "imdb_id": "tt41611921",
-  "tmdb_id": 1796880,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 6.0,
-  "tmdb_vote_count": 5,
-  "popularity": 1.2574,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-02",
-  "digital_release_date": "2026-11-02",
-  "first_detected_at": "2026-11-13T11:12:26.849277+00:00",
-  "last_updated_at": "2026-11-13T11:12:33.968903+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "e4483e7d4ab16ac3",
-    "movie_id": "tt41611921",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-02",
-    "detected_at": "2026-11-13T11:12:26.849277+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "The Holiday Spark",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/imbX2GqQgeX1mAKI297qHdxRlMa.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/oQyFYI8HdaKkB1gNaehbs8D0dIP.jpg",
-     "genres": [
-      "мелодрама"
-     ],
-     "countries": [],
-     "runtime": 86,
-     "popularity": 1.5188,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 6.0,
-     "tmdb_vote_count": 5,
-     "theatrical_release_date": "2026-11-02",
-     "digital_release_date": "2026-11-02"
-    }
-   }
-  ]
- },
- {
-  "id": "m_3ed5c97091c6",
-  "title": "Мёртвый вой",
-  "original_title": "Dead Howling",
-  "year": 2026,
-  "overview": "Оборотень охотится на зомби после потери семьи. Он встречает двух людей, ищущих убежище, и присоединяется к их поискам, защищая их своими силами. Их путешествие становится опасным, поскольку зомби начинают развиваться.",
-  "poster": "https://m.media-amazon.com/images/M/MV5BODQ3ODM4YzAtMzg3Yi00YWE3LWEwYTktNDJiMDk0YTU3MTk2XkEyXkFqcGc@._V1_SX250.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/bL2mZNrVdeNNOICyuFfPJq7YA4s.jpg",
-  "genres": [
-   "Action",
-   "Horror"
-  ],
-  "countries": [
-   "Australia"
-  ],
-  "runtime": 103,
-  "imdb_id": "tt36933185",
-  "tmdb_id": 1532997,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 6.7,
-  "tmdb_vote_count": 15,
-  "popularity": 5.9376,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": null,
-  "digital_release_date": "2026-11-02",
-  "first_detected_at": "2026-11-08T06:16:33.601400+00:00",
-  "last_updated_at": "2026-11-09T00:59:30.221402+00:00",
-  "status": "BLURAY_RELEASE",
-  "best_quality": "BluRay",
-  "best_resolution": "1080p",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "8f18c25acd8c0fb5",
-    "movie_id": "m_3ed5c97091c6",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-02",
-    "detected_at": "2026-11-09T00:59:23.127921+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Dead Howling",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/i1vpLPnHVAZq1CyJlpVS8YI7a93.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/bL2mZNrVdeNNOICyuFfPJq7YA4s.jpg",
-     "genres": [
-      "боевик",
-      "ужасы"
-     ],
-     "countries": [
-      "Australia",
-      "United States of America"
-     ],
-     "runtime": 103,
-     "popularity": 7.4235,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 6.2,
-     "tmdb_vote_count": 5,
-     "theatrical_release_date": "2026-10-30",
-     "digital_release_date": "2026-11-02"
-    }
-   },
-   {
-    "id": "e15015c15bdc5e8b",
-    "movie_id": "m_3ed5c97091c6",
-    "event_type": "BLURAY_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-08T05:41:04+00:00",
-    "detected_at": "2026-11-08T06:16:33.601400+00:00",
-    "quality": "BluRay",
-    "resolution": "1080p",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "Sub",
-    "raw_title": "Мёртвый вой / Dead Howling (2026) BDRip 1080p | Sub",
-    "details": {
-     "quality": "BluRay",
-     "resolution": "1080p",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "Sub",
-     "is_secondary_signal": true
-    }
-   }
-  ]
- },
- {
-  "id": "m_376cf661365e",
-  "title": "Карнавал вампиров",
-  "original_title": "Vampire Carnival",
-  "year": 2026,
-  "overview": "Когда убитая горем молодая женщина посещает таинственный, путешествующий карнавал в своем маленьком городке, она соблазняется в опасный мир удовольствий и обмана.",
-  "poster": "https://m.media-amazon.com/images/M/MV5BYWFiZTMyZDQtNDdiOC00N2Q4LTg3ZTYtYmNhOWRmNTFlN2UyXkEyXkFqcGc@._V1_SX250.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/qlI7haUeRut1fJFuB1YITNWkmCy.jpg",
-  "genres": [
-   "Horror",
-   "Romance"
-  ],
-  "countries": [
-   "Spain, United States"
-  ],
-  "runtime": 106,
-  "imdb_id": "tt39649289",
-  "tmdb_id": 1634905,
-  "imdb_rating": 6.2,
-  "imdb_vote_count": null,
-  "tmdb_rating": 6.0,
-  "tmdb_vote_count": 6,
-  "popularity": 5.3355,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": null,
-  "digital_release_date": "2026-10-30",
-  "first_detected_at": "2026-11-10T23:29:56.958517+00:00",
-  "last_updated_at": "2026-11-12T20:05:27.928823+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "1080p",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "23119de6e47170a7",
-    "movie_id": "m_376cf661365e",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-10-30",
-    "detected_at": "2026-11-12T20:05:21.014365+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Вампирский карнавал",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/ihxByv2GHUxz7g82mhVlYp9pCj3.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/qlI7haUeRut1fJFuB1YITNWkmCy.jpg",
-     "genres": [
-      "ужасы",
-      "мелодрама"
-     ],
-     "countries": [
-      "Spain",
-      "United States of America"
-     ],
-     "runtime": 106,
-     "popularity": 6.6017,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 6.0,
-     "tmdb_vote_count": 6,
-     "theatrical_release_date": "2026-10-07",
-     "digital_release_date": "2026-10-30"
-    }
-   },
-   {
-    "id": "2dd728f31c6f569f",
-    "movie_id": "m_376cf661365e",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-10T17:58:25+00:00",
-    "detected_at": "2026-11-10T23:29:56.958517+00:00",
-    "quality": "WEBRip",
-    "resolution": "1080p",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "Sub",
-    "raw_title": "Карнавал вампиров / Vampire Carnival (2026) WEBRip 1080p | Sub",
-    "details": {
-     "quality": "WEBRip",
-     "resolution": "1080p",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "Sub",
      "is_secondary_signal": true
     }
    }

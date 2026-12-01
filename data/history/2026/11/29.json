@@ -1,7 +1,153 @@
 {
   "date": "2026-11-29",
-  "count": 2,
+  "count": 4,
   "movies": [
+    {
+      "id": "tt39126701",
+      "title": "Holiday Ever After: A Disney World Wish Come True",
+      "original_title": "Holiday Ever After: A Disney World Wish Come True",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "genres": [
+        "мелодрама",
+        "комедия",
+        "телевизионный фильм"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 85,
+      "imdb_id": "tt39126701",
+      "tmdb_id": 1594516,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 7.5,
+      "tmdb_vote_count": 8,
+      "popularity": 18.7815,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-28",
+      "digital_release_date": "2026-11-29",
+      "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
+      "last_updated_at": "2026-12-01T05:53:13.670503+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "a1161dbabcede570",
+          "movie_id": "tt39126701",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-11-29",
+          "detected_at": "2026-12-01T05:53:06.519573+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Holiday Ever After: A Disney World Wish Come True",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+            "genres": [
+              "мелодрама",
+              "комедия",
+              "телевизионный фильм"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 85,
+            "popularity": 18.7815,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.5,
+            "tmdb_vote_count": 8,
+            "theatrical_release_date": "2026-11-28",
+            "digital_release_date": "2026-11-29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt43675661",
+      "title": "WWE Survivor Series: WarGames 2026",
+      "original_title": "WWE Survivor Series: WarGames 2026",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
+      "genres": [
+        "боевик",
+        "драма"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 263,
+      "imdb_id": "tt43675661",
+      "tmdb_id": 1741419,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.65,
+      "tmdb_vote_count": 10,
+      "popularity": 6.2405,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-28",
+      "digital_release_date": "2026-11-29",
+      "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
+      "last_updated_at": "2026-12-01T05:53:13.503211+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "3dcd6a70fcbf0843",
+          "movie_id": "tt43675661",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-11-29",
+          "detected_at": "2026-12-01T05:53:06.519573+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "WWE Survivor Series: WarGames 2026",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
+            "genres": [
+              "боевик",
+              "драма"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 263,
+            "popularity": 6.2405,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.65,
+            "tmdb_vote_count": 10,
+            "theatrical_release_date": "2026-11-28",
+            "digital_release_date": "2026-11-29"
+          }
+        }
+      ]
+    },
     {
       "id": "m_011205233db0",
       "title": "Сборщик мусора",

@@ -1,7 +1,79 @@
 {
   "date": "2026-11-24",
-  "count": 10,
+  "count": 11,
   "movies": [
+    {
+      "id": "tt39201392",
+      "title": "All for Christmas",
+      "original_title": "All for Christmas",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+      "genres": [
+        "мелодрама",
+        "комедия"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 87,
+      "imdb_id": "tt39201392",
+      "tmdb_id": 1599329,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.2,
+      "tmdb_vote_count": 5,
+      "popularity": 10.388,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-24",
+      "digital_release_date": "2026-11-24",
+      "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
+      "last_updated_at": "2026-12-01T05:53:13.778797+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "d3c1f2faa544c590",
+          "movie_id": "tt39201392",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-11-24",
+          "detected_at": "2026-12-01T05:53:06.519573+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "All for Christmas",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+            "genres": [
+              "мелодрама",
+              "комедия"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 87,
+            "popularity": 10.388,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.2,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-11-24",
+            "digital_release_date": "2026-11-24"
+          }
+        }
+      ]
+    },
     {
       "id": "tt9213874",
       "title": "Заводчица",
@@ -30,7 +102,7 @@
       "theatrical_release_date": "2026-10-28",
       "digital_release_date": "2026-11-24",
       "first_detected_at": "2026-11-27T01:47:03.815451+00:00",
-      "last_updated_at": "2026-11-27T01:47:10.810670+00:00",
+      "last_updated_at": "2026-12-01T05:53:13.843030+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "unknown",
@@ -73,6 +145,36 @@
             "theatrical_release_date": "2026-10-28",
             "digital_release_date": "2026-11-24"
           }
+        },
+        {
+          "id": "87bd9bc59c76faba",
+          "movie_id": "tt9213874",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-01T05:53:06.519573+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Breeder (2026)",
+          "details": {
+            "title": "Breeder",
+            "year": 2026,
+            "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
+            "poster": "https://images.metahub.space/poster/small/tt9213874/img",
+            "genres": [
+              "Horror",
+              "Thriller"
+            ],
+            "countries": [
+              "United States, Canada"
+            ],
+            "imdb_rating": null,
+            "runtime": null
+          }
         }
       ]
     },
@@ -95,8 +197,8 @@
       "tmdb_id": 1802703,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.556,
-      "tmdb_vote_count": 9,
+      "tmdb_rating": 6.6,
+      "tmdb_vote_count": 10,
       "popularity": 8.6407,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-24",
@@ -375,7 +477,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-11-24T23:56:39.910130+00:00",
-      "last_updated_at": "2026-11-26T17:03:56.179563+00:00",
+      "last_updated_at": "2026-12-01T05:53:13.858402+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -550,6 +652,36 @@
             "release_group": "HDRezka Studio",
             "is_secondary_signal": true
           }
+        },
+        {
+          "id": "edb7170414cb471e",
+          "movie_id": "m_b28f268f15b7",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-01T05:53:06.519573+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Fjord (2026)",
+          "details": {
+            "title": "Fjord",
+            "year": 2026,
+            "overview": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
+            "poster": "https://images.metahub.space/poster/small/tt35410859/img",
+            "genres": [
+              "Drama",
+              "Thriller"
+            ],
+            "countries": [
+              "Romania, France, Norway, Denmark, Finland, Sweden"
+            ],
+            "imdb_rating": 7.6,
+            "runtime": null
+          }
         }
       ]
     },
@@ -720,7 +852,7 @@
       "runtime": null,
       "imdb_id": "tt45368240",
       "tmdb_id": null,
-      "imdb_rating": 7.9,
+      "imdb_rating": 8.8,
       "imdb_vote_count": null,
       "tmdb_rating": null,
       "tmdb_vote_count": null,
