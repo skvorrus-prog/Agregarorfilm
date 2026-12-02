@@ -1,14 +1,14 @@
 {
-  "total_releases": 630,
-  "web_dl_count": 481,
-  "bluray_count": 121,
-  "four_k_count": 83,
-  "hdr_count": 110,
-  "ru_audio_count": 275,
+  "total_releases": 633,
+  "web_dl_count": 482,
+  "bluray_count": 122,
+  "four_k_count": 85,
+  "hdr_count": 112,
+  "ru_audio_count": 277,
   "avg_rating": 6.43,
-  "rated_movies_count": 581,
+  "rated_movies_count": 583,
   "by_year": {
-    "2026": 629,
+    "2026": 632,
     "2025": 1
   },
   "by_month": {
@@ -22,33 +22,33 @@
     "2026-08": 52,
     "2026-09": 87,
     "2026-10": 217,
-    "2026-11": 171,
-    "2026-12": 5
+    "2026-11": 172,
+    "2026-12": 7
   },
   "by_quality": {
-    "WEB-DL": 435,
-    "BluRay": 111,
+    "WEB-DL": 436,
+    "BluRay": 112,
     "WEBRip": 46,
-    "unknown": 28,
+    "unknown": 29,
     "REMUX": 10
   },
   "by_resolution": {
     "unknown": 284,
-    "1080p": 221,
-    "2160p": 83,
+    "1080p": 222,
+    "2160p": 85,
     "720p": 42
   },
   "by_genre": {
-    "Drama": 147,
+    "Drama": 149,
     "Action": 101,
-    "Thriller": 94,
+    "Thriller": 95,
     "комедия": 83,
+    "драма": 81,
     "триллер": 81,
-    "драма": 80,
+    "Horror": 77,
     "Comedy": 76,
-    "Horror": 76,
     "боевик": 68,
-    "Adventure": 45,
+    "Adventure": 46,
     "криминал": 43,
     "ужасы": 41
   }
