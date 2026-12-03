@@ -97,8 +97,8 @@
       "tmdb_id": 1506401,
       "imdb_rating": 7.4,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.467,
-      "tmdb_vote_count": 15,
+      "tmdb_rating": 7.6,
+      "tmdb_vote_count": 16,
       "popularity": 31.5077,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
@@ -216,14 +216,14 @@
       "tmdb_id": 1480665,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.516,
-      "tmdb_vote_count": 95,
-      "popularity": 85.8055,
+      "tmdb_rating": 6.528,
+      "tmdb_vote_count": 106,
+      "popularity": 83.539,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-11-27",
       "first_detected_at": "2026-11-27T12:43:08.423217+00:00",
-      "last_updated_at": "2026-11-27T23:31:45.357867+00:00",
+      "last_updated_at": "2026-12-03T02:37:37.763186+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -432,6 +432,35 @@
             "language": "RU",
             "release_group": null,
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "1a3a36fa91777a74",
+          "movie_id": "m_61a920f390f2",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-03T02:37:30.945899+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "The Hunchback, Soul of Paris (2026)",
+          "details": {
+            "title": "The Hunchback, Soul of Paris",
+            "year": 2026,
+            "overview": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+            "poster": "https://images.metahub.space/poster/small/tt37267166/img",
+            "genres": [
+              "Drama"
+            ],
+            "countries": [
+              "France"
+            ],
+            "imdb_rating": null,
+            "runtime": null
           }
         }
       ]

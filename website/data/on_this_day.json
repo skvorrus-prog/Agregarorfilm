@@ -1,4 +1,53 @@
 {
+ "12-02": {
+  "2026": [
+   {
+    "id": "tt16995302",
+    "title": "Человек с мешком",
+    "original_title": "The Man with the Bag",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/itRKWhsGUHtzqZYBN0Jsz764vo0.jpg",
+    "digital_release_date": "2026-12-02",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_a7a091273cca",
+    "title": "Кит: Во тьме глубин",
+    "original_title": "Whalefall",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_5b6f7707bb29",
+    "title": "Опус",
+    "original_title": "Opus",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt29929565/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.7,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": true,
+    "has_ru_audio": true
+   }
+  ]
+ },
  "11-29": {
   "2026": [
    {
@@ -1021,11 +1070,11 @@
     "digital_release_date": null,
     "imdb_rating": 7.3,
     "imdb_vote_count": null,
-    "best_quality": "unknown",
-    "best_resolution": "unknown",
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    },
    {
     "id": "m_b81d1072a04f",
@@ -3658,7 +3707,7 @@
     "year": 2026,
     "poster": "https://m.media-amazon.com/images/M/MV5BOThmN2YyMzMtN2Y2Zi00MjViLTg2NzQtNGM0ZDU3ZDAyYThhXkEyXkFqcGc@._V1_SX250.jpg",
     "digital_release_date": "2026-10-13",
-    "imdb_rating": 6.2,
+    "imdb_rating": 6.6,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
     "best_resolution": "1080p",
@@ -4518,9 +4567,9 @@
     "imdb_rating": 6.2,
     "imdb_vote_count": null,
     "best_quality": "BluRay",
-    "best_resolution": "720p",
+    "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
+    "has_hdr": true,
     "has_ru_audio": true
    },
    {
@@ -5793,10 +5842,10 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
+    "has_hdr": true,
+    "has_ru_audio": true
    },
    {
     "id": "tmdb_1572830",
@@ -6852,10 +6901,10 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    },
    {
     "id": "tt43640198",
@@ -8772,29 +8821,44 @@
    }
   ]
  },
- "12-02": {
+ "12-03": {
   "2026": [
    {
-    "id": "m_a7a091273cca",
-    "title": "Кит: Во тьме глубин",
-    "original_title": "Whalefall",
+    "id": "m_30d17a5c6267",
+    "title": "Бесконечные праздники",
+    "original_title": "In a Holidaze",
     "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+    "poster": "https://images.metahub.space/poster/small/tt34691287/img",
     "digital_release_date": null,
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "2160p",
-    "has_4k": true,
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_8c32fcbcc484",
+    "title": "Жизнь Чака",
+    "original_title": "The Life of Chuck",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt12908150/img",
+    "digital_release_date": null,
+    "imdb_rating": 7.3,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "1080p",
+    "has_4k": false,
     "has_hdr": true,
     "has_ru_audio": true
    },
    {
-    "id": "m_5b6f7707bb29",
-    "title": "Опус",
-    "original_title": "Opus",
-    "year": 2025,
-    "poster": "https://images.metahub.space/poster/small/tt29929565/img",
+    "id": "m_c9d2d53a973b",
+    "title": "Легенда о Вильгельме Телле",
+    "original_title": "William Tell",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt22478818/img",
     "digital_release_date": null,
     "imdb_rating": 5.7,
     "imdb_vote_count": null,
@@ -8802,6 +8866,21 @@
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": true,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_ed680be9d854",
+    "title": "Призрак в клетке",
+    "original_title": "Hantu Dalam Sel",
+    "year": 2026,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
     "has_ru_audio": true
    }
   ]

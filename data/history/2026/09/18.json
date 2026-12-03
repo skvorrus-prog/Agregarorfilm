@@ -415,7 +415,7 @@
       "theatrical_release_date": "2026-09-10",
       "digital_release_date": "2026-09-18",
       "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-10-23T17:16:44.193961+00:00",
+      "last_updated_at": "2026-12-03T02:37:40.531608+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -551,6 +551,30 @@
             "audio": null,
             "language": "RU",
             "release_group": "L",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "a276c69ce8925bfa",
+          "movie_id": "tt9601292",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-02T18:11:15+00:00",
+          "detected_at": "2026-12-03T02:37:30.945899+00:00",
+          "quality": "unknown",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Dragon Studio",
+          "raw_title": "Операция «Возмездие» / The Fix (2026) BDRemux 1080p | L | Dragon Studio",
+          "details": {
+            "quality": "unknown",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Dragon Studio",
             "is_secondary_signal": true
           }
         }

@@ -30,13 +30,13 @@
       "theatrical_release_date": "2026-06-25",
       "digital_release_date": "2026-08-12",
       "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-10-02T09:43:39.184223+00:00",
+      "last_updated_at": "2026-12-03T02:37:40.511393+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
+      "best_resolution": "1080p",
       "has_4k": false,
       "has_hdr": false,
-      "has_ru_audio": false,
+      "has_ru_audio": true,
       "events": [
         {
           "id": "fa9c0cec7adc49d7",
@@ -72,6 +72,30 @@
             "tmdb_vote_count": 261,
             "theatrical_release_date": "2026-06-25",
             "digital_release_date": "2026-08-12"
+          }
+        },
+        {
+          "id": "e0f9fcf87cbf7154",
+          "movie_id": "tt39316472",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-02T18:43:19+00:00",
+          "detected_at": "2026-12-03T02:37:30.945899+00:00",
+          "quality": "unknown",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Чудаки: Лучшее и последнее / Jackass: Best and Last (2026) BDRemux 1080p | D, P, A | TVShows, LineFilm, Яроцкий",
+          "details": {
+            "quality": "unknown",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
           }
         }
       ]

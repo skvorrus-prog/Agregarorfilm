@@ -7,7 +7,7 @@
       "title": "Holiday Ever After: A Disney World Wish Come True",
       "original_title": "Holiday Ever After: A Disney World Wish Come True",
       "year": 2026,
-      "overview": "",
+      "overview": "Идеальное Рождество женщины в Disney World превращается в хаос, когда она узнает, что ее ужасный партнер по свиданию вслепую остановился по соседству. По мере того как пути их семей продолжают пересекаться, праздничная магия пробуждает неожиданные чувства.",
       "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
       "genres": [
@@ -23,14 +23,14 @@
       "tmdb_id": 1594516,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.9,
-      "tmdb_vote_count": 12,
-      "popularity": 21.6419,
+      "tmdb_rating": 7.763,
+      "tmdb_vote_count": 19,
+      "popularity": 21.4352,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-28",
       "digital_release_date": "2026-11-29",
       "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
-      "last_updated_at": "2026-12-01T05:53:13.670503+00:00",
+      "last_updated_at": "2026-12-03T02:37:40.478094+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "unknown",
@@ -73,6 +73,37 @@
             "theatrical_release_date": "2026-11-28",
             "digital_release_date": "2026-11-29"
           }
+        },
+        {
+          "id": "b822eaeaf835e2a7",
+          "movie_id": "tt39126701",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-03T02:37:30.945899+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Holiday Ever After: A Disney World Wish Come True (2026)",
+          "details": {
+            "title": "Holiday Ever After: A Disney World Wish Come True",
+            "year": 2026,
+            "overview": "A woman's perfect Disney World Christmas turns chaotic when she finds her awful blind date staying next door. As their families' paths keep crossing, holiday magic sparks unexpected feelings.",
+            "poster": "https://images.metahub.space/poster/small/tt39126701/img",
+            "genres": [
+              "Comedy",
+              "Family",
+              "Romance"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": null,
+            "runtime": null
+          }
         }
       ]
     },
@@ -96,9 +127,9 @@
       "tmdb_id": 1741419,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.65,
-      "tmdb_vote_count": 10,
-      "popularity": 6.2405,
+      "tmdb_rating": 6.0,
+      "tmdb_vote_count": 11,
+      "popularity": 5.8895,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-28",
       "digital_release_date": "2026-11-29",
