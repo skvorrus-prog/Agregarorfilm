@@ -2,6 +2,21 @@
  "12-04": {
   "2026": [
    {
+    "id": "tt34382912",
+    "title": "Галеристка",
+    "original_title": "The Gallerist",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/66DoppBq7SQTAxCT1BBFdmbMtMM.jpg",
+    "digital_release_date": "2026-12-04",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt38192494",
     "title": "சீன்",
     "original_title": "சீன்",
@@ -15,6 +30,36 @@
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": false
+   },
+   {
+    "id": "m_a977bcb02bb6",
+    "title": "Неожиданные связи 2",
+    "original_title": "Cocorico 2",
+    "year": 2026,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_fa8544fef1fd",
+    "title": "Неожиданные связи",
+    "original_title": "Cocorico",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt19381382/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.9,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
    },
    {
     "id": "m_9cc3333b44a2",
@@ -90,7 +135,7 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_resolution": "720p",
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true
@@ -2100,7 +2145,7 @@
     "digital_release_date": "2026-11-05",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "REMUX",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": true,
@@ -9039,7 +9084,7 @@
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    },
    {
     "id": "m_a8be32e86ecd",
