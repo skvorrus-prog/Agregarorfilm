@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-04",
+  "count": 5,
+  "movies": [
+    {
+      "id": "tt38192494",
+      "title": "சீன்",
+      "original_title": "சீன்",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+      "genres": [
+        "комедия",
+        "мелодрама",
+        "криминал",
+        "боевик"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 149,
+      "imdb_id": "tt38192494",
+      "tmdb_id": 1402181,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.1,
+      "tmdb_vote_count": 24,
+      "popularity": 34.9439,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-05",
+      "digital_release_date": "2026-12-04",
+      "first_detected_at": "2026-12-04T04:31:45.691951+00:00",
+      "last_updated_at": "2026-12-04T04:31:52.596858+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "5b1c0ef02300cad9",
+          "movie_id": "tt38192494",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-04",
+          "detected_at": "2026-12-04T04:31:45.691951+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "சீன்",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+            "genres": [
+              "комедия",
+              "мелодрама",
+              "криминал",
+              "боевик"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 149,
+            "popularity": 34.9439,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.1,
+            "tmdb_vote_count": 24,
+            "theatrical_release_date": "2026-11-05",
+            "digital_release_date": "2026-12-04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_9cc3333b44a2",
+      "title": "Астронавт",
+      "original_title": "The Astronaut",
+      "year": 2025,
+      "overview": "Космона́вт — человек, проводящий испытания и эксплуатацию космической техники в космическом полёте.",
+      "poster": "https://images.metahub.space/poster/small/tt13964560/img",
+      "backdrop": null,
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt13964560",
+      "tmdb_id": null,
+      "imdb_rating": 4.8,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-04T04:31:45.691951+00:00",
+      "last_updated_at": "2026-12-04T04:31:56.207685+00:00",
+      "status": "BLURAY_RELEASE",
+      "best_quality": "BluRay",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "5454c4b3c3522564",
+          "movie_id": "m_9cc3333b44a2",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-03T08:45:02+00:00",
+          "detected_at": "2026-12-04T04:31:45.691951+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Астронавт / The Astronaut (2025) BDRip 1080p от селезень | D | Мосфильм-Мастер",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_58e2d999e6af",
+      "title": "Я бы тебя пнула, если бы могла",
+      "original_title": "If I Had Legs I'd Kick You",
+      "year": 2025,
+      "overview": "«Я бы тебя пнула, если бы могла» — американский художественный фильм 2025 года режиссёра Мэри Бронштейн с Роуз Бирн в главной роли. Получил высокие оценки критиков, игра Бирн была удостоена «Серебряного медведя» на Берлинском кинофестивале.",
+      "poster": "https://images.metahub.space/poster/small/tt18382850/img",
+      "backdrop": null,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt18382850",
+      "tmdb_id": null,
+      "imdb_rating": 6.6,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-04T04:31:45.691951+00:00",
+      "last_updated_at": "2026-12-04T04:31:55.412898+00:00",
+      "status": "UHD_RELEASE",
+      "best_quality": "unknown",
+      "best_resolution": "2160p",
+      "has_4k": true,
+      "has_hdr": true,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "8f45c8cff2b2d3aa",
+          "movie_id": "m_58e2d999e6af",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-03T18:44:55+00:00",
+          "detected_at": "2026-12-04T04:31:45.691951+00:00",
+          "quality": "unknown",
+          "resolution": "2160p",
+          "hdr": "Dolby Vision / HDR10",
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Я бы тебя пнула, если бы могла / If I Had Legs I'd Kick You (2025) UHD BDRemux 2160p | 4K | HDR10 | Dolby Vision P7 | D | Мосфильм-Мастер",
+          "details": {
+            "quality": "unknown",
+            "resolution": "2160p",
+            "hdr": "Dolby Vision / HDR10",
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_b679c0809336",
+      "title": "Убийцы по ДНК",
+      "original_title": "DNA Secrets",
+      "year": 2025,
+      "overview": null,
+      "poster": null,
+      "backdrop": null,
+      "genres": [],
+      "countries": [],
+      "runtime": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-04T04:31:45.691951+00:00",
+      "last_updated_at": "2026-12-04T04:31:54.764067+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "57d8053a1c73dbac",
+          "movie_id": "m_b679c0809336",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-03T18:52:10+00:00",
+          "detected_at": "2026-12-04T04:31:45.691951+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "D",
+          "raw_title": "Убийцы по ДНК / DNA Secrets (2025) WEB-DL 1080p | D",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "D",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_bdd6a795c251",
+      "title": "Тайны",
+      "original_title": "Secrets",
+      "year": 2026,
+      "overview": "«Тайны» — французский фильм 1943 года режиссёра Пьера Бланшара, первая из всего двух его работ в кино как режиссёра, адаптированная экранизация пьесы И. С. Тургенева «Месяц в деревне».",
+      "poster": "https://images.metahub.space/poster/small/tt31024997/img",
+      "backdrop": null,
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "runtime": null,
+      "imdb_id": "tt31024997",
+      "tmdb_id": null,
+      "imdb_rating": 5.7,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-04T04:31:45.691951+00:00",
+      "last_updated_at": "2026-12-04T04:31:54.436390+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "52b19a6dd0eab61b",
+          "movie_id": "m_bdd6a795c251",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-03T18:52:21+00:00",
+          "detected_at": "2026-12-04T04:31:45.691951+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Sub",
+          "raw_title": "Тайны / Secrets (2026) WEB-DL 1080p | Sub",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Sub",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    }
+  ]
+}

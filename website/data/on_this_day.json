@@ -1,6 +1,100 @@
 {
+ "12-04": {
+  "2026": [
+   {
+    "id": "tt38192494",
+    "title": "சீன்",
+    "original_title": "சீன்",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "digital_release_date": "2026-12-04",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_9cc3333b44a2",
+    "title": "Астронавт",
+    "original_title": "The Astronaut",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt13964560/img",
+    "digital_release_date": null,
+    "imdb_rating": 4.8,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_58e2d999e6af",
+    "title": "Я бы тебя пнула, если бы могла",
+    "original_title": "If I Had Legs I'd Kick You",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt18382850/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.6,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_b679c0809336",
+    "title": "Убийцы по ДНК",
+    "original_title": "DNA Secrets",
+    "year": 2025,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_bdd6a795c251",
+    "title": "Тайны",
+    "original_title": "Secrets",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt31024997/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.7,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   }
+  ]
+ },
  "12-02": {
   "2026": [
+   {
+    "id": "m_30d17a5c6267",
+    "title": "Бесконечные праздники",
+    "original_title": "In a Holidaze",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34691287/img",
+    "digital_release_date": "2026-12-02",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
    {
     "id": "tt16995302",
     "title": "Человек с мешком",
@@ -11,10 +105,10 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
    },
    {
     "id": "m_a7a091273cca",
@@ -441,6 +535,21 @@
  },
  "11-24": {
   "2026": [
+   {
+    "id": "tt50828463",
+    "title": "Nate Bargatze: Good for Nathan",
+    "original_title": "Nate Bargatze: Good for Nathan",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
+    "digital_release_date": "2026-11-24",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
    {
     "id": "tt39201392",
     "title": "All for Christmas",
@@ -1071,7 +1180,7 @@
     "imdb_rating": 7.3,
     "imdb_vote_count": null,
     "best_quality": "BluRay",
-    "best_resolution": "720p",
+    "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true
@@ -8823,21 +8932,6 @@
  },
  "12-03": {
   "2026": [
-   {
-    "id": "m_30d17a5c6267",
-    "title": "Бесконечные праздники",
-    "original_title": "In a Holidaze",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt34691287/img",
-    "digital_release_date": null,
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": true
-   },
    {
     "id": "m_8c32fcbcc484",
     "title": "Жизнь Чака",
