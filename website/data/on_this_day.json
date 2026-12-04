@@ -32,6 +32,21 @@
     "has_ru_audio": false
    },
    {
+    "id": "m_30e87f0e002b",
+    "title": "Маркос: Другой мир возможен",
+    "original_title": "Marcos: Otro mundo es posible",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt1404016/img",
+    "digital_release_date": null,
+    "imdb_rating": 8.0,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "m_a977bcb02bb6",
     "title": "Неожиданные связи 2",
     "original_title": "Cocorico 2",
@@ -707,7 +722,7 @@
     "year": 2026,
     "poster": "https://images.metahub.space/poster/small/tt45368240/img",
     "digital_release_date": null,
-    "imdb_rating": 8.8,
+    "imdb_rating": 7.9,
     "imdb_vote_count": null,
     "best_quality": "unknown",
     "best_resolution": "unknown",
@@ -2333,7 +2348,7 @@
     "digital_release_date": "2026-11-03",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "BluRay",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
@@ -9083,7 +9098,7 @@
     "best_quality": "WEB-DL",
     "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
+    "has_hdr": true,
     "has_ru_audio": true
    },
    {
@@ -9382,8 +9397,8 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "BluRay",
-    "best_resolution": "1080p",
-    "has_4k": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
    },
