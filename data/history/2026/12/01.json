@@ -1,7 +1,77 @@
 {
   "date": "2026-12-01",
-  "count": 5,
+  "count": 6,
   "movies": [
+    {
+      "id": "tt52900445",
+      "title": "Craig Simons is James Acaster",
+      "original_title": "Craig Simons is James Acaster",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/2rfHv4lMczVOdMj3BXDd2sTmsEe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sriVc8FOjlZgTE7HRMBoLVFy9AB.jpg",
+      "genres": [
+        "комедия"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "runtime": 55,
+      "imdb_id": "tt52900445",
+      "tmdb_id": 1814100,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.5,
+      "tmdb_vote_count": 6,
+      "popularity": 2.7926,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-09",
+      "digital_release_date": "2026-12-01",
+      "first_detected_at": "2026-12-05T08:00:14.850386+00:00",
+      "last_updated_at": "2026-12-05T08:00:21.744746+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "a9277121bffacb7c",
+          "movie_id": "tt52900445",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-01",
+          "detected_at": "2026-12-05T08:00:14.850386+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Craig Simons is James Acaster",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/2rfHv4lMczVOdMj3BXDd2sTmsEe.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/sriVc8FOjlZgTE7HRMBoLVFy9AB.jpg",
+            "genres": [
+              "комедия"
+            ],
+            "countries": [
+              "United Kingdom"
+            ],
+            "runtime": 55,
+            "popularity": 2.7926,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.5,
+            "tmdb_vote_count": 6,
+            "theatrical_release_date": "2026-11-09",
+            "digital_release_date": "2026-12-01"
+          }
+        }
+      ]
+    },
     {
       "id": "m_ebf884d44036",
       "title": "Голубая луна",
@@ -233,7 +303,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
-      "last_updated_at": "2026-12-04T22:35:56.437273+00:00",
+      "last_updated_at": "2026-12-05T08:00:21.782773+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -354,6 +424,54 @@
           "details": {
             "quality": "WEBRip",
             "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDrezka Studio",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "e44f7951d1f313b6",
+          "movie_id": "m_e6ba08595170",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T04:40:55+00:00",
+          "detected_at": "2026-12-05T08:00:14.850386+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDrezka Studio",
+          "raw_title": "Клэйфейс / Clayface (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDrezka Studio",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "a6ae01212e66310b",
+          "movie_id": "m_e6ba08595170",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T07:13:21+00:00",
+          "detected_at": "2026-12-05T08:00:14.850386+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDrezka Studio",
+          "raw_title": "Клэйфейс / Clayface (2026) WEB-DL 720p от NiTrID | D, P | HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
             "hdr": null,
             "audio": null,
             "language": "RU",
