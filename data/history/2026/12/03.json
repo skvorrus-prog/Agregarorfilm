@@ -1,7 +1,175 @@
 {
   "date": "2026-12-03",
-  "count": 3,
+  "count": 5,
   "movies": [
+    {
+      "id": "tt39107065",
+      "title": "僕の狂ったフェミ彼女",
+      "original_title": "僕の狂ったフェミ彼女",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "genres": [
+        "мелодрама",
+        "комедия"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "runtime": 99,
+      "imdb_id": "tt39107065",
+      "tmdb_id": 1591961,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.1,
+      "tmdb_vote_count": 6,
+      "popularity": 25.6228,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-03",
+      "digital_release_date": "2026-12-03",
+      "first_detected_at": "2026-12-05T18:09:30.088328+00:00",
+      "last_updated_at": "2026-12-05T18:09:37.359831+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "68b2de00727b85a8",
+          "movie_id": "tt39107065",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-03",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "僕の狂ったフェミ彼女",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+            "genres": [
+              "мелодрама",
+              "комедия"
+            ],
+            "countries": [
+              "Japan"
+            ],
+            "runtime": 99,
+            "popularity": 25.6228,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.1,
+            "tmdb_vote_count": 6,
+            "theatrical_release_date": "2026-12-03",
+            "digital_release_date": "2026-12-03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_bdd6a795c251",
+      "title": "Тайны",
+      "original_title": "Secrets",
+      "year": 2026,
+      "overview": "«Тайны» — французский фильм 1943 года режиссёра Пьера Бланшара, первая из всего двух его работ в кино как режиссёра, адаптированная экранизация пьесы И. С. Тургенева «Месяц в деревне».",
+      "poster": "https://images.metahub.space/poster/small/tt31024997/img",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "runtime": 130,
+      "imdb_id": "tt31024997",
+      "tmdb_id": 1616675,
+      "imdb_rating": 5.7,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.5,
+      "tmdb_vote_count": 7,
+      "popularity": 24.667,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": null,
+      "digital_release_date": "2026-12-03",
+      "first_detected_at": "2026-12-04T04:31:45.691951+00:00",
+      "last_updated_at": "2026-12-05T18:09:37.372636+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "53366ec3e3979a08",
+          "movie_id": "m_bdd6a795c251",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-03",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Тайны",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Бывшая секс-работница строит спокойную жизнь для своей дочери, но возвращается её жестокий бывший партнёр — он угрожает всему, что она пыталась защитить, и вынуждает её встретиться лицом к лицу с прошлым.",
+            "poster": "https://image.tmdb.org/t/p/w500/GUku1L12A2adz2f3wzznYAEi3s.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+            "genres": [
+              "триллер",
+              "драма"
+            ],
+            "countries": [
+              "Indonesia"
+            ],
+            "runtime": 130,
+            "popularity": 24.667,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.5,
+            "tmdb_vote_count": 7,
+            "theatrical_release_date": "2026-11-29",
+            "digital_release_date": "2026-12-03"
+          }
+        },
+        {
+          "id": "52b19a6dd0eab61b",
+          "movie_id": "m_bdd6a795c251",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-03T18:52:21+00:00",
+          "detected_at": "2026-12-04T04:31:45.691951+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Sub",
+          "raw_title": "Тайны / Secrets (2026) WEB-DL 1080p | Sub",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Sub",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
     {
       "id": "m_8c32fcbcc484",
       "title": "Жизнь Чака",

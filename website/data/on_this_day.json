@@ -2,6 +2,21 @@
  "12-04": {
   "2026": [
    {
+    "id": "tt48503221",
+    "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+    "digital_release_date": "2026-12-04",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt34382912",
     "title": "Галеристка",
     "original_title": "The Gallerist",
@@ -11,9 +26,9 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
-    "has_4k": false,
-    "has_hdr": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
     "has_ru_audio": false
    },
    {
@@ -120,6 +135,25 @@
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true
+   }
+  ]
+ },
+ "12-03": {
+  "2026": [
+   {
+    "id": "tt39107065",
+    "title": "僕の狂ったフェミ彼女",
+    "original_title": "僕の狂ったフェミ彼女",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+    "digital_release_date": "2026-12-03",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
    },
    {
     "id": "m_bdd6a795c251",
@@ -127,7 +161,7 @@
     "original_title": "Secrets",
     "year": 2026,
     "poster": "https://images.metahub.space/poster/small/tt31024997/img",
-    "digital_release_date": null,
+    "digital_release_date": "2026-12-03",
     "imdb_rating": 5.7,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
@@ -135,6 +169,51 @@
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": false
+   },
+   {
+    "id": "m_8c32fcbcc484",
+    "title": "Жизнь Чака",
+    "original_title": "The Life of Chuck",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt12908150/img",
+    "digital_release_date": null,
+    "imdb_rating": 7.3,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_c9d2d53a973b",
+    "title": "Легенда о Вильгельме Телле",
+    "original_title": "William Tell",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt22478818/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.7,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": true,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_ed680be9d854",
+    "title": "Призрак в клетке",
+    "original_title": "Hantu Dalam Sel",
+    "year": 2026,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
    }
   ]
  },
@@ -258,7 +337,7 @@
     "digital_release_date": null,
     "imdb_rating": 8.3,
     "imdb_vote_count": null,
-    "best_quality": "WEBRip",
+    "best_quality": "WEB-DL",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
@@ -274,8 +353,8 @@
     "imdb_rating": 7.5,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
    },
@@ -486,6 +565,21 @@
  },
  "11-26": {
   "2026": [
+   {
+    "id": "tt46076014",
+    "title": "The JLO Show",
+    "original_title": "The JLO Show",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
+    "digital_release_date": "2026-11-26",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
    {
     "id": "tt42576213",
     "title": "Sidelined 3: End Game",
@@ -9084,49 +9178,34 @@
    }
   ]
  },
- "12-03": {
+ "12-05": {
   "2026": [
    {
-    "id": "m_8c32fcbcc484",
-    "title": "Жизнь Чака",
-    "original_title": "The Life of Chuck",
-    "year": 2024,
-    "poster": "https://images.metahub.space/poster/small/tt12908150/img",
-    "digital_release_date": null,
-    "imdb_rating": 7.3,
-    "imdb_vote_count": null,
-    "best_quality": "unknown",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": true,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_c9d2d53a973b",
-    "title": "Легенда о Вильгельме Телле",
-    "original_title": "William Tell",
-    "year": 2024,
-    "poster": "https://images.metahub.space/poster/small/tt22478818/img",
-    "digital_release_date": null,
-    "imdb_rating": 5.7,
-    "imdb_vote_count": null,
-    "best_quality": "unknown",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": true,
-    "has_ru_audio": false
-   },
-   {
-    "id": "m_ed680be9d854",
-    "title": "Призрак в клетке",
-    "original_title": "Hantu Dalam Sel",
+    "id": "m_e02185a29b58",
+    "title": "Скала Фрэгглов: Праздничный подарок",
+    "original_title": "Fraggle Rock: A Holiday Gift",
     "year": 2026,
-    "poster": null,
+    "poster": "https://images.metahub.space/poster/small/tt50901529/img",
     "digital_release_date": null,
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "unknown",
+    "best_quality": "WEB-DL",
     "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_c1c3dfeca02d",
+    "title": "Пункт назначения: Мост №13",
+    "original_title": "Tumbal Proyek / Project Sacrifice",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt38497679/img",
+    "digital_release_date": null,
+    "imdb_rating": 4.1,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true

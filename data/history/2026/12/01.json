@@ -217,9 +217,9 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
-      "last_updated_at": "2026-12-01T05:53:19.355200+00:00",
+      "last_updated_at": "2026-12-05T18:09:40.403952+00:00",
       "status": "WEB_RELEASE",
-      "best_quality": "WEBRip",
+      "best_quality": "WEB-DL",
       "best_resolution": "1080p",
       "has_4k": false,
       "has_hdr": false,
@@ -272,6 +272,30 @@
             "release_group": null,
             "is_secondary_signal": true
           }
+        },
+        {
+          "id": "fdfa416be380d277",
+          "movie_id": "m_64c1cfea8ca0",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T15:32:37+00:00",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Однажды на Ближнем Востоке / Huan ying lai Long can guan / Once Upon a Time in the Middle East (2026) WEB-DLRip | A | Сербин",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
         }
       ]
     },
@@ -303,11 +327,11 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
-      "last_updated_at": "2026-12-05T08:00:21.782773+00:00",
-      "status": "WEB_RELEASE",
+      "last_updated_at": "2026-12-05T18:09:43.049457+00:00",
+      "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
-      "best_resolution": "1080p",
-      "has_4k": false,
+      "best_resolution": "2160p",
+      "has_4k": true,
       "has_hdr": true,
       "has_ru_audio": true,
       "events": [
@@ -472,6 +496,54 @@
           "details": {
             "quality": "WEB-DL",
             "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDrezka Studio",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "99ed05005e7c1358",
+          "movie_id": "m_e6ba08595170",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T11:01:25+00:00",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDrezka Studio",
+          "raw_title": "Клэйфейс / Clayface (2026) UHD WEB-DL 2160p от NiTrID | 4K | SDR | D, P | HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDrezka Studio",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "fedf37b3049e6e29",
+          "movie_id": "m_e6ba08595170",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T11:56:11+00:00",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDrezka Studio",
+          "raw_title": "Клэйфейс / Clayface (2026) WEB-DLRip-AVC от DoMiNo & селезень | D, P | HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
             "hdr": null,
             "audio": null,
             "language": "RU",

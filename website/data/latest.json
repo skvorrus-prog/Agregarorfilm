@@ -1,5 +1,81 @@
 [
  {
+  "id": "tt48503221",
+  "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+  "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+  "genres": [
+   "мультфильм",
+   "комедия",
+   "семейный"
+  ],
+  "countries": [
+   "United States",
+   "Canada"
+  ],
+  "runtime": 74,
+  "imdb_id": "tt48503221",
+  "tmdb_id": 1519780,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 5.8,
+  "tmdb_vote_count": 5,
+  "popularity": 18.9639,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-12-04",
+  "digital_release_date": "2026-12-04",
+  "first_detected_at": "2026-12-05T18:09:30.088328+00:00",
+  "last_updated_at": "2026-12-05T18:09:37.271886+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "4740729f7fce3a39",
+    "movie_id": "tt48503221",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-04",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+     "genres": [
+      "мультфильм",
+      "комедия",
+      "семейный"
+     ],
+     "countries": [
+      "United States",
+      "Canada"
+     ],
+     "runtime": 74,
+     "popularity": 18.9639,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 5.8,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-12-04",
+     "digital_release_date": "2026-12-04"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt34382912",
   "title": "Галеристка",
   "original_title": "The Gallerist",
@@ -20,19 +96,19 @@
   "tmdb_id": 1379537,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.891,
-  "tmdb_vote_count": 23,
+  "tmdb_rating": 6.227,
+  "tmdb_vote_count": 33,
   "popularity": 74.22,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
   "first_detected_at": "2026-12-04T15:01:37.019289+00:00",
-  "last_updated_at": "2026-12-04T15:01:43.547953+00:00",
-  "status": "WEB_RELEASE",
+  "last_updated_at": "2026-12-05T18:09:43.055109+00:00",
+  "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
+  "best_resolution": "2160p",
+  "has_4k": true,
+  "has_hdr": true,
   "has_ru_audio": false,
   "events": [
    {
@@ -69,6 +145,102 @@
      "tmdb_vote_count": 5,
      "theatrical_release_date": "2026-12-04",
      "digital_release_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "4cc49b3af9a27aa0",
+    "movie_id": "tt34382912",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-05T09:41:08+00:00",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Галеристка / The Gallerist (2026) WEB-DL 1080p от New-Team | P | Смотри кино",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": null,
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "930b7542afa94d60",
+    "movie_id": "tt34382912",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-05T10:33:07+00:00",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "720p",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Галеристка / The Gallerist (2026) WEB-DL 720p от New-Team | P | Смотри кино",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "720p",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": null,
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "96fb7cecb8698a7a",
+    "movie_id": "tt34382912",
+    "event_type": "UHD_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-05T10:34:22+00:00",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "2160p",
+    "hdr": "Dolby Vision / HDR10",
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Галеристка / The Gallerist (2026) UHD WEB-DL 2160p | HDR10 | Dolby Vision P8 | Р | Смотри кино",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "2160p",
+     "hdr": "Dolby Vision / HDR10",
+     "audio": null,
+     "language": null,
+     "release_group": null,
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "4b137b780bde4e19",
+    "movie_id": "tt34382912",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-05T14:25:12+00:00",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Галеристка / The Gallerist (2026) WEB-DLRip-AVC от DoMiNo & селезень | P | Смотри кино",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "unknown",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": null,
+     "is_secondary_signal": true
     }
    }
   ]
@@ -150,6 +322,174 @@
   ]
  },
  {
+  "id": "tt39107065",
+  "title": "僕の狂ったフェミ彼女",
+  "original_title": "僕の狂ったフェミ彼女",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+  "genres": [
+   "мелодрама",
+   "комедия"
+  ],
+  "countries": [
+   "Japan"
+  ],
+  "runtime": 99,
+  "imdb_id": "tt39107065",
+  "tmdb_id": 1591961,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 6.1,
+  "tmdb_vote_count": 6,
+  "popularity": 25.6228,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-12-03",
+  "digital_release_date": "2026-12-03",
+  "first_detected_at": "2026-12-05T18:09:30.088328+00:00",
+  "last_updated_at": "2026-12-05T18:09:37.359831+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "68b2de00727b85a8",
+    "movie_id": "tt39107065",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-03",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "僕の狂ったフェミ彼女",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+     "genres": [
+      "мелодрама",
+      "комедия"
+     ],
+     "countries": [
+      "Japan"
+     ],
+     "runtime": 99,
+     "popularity": 25.6228,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 6.1,
+     "tmdb_vote_count": 6,
+     "theatrical_release_date": "2026-12-03",
+     "digital_release_date": "2026-12-03"
+    }
+   }
+  ]
+ },
+ {
+  "id": "m_bdd6a795c251",
+  "title": "Тайны",
+  "original_title": "Secrets",
+  "year": 2026,
+  "overview": "«Тайны» — французский фильм 1943 года режиссёра Пьера Бланшара, первая из всего двух его работ в кино как режиссёра, адаптированная экранизация пьесы И. С. Тургенева «Месяц в деревне».",
+  "poster": "https://images.metahub.space/poster/small/tt31024997/img",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "countries": [
+   "United Kingdom"
+  ],
+  "runtime": 130,
+  "imdb_id": "tt31024997",
+  "tmdb_id": 1616675,
+  "imdb_rating": 5.7,
+  "imdb_vote_count": null,
+  "tmdb_rating": 5.5,
+  "tmdb_vote_count": 7,
+  "popularity": 24.667,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": null,
+  "digital_release_date": "2026-12-03",
+  "first_detected_at": "2026-12-04T04:31:45.691951+00:00",
+  "last_updated_at": "2026-12-05T18:09:37.372636+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "1080p",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "53366ec3e3979a08",
+    "movie_id": "m_bdd6a795c251",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-03",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Тайны",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "Бывшая секс-работница строит спокойную жизнь для своей дочери, но возвращается её жестокий бывший партнёр — он угрожает всему, что она пыталась защитить, и вынуждает её встретиться лицом к лицу с прошлым.",
+     "poster": "https://image.tmdb.org/t/p/w500/GUku1L12A2adz2f3wzznYAEi3s.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+     "genres": [
+      "триллер",
+      "драма"
+     ],
+     "countries": [
+      "Indonesia"
+     ],
+     "runtime": 130,
+     "popularity": 24.667,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 5.5,
+     "tmdb_vote_count": 7,
+     "theatrical_release_date": "2026-11-29",
+     "digital_release_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "52b19a6dd0eab61b",
+    "movie_id": "m_bdd6a795c251",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-03T18:52:21+00:00",
+    "detected_at": "2026-12-04T04:31:45.691951+00:00",
+    "quality": "WEB-DL",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": "Sub",
+    "raw_title": "Тайны / Secrets (2026) WEB-DL 1080p | Sub",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": "Sub",
+     "is_secondary_signal": true
+    }
+   }
+  ]
+ },
+ {
   "id": "m_30d17a5c6267",
   "title": "Бесконечные праздники",
   "original_title": "In a Holidaze",
@@ -169,9 +509,9 @@
   "tmdb_id": 1588626,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.0,
-  "tmdb_vote_count": 36,
-  "popularity": 55.6071,
+  "tmdb_rating": 6.859,
+  "tmdb_vote_count": 40,
+  "popularity": 53.3716,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-02",
@@ -292,8 +632,8 @@
   "tmdb_id": 1137888,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.252,
-  "tmdb_vote_count": 125,
+  "tmdb_rating": 6.2,
+  "tmdb_vote_count": 131,
   "popularity": 169.1086,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-02",
@@ -605,8 +945,8 @@
   "tmdb_id": 1594516,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.464,
-  "tmdb_vote_count": 28,
+  "tmdb_rating": 7.344,
+  "tmdb_vote_count": 32,
   "popularity": 23.0927,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-28",
@@ -856,8 +1196,8 @@
   "tmdb_id": 1506401,
   "imdb_rating": 7.4,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.825,
-  "tmdb_vote_count": 20,
+  "tmdb_rating": 7.738,
+  "tmdb_vote_count": 21,
   "popularity": 21.6771,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -975,8 +1315,8 @@
   "tmdb_id": 1480665,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.673,
-  "tmdb_vote_count": 127,
+  "tmdb_rating": 6.694,
+  "tmdb_vote_count": 129,
   "popularity": 63.6866,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -1225,6 +1565,78 @@
   ]
  },
  {
+  "id": "tt46076014",
+  "title": "The JLO Show",
+  "original_title": "The JLO Show",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
+  "genres": [
+   "музыка",
+   "телевизионный фильм"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 110,
+  "imdb_id": "tt46076014",
+  "tmdb_id": 1773727,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 5.3,
+  "tmdb_vote_count": 5,
+  "popularity": 2.7911,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-26",
+  "digital_release_date": "2026-11-26",
+  "first_detected_at": "2026-12-05T18:09:30.088328+00:00",
+  "last_updated_at": "2026-12-05T18:09:37.491458+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "6539b195765c65eb",
+    "movie_id": "tt46076014",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-11-26",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "The JLO Show",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
+     "genres": [
+      "музыка",
+      "телевизионный фильм"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 110,
+     "popularity": 2.7911,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 5.3,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-11-26",
+     "digital_release_date": "2026-11-26"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt42576213",
   "title": "Sidelined 3: End Game",
   "original_title": "Sidelined 3: End Game",
@@ -1317,7 +1729,7 @@
   "imdb_rating": null,
   "imdb_vote_count": null,
   "tmdb_rating": 7.8,
-  "tmdb_vote_count": 143,
+  "tmdb_vote_count": 152,
   "popularity": 69.4635,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-24",
@@ -2033,7 +2445,7 @@
   "theatrical_release_date": "2026-10-28",
   "digital_release_date": "2026-11-24",
   "first_detected_at": "2026-11-27T01:47:03.815451+00:00",
-  "last_updated_at": "2026-12-05T08:00:21.776473+00:00",
+  "last_updated_at": "2026-12-05T18:09:40.428479+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -2172,6 +2584,54 @@
     "details": {
      "quality": "WEB-DL",
      "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "HDrezka Studio",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "fee7de211bb11336",
+    "movie_id": "tt9213874",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-05T13:16:42+00:00",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "720p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "HDrezka Studio",
+    "raw_title": "Заводчица / Breeder (2026) WEB-DL 720p от New-Team | D, Р | HDrezka Studio",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "720p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "HDrezka Studio",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "1075db01949456db",
+    "movie_id": "tt9213874",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-05T16:09:20+00:00",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "HDrezka Studio",
+    "raw_title": "Заводчица / Breeder (2026) WEB-DLRip-AVC от DoMiNo & селезень | D, Р | HDrezka Studio",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "unknown",
      "hdr": null,
      "audio": null,
      "language": "RU",
@@ -2544,7 +3004,7 @@
   "imdb_rating": null,
   "imdb_vote_count": null,
   "tmdb_rating": 6.229,
-  "tmdb_vote_count": 140,
+  "tmdb_vote_count": 144,
   "popularity": 24.9689,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-23",
@@ -6087,7 +6547,7 @@
   "theatrical_release_date": null,
   "digital_release_date": "2026-11-11",
   "first_detected_at": "2026-11-06T19:30:15.456048+00:00",
-  "last_updated_at": "2026-12-03T02:37:42.398904+00:00",
+  "last_updated_at": "2026-12-05T18:09:40.445355+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -6511,6 +6971,30 @@
     "language": "RU",
     "release_group": "IMAX",
     "raw_title": "Уличный боец / Street Fighter (2026) WEB-DLRip от NiTrID | D | Продубляж | IMAX",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "unknown",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "IMAX",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "b0fcedacedb866e3",
+    "movie_id": "m_7dad820b1111",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-05T12:22:27+00:00",
+    "detected_at": "2026-12-05T18:09:30.088328+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "IMAX",
+    "raw_title": "Уличный боец / Street Fighter (2026) WEB-DLRip-AVC от ExKinoRay | D | Продубляж | IMAX",
     "details": {
      "quality": "WEB-DL",
      "resolution": "unknown",
@@ -7386,296 +7870,6 @@
      ],
      "imdb_rating": null,
      "runtime": null
-    }
-   }
-  ]
- },
- {
-  "id": "tt38789002",
-  "title": "Frequency of Fear",
-  "original_title": "Frequency of Fear",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/aUAHtBalyuiMMu8dz2iJN90kYm6.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/uhPybdQtmsHmzU7Fc3R8zaW1jZF.jpg",
-  "genres": [
-   "драма",
-   "триллер"
-  ],
-  "countries": [
-   "Israel"
-  ],
-  "runtime": 72,
-  "imdb_id": "tt38789002",
-  "tmdb_id": 1570467,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 9.3,
-  "tmdb_vote_count": 6,
-  "popularity": 8.4749,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-05",
-  "digital_release_date": "2026-11-05",
-  "first_detected_at": "2026-11-14T22:35:07.623345+00:00",
-  "last_updated_at": "2026-11-14T22:35:14.954950+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "91c69e74c55cb6bb",
-    "movie_id": "tt38789002",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-05",
-    "detected_at": "2026-11-14T22:35:07.623345+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Frequency of Fear",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/aUAHtBalyuiMMu8dz2iJN90kYm6.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/uhPybdQtmsHmzU7Fc3R8zaW1jZF.jpg",
-     "genres": [
-      "драма",
-      "триллер"
-     ],
-     "countries": [
-      "Israel"
-     ],
-     "runtime": 72,
-     "popularity": 16.7325,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 9.2,
-     "tmdb_vote_count": 5,
-     "theatrical_release_date": "2026-11-05",
-     "digital_release_date": "2026-11-05"
-    }
-   }
-  ]
- },
- {
-  "id": "tt39750664",
-  "title": "แก๊งโอเวอร์",
-  "original_title": "แก๊งโอเวอร์",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/bA9gZIKZURHgOnQnE3UNVgv8JkR.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/5pMZA0EdgE66jcSCkfDCAtWiizk.jpg",
-  "genres": [
-   "боевик",
-   "приключения",
-   "комедия"
-  ],
-  "countries": [
-   "Thailand"
-  ],
-  "runtime": 116,
-  "imdb_id": "tt39750664",
-  "tmdb_id": 1630420,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 5.917,
-  "tmdb_vote_count": 6,
-  "popularity": 7.6767,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-04",
-  "digital_release_date": "2026-11-05",
-  "first_detected_at": "2026-11-14T01:29:14.539402+00:00",
-  "last_updated_at": "2026-11-14T01:29:21.426014+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "541acc496a765c85",
-    "movie_id": "tt39750664",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-05",
-    "detected_at": "2026-11-14T01:29:14.539402+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "แก๊งโอเวอร์",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/bA9gZIKZURHgOnQnE3UNVgv8JkR.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/5pMZA0EdgE66jcSCkfDCAtWiizk.jpg",
-     "genres": [
-      "боевик",
-      "приключения",
-      "комедия"
-     ],
-     "countries": [
-      "Thailand"
-     ],
-     "runtime": 116,
-     "popularity": 22.179,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 6.7,
-     "tmdb_vote_count": 5,
-     "theatrical_release_date": "2026-11-04",
-     "digital_release_date": "2026-11-05"
-    }
-   }
-  ]
- },
- {
-  "id": "tt39219651",
-  "title": "The 12 Dates of Christmas",
-  "original_title": "The 12 Dates of Christmas",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-  "genres": [
-   "комедия",
-   "мелодрама"
-  ],
-  "countries": [
-   "United States of America"
-  ],
-  "runtime": 0,
-  "imdb_id": "tt39219651",
-  "tmdb_id": 1600653,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 5.733,
-  "tmdb_vote_count": 15,
-  "popularity": 6.5252,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-05",
-  "digital_release_date": "2026-11-05",
-  "first_detected_at": "2026-11-09T22:29:14.622093+00:00",
-  "last_updated_at": "2026-11-09T22:29:21.686086+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "08292fa8d0f6f7ce",
-    "movie_id": "tt39219651",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-05",
-    "detected_at": "2026-11-09T22:29:14.622093+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "The 12 Dates of Christmas",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-     "genres": [
-      "комедия",
-      "мелодрама"
-     ],
-     "countries": [
-      "United States of America"
-     ],
-     "runtime": 0,
-     "popularity": 10.617,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 6.667,
-     "tmdb_vote_count": 6,
-     "theatrical_release_date": "2026-11-05",
-     "digital_release_date": "2026-11-05"
-    }
-   }
-  ]
- },
- {
-  "id": "tt39400541",
-  "title": "余命一年、男をかう",
-  "original_title": "余命一年、男をかう",
-  "year": 2026,
-  "overview": "Всю жизнь Юи экономила и копила деньги. Однажды она получает смертельный диагноз и узнаёт, что жить ей осталось примерно год. Женщина чувствует облегчение, что ей больше не нужно волноваться о будущем, и решает заплатить профессиональному хосту, чтобы он развлекал её всю оставшуюся жизнь.",
-  "poster": "https://image.tmdb.org/t/p/w500/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
-  "genres": [
-   "мелодрама",
-   "драма"
-  ],
-  "countries": [
-   "Japan"
-  ],
-  "runtime": 109,
-  "imdb_id": "tt39400541",
-  "tmdb_id": 1654940,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 7.143,
-  "tmdb_vote_count": 28,
-  "popularity": 23.3166,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-05",
-  "digital_release_date": "2026-11-05",
-  "first_detected_at": "2026-11-06T11:06:36.033177+00:00",
-  "last_updated_at": "2026-11-06T11:06:43.197832+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "a22418b1da5b54dc",
-    "movie_id": "tt39400541",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-05",
-    "detected_at": "2026-11-06T11:06:36.033177+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "余命一年、男をかう",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
-     "genres": [
-      "мелодрама",
-      "драма"
-     ],
-     "countries": [
-      "Japan"
-     ],
-     "runtime": 109,
-     "popularity": 25.8021,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 6.7,
-     "tmdb_vote_count": 5,
-     "theatrical_release_date": "2026-11-05",
-     "digital_release_date": "2026-11-05"
     }
    }
   ]

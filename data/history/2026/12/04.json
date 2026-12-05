@@ -3,6 +3,82 @@
   "count": 9,
   "movies": [
     {
+      "id": "tt48503221",
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "genres": [
+        "мультфильм",
+        "комедия",
+        "семейный"
+      ],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "runtime": 74,
+      "imdb_id": "tt48503221",
+      "tmdb_id": 1519780,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.8,
+      "tmdb_vote_count": 5,
+      "popularity": 18.9639,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-04",
+      "digital_release_date": "2026-12-04",
+      "first_detected_at": "2026-12-05T18:09:30.088328+00:00",
+      "last_updated_at": "2026-12-05T18:09:37.271886+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "4740729f7fce3a39",
+          "movie_id": "tt48503221",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-04",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Diary of a Wimpy Kid Christmas: The Getaway",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+            "genres": [
+              "мультфильм",
+              "комедия",
+              "семейный"
+            ],
+            "countries": [
+              "United States",
+              "Canada"
+            ],
+            "runtime": 74,
+            "popularity": 18.9639,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.8,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-12-04",
+            "digital_release_date": "2026-12-04"
+          }
+        }
+      ]
+    },
+    {
       "id": "tt34382912",
       "title": "Галеристка",
       "original_title": "The Gallerist",
@@ -23,19 +99,19 @@
       "tmdb_id": 1379537,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.891,
-      "tmdb_vote_count": 23,
+      "tmdb_rating": 6.227,
+      "tmdb_vote_count": 33,
       "popularity": 74.22,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-04",
       "digital_release_date": "2026-12-04",
       "first_detected_at": "2026-12-04T15:01:37.019289+00:00",
-      "last_updated_at": "2026-12-04T15:01:43.547953+00:00",
-      "status": "WEB_RELEASE",
+      "last_updated_at": "2026-12-05T18:09:43.055109+00:00",
+      "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
+      "best_resolution": "2160p",
+      "has_4k": true,
+      "has_hdr": true,
       "has_ru_audio": false,
       "events": [
         {
@@ -72,6 +148,102 @@
             "tmdb_vote_count": 5,
             "theatrical_release_date": "2026-12-04",
             "digital_release_date": "2026-12-04"
+          }
+        },
+        {
+          "id": "4cc49b3af9a27aa0",
+          "movie_id": "tt34382912",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T09:41:08+00:00",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Галеристка / The Gallerist (2026) WEB-DL 1080p от New-Team | P | Смотри кино",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "930b7542afa94d60",
+          "movie_id": "tt34382912",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T10:33:07+00:00",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Галеристка / The Gallerist (2026) WEB-DL 720p от New-Team | P | Смотри кино",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "96fb7cecb8698a7a",
+          "movie_id": "tt34382912",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T10:34:22+00:00",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": "Dolby Vision / HDR10",
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Галеристка / The Gallerist (2026) UHD WEB-DL 2160p | HDR10 | Dolby Vision P8 | Р | Смотри кино",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
+            "hdr": "Dolby Vision / HDR10",
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "4b137b780bde4e19",
+          "movie_id": "tt34382912",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T14:25:12+00:00",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Галеристка / The Gallerist (2026) WEB-DLRip-AVC от DoMiNo & селезень | P | Смотри кино",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
           }
         }
       ]
@@ -502,67 +674,6 @@
             "audio": null,
             "language": "RU",
             "release_group": "D",
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "m_bdd6a795c251",
-      "title": "Тайны",
-      "original_title": "Secrets",
-      "year": 2026,
-      "overview": "«Тайны» — французский фильм 1943 года режиссёра Пьера Бланшара, первая из всего двух его работ в кино как режиссёра, адаптированная экранизация пьесы И. С. Тургенева «Месяц в деревне».",
-      "poster": "https://images.metahub.space/poster/small/tt31024997/img",
-      "backdrop": null,
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "runtime": null,
-      "imdb_id": "tt31024997",
-      "tmdb_id": null,
-      "imdb_rating": 5.7,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-12-04T04:31:45.691951+00:00",
-      "last_updated_at": "2026-12-04T04:31:54.436390+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "1080p",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "52b19a6dd0eab61b",
-          "movie_id": "m_bdd6a795c251",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-03T18:52:21+00:00",
-          "detected_at": "2026-12-04T04:31:45.691951+00:00",
-          "quality": "WEB-DL",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "Sub",
-          "raw_title": "Тайны / Secrets (2026) WEB-DL 1080p | Sub",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "Sub",
             "is_secondary_signal": true
           }
         }
