@@ -1,10 +1,10 @@
 {
   "total_releases": 654,
-  "web_dl_count": 494,
-  "bluray_count": 128,
+  "web_dl_count": 493,
+  "bluray_count": 129,
   "four_k_count": 91,
-  "hdr_count": 121,
-  "ru_audio_count": 293,
+  "hdr_count": 122,
+  "ru_audio_count": 294,
   "avg_rating": 6.43,
   "rated_movies_count": 600,
   "by_year": {
@@ -26,8 +26,8 @@
     "2026-12": 26
   },
   "by_quality": {
-    "WEB-DL": 448,
-    "BluRay": 117,
+    "WEB-DL": 447,
+    "BluRay": 118,
     "WEBRip": 46,
     "unknown": 32,
     "REMUX": 11
