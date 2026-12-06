@@ -1,5 +1,77 @@
 [
  {
+  "id": "tt43682722",
+  "title": "14-я",
+  "original_title": "14TH",
+  "year": 2026,
+  "overview": "Кто имеет право быть своим? В документальном фильме исследуются принципы 14-й поправки к Конституции США. Режиссер — Ава Дюверней, номинант на премию Oscar®.",
+  "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+  "genres": [
+   "документальный",
+   "история"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 108,
+  "imdb_id": "tt43682722",
+  "tmdb_id": 1732479,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 5.1,
+  "tmdb_vote_count": 5,
+  "popularity": 9.0398,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-27",
+  "digital_release_date": "2026-12-04",
+  "first_detected_at": "2026-12-06T17:58:53.879304+00:00",
+  "last_updated_at": "2026-12-06T17:59:00.773112+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "2e7cca153b859449",
+    "movie_id": "tt43682722",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-04",
+    "detected_at": "2026-12-06T17:58:53.879304+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "14-я",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "Кто имеет право быть своим? В документальном фильме исследуются принципы 14-й поправки к Конституции США. Режиссер — Ава Дюверней, номинант на премию Oscar®.",
+     "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+     "genres": [
+      "документальный",
+      "история"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 108,
+     "popularity": 9.0398,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 5.1,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-11-27",
+     "digital_release_date": "2026-12-04"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt48503221",
   "title": "Diary of a Wimpy Kid Christmas: The Getaway",
   "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
@@ -21,7 +93,7 @@
   "tmdb_id": 1519780,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.286,
+  "tmdb_rating": 6.3,
   "tmdb_vote_count": 7,
   "popularity": 25.1519,
   "popularity_source": "TMDB",
@@ -96,8 +168,8 @@
   "tmdb_id": 1379537,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.433,
-  "tmdb_vote_count": 45,
+  "tmdb_rating": 6.531,
+  "tmdb_vote_count": 48,
   "popularity": 87.7527,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
@@ -341,8 +413,8 @@
   "tmdb_id": 1591961,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.2,
-  "tmdb_vote_count": 9,
+  "tmdb_rating": 6.55,
+  "tmdb_vote_count": 10,
   "popularity": 23.2453,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-03",
@@ -413,7 +485,7 @@
   "tmdb_id": 1616675,
   "imdb_rating": 5.7,
   "imdb_vote_count": null,
-  "tmdb_rating": 5.95,
+  "tmdb_rating": 6.0,
   "tmdb_vote_count": 10,
   "popularity": 24.784,
   "popularity_source": "TMDB",
@@ -509,8 +581,8 @@
   "tmdb_id": 1588626,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.603,
-  "tmdb_vote_count": 58,
+  "tmdb_rating": 6.581,
+  "tmdb_vote_count": 62,
   "popularity": 56.6554,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -632,14 +704,14 @@
   "tmdb_id": 1137888,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.451,
-  "tmdb_vote_count": 174,
+  "tmdb_rating": 6.514,
+  "tmdb_vote_count": 182,
   "popularity": 187.8778,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-02",
   "digital_release_date": "2026-12-02",
   "first_detected_at": "2026-12-03T02:37:30.945899+00:00",
-  "last_updated_at": "2026-12-04T04:31:55.449262+00:00",
+  "last_updated_at": "2026-12-06T17:59:19.678237+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -851,6 +923,30 @@
      "release_group": "WinMedia",
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "259593458c50b024",
+    "movie_id": "tt16995302",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-06T10:18:49+00:00",
+    "detected_at": "2026-12-06T17:58:53.879304+00:00",
+    "quality": "WEB-DL",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": null,
+    "raw_title": "Человек с мешком / The Man with the Bag (2026) WEB-DL 1080p | D, Р | WinMedia, TVShows",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": null,
+     "is_secondary_signal": true
+    }
    }
   ]
  },
@@ -945,8 +1041,8 @@
   "tmdb_id": 1594516,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.375,
-  "tmdb_vote_count": 36,
+  "tmdb_rating": 7.461,
+  "tmdb_vote_count": 38,
   "popularity": 23.5623,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-28",
@@ -1049,8 +1145,8 @@
   "tmdb_id": 1741419,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.0,
-  "tmdb_vote_count": 11,
+  "tmdb_rating": 6.208,
+  "tmdb_vote_count": 12,
   "popularity": 4.2415,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-28",
@@ -1315,9 +1411,9 @@
   "tmdb_id": 1480665,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.691,
-  "tmdb_vote_count": 136,
-  "popularity": 63.6866,
+  "tmdb_rating": 6.634,
+  "tmdb_vote_count": 142,
+  "popularity": 54.268,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-11-27",
@@ -1565,6 +1661,74 @@
   ]
  },
  {
+  "id": "tt28769441",
+  "title": "The Pond",
+  "original_title": "The Pond",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/tEYYUC45t7nWITVt2PUZjh9foPE.jpg",
+  "genres": [
+   "ужасы",
+   "триллер"
+  ],
+  "countries": [],
+  "runtime": 90,
+  "imdb_id": "tt28769441",
+  "tmdb_id": 1814949,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 5.0,
+  "tmdb_vote_count": 5,
+  "popularity": 3.0106,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-26",
+  "digital_release_date": "2026-11-26",
+  "first_detected_at": "2026-12-06T17:58:53.879304+00:00",
+  "last_updated_at": "2026-12-06T17:59:00.842013+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "8d74a0b42854bf24",
+    "movie_id": "tt28769441",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-11-26",
+    "detected_at": "2026-12-06T17:58:53.879304+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "The Pond",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/tEYYUC45t7nWITVt2PUZjh9foPE.jpg",
+     "genres": [
+      "ужасы",
+      "триллер"
+     ],
+     "countries": [],
+     "runtime": 90,
+     "popularity": 3.0106,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 5.0,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-11-26",
+     "digital_release_date": "2026-11-26"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt46076014",
   "title": "The JLO Show",
   "original_title": "The JLO Show",
@@ -1728,8 +1892,8 @@
   "tmdb_id": 1280115,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.819,
-  "tmdb_vote_count": 163,
+  "tmdb_rating": 7.761,
+  "tmdb_vote_count": 165,
   "popularity": 66.7612,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-24",
@@ -2365,8 +2529,8 @@
   "tmdb_id": 1599329,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.7,
-  "tmdb_vote_count": 10,
+  "tmdb_rating": 6.571,
+  "tmdb_vote_count": 14,
   "popularity": 5.8313,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-24",
@@ -2980,8 +3144,8 @@
   "tmdb_id": 1829270,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 5.931,
-  "tmdb_vote_count": 29,
+  "tmdb_rating": 5.855,
+  "tmdb_vote_count": 31,
   "popularity": 3.4504,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-23",
@@ -5572,7 +5736,7 @@
   "theatrical_release_date": null,
   "digital_release_date": "2026-11-12",
   "first_detected_at": "2026-11-20T11:53:05.327577+00:00",
-  "last_updated_at": "2026-11-24T02:18:58.900618+00:00",
+  "last_updated_at": "2026-12-06T17:59:19.697895+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -5716,6 +5880,30 @@
      "audio": null,
      "language": "RU",
      "release_group": "MUZOBOZ",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "ef146b129865ab0e",
+    "movie_id": "m_0bc3338f04da",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-06T09:35:30+00:00",
+    "detected_at": "2026-12-06T17:58:53.879304+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Никогда не сдавайся / Serangan Balik / Never Surrender (2026) WEB-DLRip-AVC от DoMiNo & селезень | A | Яроцкий",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "unknown",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": null,
      "is_secondary_signal": true
     }
    }
@@ -7747,177 +7935,6 @@
      "tmdb_vote_count": 5,
      "theatrical_release_date": "2026-10-23",
      "digital_release_date": "2026-11-06"
-    }
-   }
-  ]
- },
- {
-  "id": "tt48500521",
-  "title": "Desprotexida: el crimen de Pazos",
-  "original_title": "Desprotexida: el crimen de Pazos",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/uvwAKeTTf9s0k69xelRXQbs6Hb7.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/5DEE6tP6FOkgfjvoQYvjNjvt3cn.jpg",
-  "genres": [
-   "документальный",
-   "криминал"
-  ],
-  "countries": [
-   "Spain"
-  ],
-  "runtime": 65,
-  "imdb_id": "tt48500521",
-  "tmdb_id": 1794569,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 6.567,
-  "tmdb_vote_count": 15,
-  "popularity": 8.2433,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-06",
-  "digital_release_date": "2026-11-06",
-  "first_detected_at": "2026-11-09T22:29:14.622093+00:00",
-  "last_updated_at": "2026-11-09T22:29:21.617979+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "f7b51b487c3c2e2e",
-    "movie_id": "tt48500521",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-06",
-    "detected_at": "2026-11-09T22:29:14.622093+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Desprotexida: el crimen de Pazos",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/uvwAKeTTf9s0k69xelRXQbs6Hb7.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/5DEE6tP6FOkgfjvoQYvjNjvt3cn.jpg",
-     "genres": [
-      "документальный",
-      "криминал"
-     ],
-     "countries": [
-      "Spain"
-     ],
-     "runtime": 65,
-     "popularity": 14.4681,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 6.429,
-     "tmdb_vote_count": 7,
-     "theatrical_release_date": "2026-11-06",
-     "digital_release_date": "2026-11-06"
-    }
-   }
-  ]
- },
- {
-  "id": "tt27041231",
-  "title": "Маск",
-  "original_title": "Musk",
-  "year": 2026,
-  "overview": "Проницательный взгляд на то, что скрывается за легендой об Илоне Маске — самом прославленном в мире «изобретателе-предпринимателе», который оказывает огромное влияние на мир, в котором мы все живем.",
-  "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
-  "genres": [
-   "документальный"
-  ],
-  "countries": [
-   "United States of America"
-  ],
-  "runtime": 235,
-  "imdb_id": "tt27041231",
-  "tmdb_id": 1096228,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 6.485,
-  "tmdb_vote_count": 34,
-  "popularity": 14.3602,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-10-09",
-  "digital_release_date": "2026-11-06",
-  "first_detected_at": "2026-11-06T01:37:07.590940+00:00",
-  "last_updated_at": "2026-11-10T07:28:42.093910+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "1b7f0f354edf93b6",
-    "movie_id": "tt27041231",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-06",
-    "detected_at": "2026-11-06T01:37:07.590940+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Маск",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "Проницательный взгляд на то, что скрывается за легендой об Илоне Маске — самом прославленном в мире «изобретателе-предпринимателе», который оказывает огромное влияние на мир, в котором мы все живем.",
-     "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
-     "genres": [
-      "документальный"
-     ],
-     "countries": [
-      "United States of America"
-     ],
-     "runtime": 235,
-     "popularity": 4.4185,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 7.4,
-     "tmdb_vote_count": 7,
-     "theatrical_release_date": "2026-10-09",
-     "digital_release_date": "2026-11-06"
-    }
-   },
-   {
-    "id": "a3c9ee10fde79192",
-    "movie_id": "tt27041231",
-    "event_type": "RELEASE_DETECTED",
-    "source_name": "Cinemeta",
-    "source_release_date": null,
-    "detected_at": "2026-11-10T07:28:33.749122+00:00",
-    "quality": "unknown",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Musk (2026)",
-    "details": {
-     "title": "Musk",
-     "year": 2026,
-     "overview": "A thorough and unvarnished analysis of Elon Musk, a technology billionaire who serves as the CEO of Tesla, SpaceX, and Twitter.",
-     "poster": "https://images.metahub.space/poster/small/tt27041231/img",
-     "genres": [
-      "Documentary"
-     ],
-     "countries": [
-      "United States"
-     ],
-     "imdb_rating": null,
-     "runtime": null
     }
    }
   ]

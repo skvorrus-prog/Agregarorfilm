@@ -2,6 +2,21 @@
  "12-04": {
   "2026": [
    {
+    "id": "tt43682722",
+    "title": "14-я",
+    "original_title": "14TH",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+    "digital_release_date": "2026-12-04",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt48503221",
     "title": "Diary of a Wimpy Kid Christmas: The Getaway",
     "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
@@ -565,6 +580,21 @@
  },
  "11-26": {
   "2026": [
+   {
+    "id": "tt28769441",
+    "title": "The Pond",
+    "original_title": "The Pond",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
+    "digital_release_date": "2026-11-26",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
    {
     "id": "tt46076014",
     "title": "The JLO Show",
@@ -5829,8 +5859,8 @@
     "digital_release_date": "2026-09-22",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": false
@@ -9023,11 +9053,11 @@
     "digital_release_date": "2026-01-15",
     "imdb_rating": 7.8,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
+    "has_hdr": true,
+    "has_ru_audio": true
    },
    {
     "id": "tt34895535",
@@ -9178,6 +9208,55 @@
    }
   ]
  },
+ "12-06": {
+  "2026": [
+   {
+    "id": "m_a50935c20d59",
+    "title": "Нечестивая ночь",
+    "original_title": "Unholy Night",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt39386269/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.5,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_9b98b08885bf",
+    "title": "Суперучилка спасает джунгли",
+    "original_title": "Superjuffie in de jungle / Super Miss Saves the Jungle",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt35683453/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.1,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_5f3b57da710e",
+    "title": "Кровные Узы",
+    "original_title": "Ikatan Darah",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt38221401/img",
+    "digital_release_date": null,
+    "imdb_rating": 7.0,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   }
+  ]
+ },
  "12-05": {
   "2026": [
    {
@@ -9205,7 +9284,7 @@
     "imdb_rating": 4.1,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true

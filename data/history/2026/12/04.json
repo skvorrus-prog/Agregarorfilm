@@ -1,7 +1,79 @@
 {
   "date": "2026-12-04",
-  "count": 9,
+  "count": 10,
   "movies": [
+    {
+      "id": "tt43682722",
+      "title": "14-я",
+      "original_title": "14TH",
+      "year": 2026,
+      "overview": "Кто имеет право быть своим? В документальном фильме исследуются принципы 14-й поправки к Конституции США. Режиссер — Ава Дюверней, номинант на премию Oscar®.",
+      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+      "genres": [
+        "документальный",
+        "история"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 108,
+      "imdb_id": "tt43682722",
+      "tmdb_id": 1732479,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.1,
+      "tmdb_vote_count": 5,
+      "popularity": 9.0398,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-27",
+      "digital_release_date": "2026-12-04",
+      "first_detected_at": "2026-12-06T17:58:53.879304+00:00",
+      "last_updated_at": "2026-12-06T17:59:00.773112+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "2e7cca153b859449",
+          "movie_id": "tt43682722",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-04",
+          "detected_at": "2026-12-06T17:58:53.879304+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "14-я",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Кто имеет право быть своим? В документальном фильме исследуются принципы 14-й поправки к Конституции США. Режиссер — Ава Дюверней, номинант на премию Oscar®.",
+            "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+            "genres": [
+              "документальный",
+              "история"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 108,
+            "popularity": 9.0398,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.1,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-11-27",
+            "digital_release_date": "2026-12-04"
+          }
+        }
+      ]
+    },
     {
       "id": "tt48503221",
       "title": "Diary of a Wimpy Kid Christmas: The Getaway",
@@ -24,7 +96,7 @@
       "tmdb_id": 1519780,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.286,
+      "tmdb_rating": 6.3,
       "tmdb_vote_count": 7,
       "popularity": 25.1519,
       "popularity_source": "TMDB",
@@ -99,8 +171,8 @@
       "tmdb_id": 1379537,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.433,
-      "tmdb_vote_count": 45,
+      "tmdb_rating": 6.531,
+      "tmdb_vote_count": 48,
       "popularity": 87.7527,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-04",

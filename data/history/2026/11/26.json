@@ -1,7 +1,75 @@
 {
   "date": "2026-11-26",
-  "count": 9,
+  "count": 10,
   "movies": [
+    {
+      "id": "tt28769441",
+      "title": "The Pond",
+      "original_title": "The Pond",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tEYYUC45t7nWITVt2PUZjh9foPE.jpg",
+      "genres": [
+        "ужасы",
+        "триллер"
+      ],
+      "countries": [],
+      "runtime": 90,
+      "imdb_id": "tt28769441",
+      "tmdb_id": 1814949,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.0,
+      "tmdb_vote_count": 5,
+      "popularity": 3.0106,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-26",
+      "digital_release_date": "2026-11-26",
+      "first_detected_at": "2026-12-06T17:58:53.879304+00:00",
+      "last_updated_at": "2026-12-06T17:59:00.842013+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "8d74a0b42854bf24",
+          "movie_id": "tt28769441",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-11-26",
+          "detected_at": "2026-12-06T17:58:53.879304+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "The Pond",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/tEYYUC45t7nWITVt2PUZjh9foPE.jpg",
+            "genres": [
+              "ужасы",
+              "триллер"
+            ],
+            "countries": [],
+            "runtime": 90,
+            "popularity": 3.0106,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.0,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-11-26",
+            "digital_release_date": "2026-11-26"
+          }
+        }
+      ]
+    },
     {
       "id": "tt46076014",
       "title": "The JLO Show",
