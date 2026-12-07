@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "count": 1,
+  "movies": [
+    {
+      "id": "m_9ea4a18d9ce4",
+      "title": "Омега",
+      "original_title": "Omega",
+      "year": 2026,
+      "overview": "Ω, ω — 24-я буква греческого алфавита. В системе греческой алфавитной записи чисел имеет числовое значение 800. От буквы омега произошла кириллическая буква Ѡ, известная под названиями «от» и «омега».\nВ древнегреческом омега обозначала долгий звук [oː], в то время как омикрон (ο) обозначал краткий [o]. Древнегреческое название «ὦ μέγα» означает «„о“ большое» (о-мега) — в противоположность «малому „о“», то есть букве омикрон. В современном греческом омега и омикрон читаются одинаково.",
+      "poster": "https://images.metahub.space/poster/small/tt40657922/img",
+      "backdrop": null,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt40657922",
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-07T00:22:09.912782+00:00",
+      "last_updated_at": "2026-12-07T00:22:17.987644+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "d54f7b35a8b91595",
+          "movie_id": "m_9ea4a18d9ce4",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-06T18:06:04+00:00",
+          "detected_at": "2026-12-07T00:22:09.912782+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Sub",
+          "raw_title": "Омега / Omega (2026) WEBRip 1080p | Sub",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Sub",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    }
+  ]
+}

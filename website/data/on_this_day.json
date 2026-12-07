@@ -2,6 +2,21 @@
  "12-04": {
   "2026": [
    {
+    "id": "tt50819963",
+    "title": "¿Quién mató a la viuda del banquero?",
+    "original_title": "¿Quién mató a la viuda del banquero?",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
+    "digital_release_date": "2026-12-04",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt43682722",
     "title": "14-я",
     "original_title": "14TH",
@@ -57,21 +72,6 @@
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
     "best_resolution": "unknown",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
-   },
-   {
-    "id": "m_30e87f0e002b",
-    "title": "Маркос: Другой мир возможен",
-    "original_title": "Marcos: Otro mundo es posible",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt1404016/img",
-    "digital_release_date": null,
-    "imdb_rating": 8.0,
-    "imdb_vote_count": null,
-    "best_quality": "WEBRip",
-    "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": false
@@ -234,6 +234,21 @@
  },
  "12-02": {
   "2026": [
+   {
+    "id": "m_30e87f0e002b",
+    "title": "Маркос: Другой мир возможен",
+    "original_title": "Marcos: Otro mundo es posible",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt1404016/img",
+    "digital_release_date": "2026-12-02",
+    "imdb_rating": 8.0,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
    {
     "id": "m_30d17a5c6267",
     "title": "Бесконечные праздники",
@@ -9205,6 +9220,25 @@
     "has_4k": true,
     "has_hdr": false,
     "has_ru_audio": true
+   }
+  ]
+ },
+ "12-07": {
+  "2026": [
+   {
+    "id": "m_9ea4a18d9ce4",
+    "title": "Омега",
+    "original_title": "Omega",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt40657922/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
    }
   ]
  },

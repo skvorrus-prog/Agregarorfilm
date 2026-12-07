@@ -3,6 +3,78 @@
   "count": 10,
   "movies": [
     {
+      "id": "tt50819963",
+      "title": "¿Quién mató a la viuda del banquero?",
+      "original_title": "¿Quién mató a la viuda del banquero?",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+      "genres": [
+        "документальный",
+        "криминал"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "runtime": 99,
+      "imdb_id": "tt50819963",
+      "tmdb_id": 1824685,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.9,
+      "tmdb_vote_count": 6,
+      "popularity": 7.3666,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-04",
+      "digital_release_date": "2026-12-04",
+      "first_detected_at": "2026-12-07T00:22:09.912782+00:00",
+      "last_updated_at": "2026-12-07T00:22:16.887829+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "e360a626fe993a5e",
+          "movie_id": "tt50819963",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-04",
+          "detected_at": "2026-12-07T00:22:09.912782+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "¿Quién mató a la viuda del banquero?",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+            "genres": [
+              "документальный",
+              "криминал"
+            ],
+            "countries": [
+              "Spain"
+            ],
+            "runtime": 99,
+            "popularity": 7.3666,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.9,
+            "tmdb_vote_count": 6,
+            "theatrical_release_date": "2026-12-04",
+            "digital_release_date": "2026-12-04"
+          }
+        }
+      ]
+    },
+    {
       "id": "tt43682722",
       "title": "14-я",
       "original_title": "14TH",
@@ -22,8 +94,8 @@
       "tmdb_id": 1732479,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.1,
-      "tmdb_vote_count": 5,
+      "tmdb_rating": 5.214,
+      "tmdb_vote_count": 7,
       "popularity": 9.0398,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-27",
@@ -96,8 +168,8 @@
       "tmdb_id": 1519780,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.3,
-      "tmdb_vote_count": 7,
+      "tmdb_rating": 6.6,
+      "tmdb_vote_count": 8,
       "popularity": 25.1519,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-04",
@@ -171,8 +243,8 @@
       "tmdb_id": 1379537,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.531,
-      "tmdb_vote_count": 48,
+      "tmdb_rating": 6.412,
+      "tmdb_vote_count": 51,
       "popularity": 87.7527,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-04",
@@ -392,66 +464,6 @@
             "tmdb_vote_count": 24,
             "theatrical_release_date": "2026-11-05",
             "digital_release_date": "2026-12-04"
-          }
-        }
-      ]
-    },
-    {
-      "id": "m_30e87f0e002b",
-      "title": "Маркос: Другой мир возможен",
-      "original_title": "Marcos: Otro mundo es posible",
-      "year": 2026,
-      "overview": "Обзор сапатистской автономии",
-      "poster": "https://images.metahub.space/poster/small/tt1404016/img",
-      "backdrop": null,
-      "genres": [
-        "Documentary"
-      ],
-      "countries": [
-        "Mexico"
-      ],
-      "runtime": null,
-      "imdb_id": "tt1404016",
-      "tmdb_id": null,
-      "imdb_rating": 8.0,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-12-04T22:35:45.852487+00:00",
-      "last_updated_at": "2026-12-04T22:35:56.426543+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEBRip",
-      "best_resolution": "1080p",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "aff736baebdce502",
-          "movie_id": "m_30e87f0e002b",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-04T19:13:02+00:00",
-          "detected_at": "2026-12-04T22:35:45.852487+00:00",
-          "quality": "WEBRip",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "Sub",
-          "raw_title": "Маркос: Другой мир возможен / Marcos: Otro mundo es posible (2026) WEBRip 1080p | Sub",
-          "details": {
-            "quality": "WEBRip",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "Sub",
-            "is_secondary_signal": true
           }
         }
       ]
