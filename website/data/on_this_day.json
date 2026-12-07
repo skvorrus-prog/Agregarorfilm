@@ -8276,11 +8276,11 @@
     "digital_release_date": "2026-07-09",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_quality": "REMUX",
+    "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    },
    {
     "id": "tt39385949",
@@ -9225,6 +9225,21 @@
  },
  "12-07": {
   "2026": [
+   {
+    "id": "m_ef8b6d1d189b",
+    "title": "Оно. Новая глава",
+    "original_title": "It Feeds",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt28230296/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.6,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
    {
     "id": "m_9ea4a18d9ce4",
     "title": "Омега",
