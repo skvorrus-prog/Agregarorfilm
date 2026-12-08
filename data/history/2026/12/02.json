@@ -21,9 +21,9 @@
       "tmdb_id": 1841173,
       "imdb_rating": 8.0,
       "imdb_vote_count": null,
-      "tmdb_rating": 8.2,
-      "tmdb_vote_count": 5,
-      "popularity": 5.588,
+      "tmdb_rating": 8.5,
+      "tmdb_vote_count": 6,
+      "popularity": 5.6139,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-12-02",
@@ -116,8 +116,8 @@
       "tmdb_id": 1588626,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.5,
-      "tmdb_vote_count": 75,
+      "tmdb_rating": 6.435,
+      "tmdb_vote_count": 84,
       "popularity": 60.6559,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
@@ -239,9 +239,9 @@
       "tmdb_id": 1137888,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.554,
-      "tmdb_vote_count": 230,
-      "popularity": 212.1767,
+      "tmdb_rating": 6.504,
+      "tmdb_vote_count": 250,
+      "popularity": 203.3343,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-02",
       "digital_release_date": "2026-12-02",
@@ -537,7 +537,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-02T02:59:37.948723+00:00",
-      "last_updated_at": "2026-12-05T18:09:40.413844+00:00",
+      "last_updated_at": "2026-12-08T04:28:15.962251+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -735,6 +735,37 @@
             "language": "RU",
             "release_group": null,
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "dc3ac9817582a799",
+          "movie_id": "m_a7a091273cca",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Whalefall (2026)",
+          "details": {
+            "title": "Whalefall",
+            "year": 2026,
+            "overview": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
+            "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+            "genres": [
+              "Adventure",
+              "Drama",
+              "Horror"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": null,
+            "runtime": null
           }
         }
       ]

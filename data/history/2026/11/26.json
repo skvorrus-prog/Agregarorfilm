@@ -22,7 +22,7 @@
       "imdb_vote_count": null,
       "tmdb_rating": 5.0,
       "tmdb_vote_count": 5,
-      "popularity": 2.8472,
+      "popularity": 2.6784,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-26",
       "digital_release_date": "2026-11-26",
@@ -90,9 +90,9 @@
       "tmdb_id": 1773727,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.071,
+      "tmdb_rating": 6.1,
       "tmdb_vote_count": 7,
-      "popularity": 3.5619,
+      "popularity": 2.9443,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-26",
       "digital_release_date": "2026-11-26",
@@ -169,7 +169,7 @@
       "theatrical_release_date": "2026-11-26",
       "digital_release_date": "2026-11-26",
       "first_detected_at": "2026-12-02T02:59:37.948723+00:00",
-      "last_updated_at": "2026-12-02T02:59:44.921469+00:00",
+      "last_updated_at": "2026-12-08T04:28:15.950982+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "unknown",
@@ -210,6 +210,41 @@
             "tmdb_vote_count": 5,
             "theatrical_release_date": "2026-11-26",
             "digital_release_date": "2026-11-26"
+          }
+        },
+        {
+          "id": "ec103bf939ad80c2",
+          "movie_id": "tt42576213",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-21",
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Sidelined 3: End Game",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/kAATwaStExqqeAWTEuC5xzdEGx4.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+            "genres": [
+              "драма",
+              "мелодрама"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 94,
+            "popularity": 10.6081,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.071,
+            "tmdb_vote_count": 7,
+            "theatrical_release_date": "2026-11-26",
+            "digital_release_date": "2026-12-21"
           }
         }
       ]

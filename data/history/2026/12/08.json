@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-08",
+  "count": 4,
+  "movies": [
+    {
+      "id": "m_659434ed551b",
+      "title": "Кукла",
+      "original_title": "La poupée / The Doll",
+      "year": 2025,
+      "overview": "Ку́кла — детская игрушка в виде фигурки человека, как правило младенца или девочки. Имеет большое воспитательное и культурное значение.",
+      "poster": "https://images.metahub.space/poster/small/tt36749000/img",
+      "backdrop": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "countries": [
+        "France"
+      ],
+      "runtime": null,
+      "imdb_id": "tt36749000",
+      "tmdb_id": null,
+      "imdb_rating": 5.7,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-08T04:28:09.321764+00:00",
+      "last_updated_at": "2026-12-08T04:28:19.800497+00:00",
+      "status": "BLURAY_RELEASE",
+      "best_quality": "BluRay",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "9f1946267f286f8f",
+          "movie_id": "m_659434ed551b",
+          "event_type": "BLURAY_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-07T15:05:33+00:00",
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Кукла / La poupée / The Doll (2025) BDRip 1080p от селезень | P | Велес",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "93054d037f528964",
+          "movie_id": "m_659434ed551b",
+          "event_type": "BLURAY_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-07T17:00:07+00:00",
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Кукла / La poupée / The Doll (2025) BDRip 720p от DoMiNo & селезень | P | Велес",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_6389fdb6d4cf",
+      "title": "Клара и солнце",
+      "original_title": "Klara and the Sun",
+      "year": 2026,
+      "overview": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
+      "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+      "backdrop": null,
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "countries": [
+        "United States, United Kingdom"
+      ],
+      "runtime": null,
+      "imdb_id": "tt14371256",
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-08T04:28:09.321764+00:00",
+      "last_updated_at": "2026-12-08T04:28:20.119334+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "8e12615fffaeddcd",
+          "movie_id": "m_6389fdb6d4cf",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-07T14:59:01+00:00",
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Syncmer",
+          "raw_title": "Клара и солнце / Klara and the Sun (2026) WEB-DL 1080p от EniaHD | P | Syncmer",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Syncmer",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "dd9dab6ef0c4ae5b",
+          "movie_id": "m_6389fdb6d4cf",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-07T20:56:41+00:00",
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Syncmer",
+          "raw_title": "Клара и солнце / Klara and the Sun (2026) WEB-DL 720p от New-Team | P | Syncmer",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Syncmer",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt14948432",
+      "title": "Red One",
+      "original_title": "Red One",
+      "year": 2024,
+      "overview": "After Santa Claus is kidnapped, the North Pole's Head of Security must team up with a notorious hacker in a globe-trotting, action-packed mission to save Christmas.",
+      "poster": "https://images.metahub.space/poster/small/tt14948432/img",
+      "backdrop": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "countries": [
+        "Canada, United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt14948432",
+      "tmdb_id": null,
+      "imdb_rating": 6.2,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-08T04:28:09.321764+00:00",
+      "last_updated_at": "2026-12-08T04:28:17.671528+00:00",
+      "status": "ANNOUNCED",
+      "best_quality": "unknown",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "2a388124cfd21538",
+          "movie_id": "tt14948432",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Red One (2024)",
+          "details": {
+            "title": "Red One",
+            "year": 2024,
+            "overview": "After Santa Claus is kidnapped, the North Pole's Head of Security must team up with a notorious hacker in a globe-trotting, action-packed mission to save Christmas.",
+            "poster": "https://images.metahub.space/poster/small/tt14948432/img",
+            "genres": [
+              "Action",
+              "Adventure",
+              "Comedy"
+            ],
+            "countries": [
+              "Canada, United States"
+            ],
+            "imdb_rating": 6.2,
+            "runtime": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt35511966",
+      "title": "La bola negra",
+      "original_title": "La bola negra",
+      "year": 2026,
+      "overview": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
+      "poster": "https://images.metahub.space/poster/small/tt35511966/img",
+      "backdrop": null,
+      "genres": [
+        "Drama",
+        "History",
+        "Musical"
+      ],
+      "countries": [
+        "Spain, France"
+      ],
+      "runtime": null,
+      "imdb_id": "tt35511966",
+      "tmdb_id": null,
+      "imdb_rating": 7.0,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-08T04:28:09.321764+00:00",
+      "last_updated_at": "2026-12-08T04:28:16.747781+00:00",
+      "status": "ANNOUNCED",
+      "best_quality": "unknown",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "2422f8ac1bda92d9",
+          "movie_id": "tt35511966",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "La bola negra (2026)",
+          "details": {
+            "title": "La bola negra",
+            "year": 2026,
+            "overview": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
+            "poster": "https://images.metahub.space/poster/small/tt35511966/img",
+            "genres": [
+              "Drama",
+              "History",
+              "Musical"
+            ],
+            "countries": [
+              "Spain, France"
+            ],
+            "imdb_rating": 7.0,
+            "runtime": null
+          }
+        }
+      ]
+    }
+  ]
+}

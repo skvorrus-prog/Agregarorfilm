@@ -1,7 +1,79 @@
 {
   "date": "2026-12-04",
-  "count": 10,
+  "count": 12,
   "movies": [
+    {
+      "id": "tt27808561",
+      "title": "The Designer",
+      "original_title": "The Designer",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+      "genres": [
+        "ужасы",
+        "триллер"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 105,
+      "imdb_id": "tt27808561",
+      "tmdb_id": 1337187,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 7.5,
+      "tmdb_vote_count": 7,
+      "popularity": 8.7757,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-04",
+      "digital_release_date": "2026-12-04",
+      "first_detected_at": "2026-12-08T04:28:09.321764+00:00",
+      "last_updated_at": "2026-12-08T04:28:15.941798+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "be24166800d59350",
+          "movie_id": "tt27808561",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-04",
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "The Designer",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+            "genres": [
+              "ужасы",
+              "триллер"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 105,
+            "popularity": 8.7757,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.5,
+            "tmdb_vote_count": 7,
+            "theatrical_release_date": "2026-12-04",
+            "digital_release_date": "2026-12-04"
+          }
+        }
+      ]
+    },
     {
       "id": "tt50819963",
       "title": "¿Quién mató a la viuda del banquero?",
@@ -22,7 +94,7 @@
       "tmdb_id": 1824685,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.9,
+      "tmdb_rating": 5.917,
       "tmdb_vote_count": 6,
       "popularity": 8.3551,
       "popularity_source": "TMDB",
@@ -75,6 +147,102 @@
       ]
     },
     {
+      "id": "m_a50935c20d59",
+      "title": "Нечестивая ночь",
+      "original_title": "Unholy Night",
+      "year": 2026,
+      "overview": "В центре сюжета фильма — Джино, чье традиционное итальянское семейное празднование сочельника превращается в хаос, когда его умершая бабушка возвращается из мертвых и начинает убивать.  По мере того как в окрестностях начинает появляться всё больше умерших родственников, Джино должен найти способ избавиться от праздничных призраков и пережить семейное застолье.",
+      "poster": "https://images.metahub.space/poster/small/tt39386269/img",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "runtime": 91,
+      "imdb_id": "tt39386269",
+      "tmdb_id": 1629109,
+      "imdb_rating": 6.5,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.7,
+      "tmdb_vote_count": 6,
+      "popularity": 8.9023,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": null,
+      "digital_release_date": "2026-12-04",
+      "first_detected_at": "2026-12-06T17:58:53.879304+00:00",
+      "last_updated_at": "2026-12-08T04:28:15.943292+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "28304a4fec7d68d3",
+          "movie_id": "m_a50935c20d59",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-04",
+          "detected_at": "2026-12-08T04:28:09.321764+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Unholy Night",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+            "genres": [
+              "ужасы",
+              "комедия"
+            ],
+            "countries": [
+              "Canada"
+            ],
+            "runtime": 91,
+            "popularity": 8.9023,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.7,
+            "tmdb_vote_count": 6,
+            "theatrical_release_date": "2026-12-03",
+            "digital_release_date": "2026-12-04"
+          }
+        },
+        {
+          "id": "f80250f1cc2c2e76",
+          "movie_id": "m_a50935c20d59",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-06T11:33:21+00:00",
+          "detected_at": "2026-12-06T17:58:53.879304+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Sub",
+          "raw_title": "Нечестивая ночь / Unholy Night (2026) WEBRip 1080p | Sub",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Sub",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
       "id": "tt43682722",
       "title": "14-я",
       "original_title": "14TH",
@@ -94,8 +262,8 @@
       "tmdb_id": 1732479,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.813,
-      "tmdb_vote_count": 8,
+      "tmdb_rating": 5.278,
+      "tmdb_vote_count": 9,
       "popularity": 11.054,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-27",
@@ -170,7 +338,7 @@
       "imdb_vote_count": null,
       "tmdb_rating": 6.9,
       "tmdb_vote_count": 9,
-      "popularity": 27.1045,
+      "popularity": 24.9498,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-04",
       "digital_release_date": "2026-12-04",
@@ -243,9 +411,9 @@
       "tmdb_id": 1379537,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.393,
-      "tmdb_vote_count": 61,
-      "popularity": 91.8681,
+      "tmdb_rating": 6.1,
+      "tmdb_vote_count": 71,
+      "popularity": 92.3377,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-04",
       "digital_release_date": "2026-12-04",

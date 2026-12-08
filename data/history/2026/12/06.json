@@ -1,68 +1,7 @@
 {
   "date": "2026-12-06",
-  "count": 3,
+  "count": 2,
   "movies": [
-    {
-      "id": "m_a50935c20d59",
-      "title": "Нечестивая ночь",
-      "original_title": "Unholy Night",
-      "year": 2026,
-      "overview": "В центре сюжета фильма — Джино, чье традиционное итальянское семейное празднование сочельника превращается в хаос, когда его умершая бабушка возвращается из мертвых и начинает убивать.  По мере того как в окрестностях начинает появляться всё больше умерших родственников, Джино должен найти способ избавиться от праздничных призраков и пережить семейное застолье.",
-      "poster": "https://images.metahub.space/poster/small/tt39386269/img",
-      "backdrop": null,
-      "genres": [
-        "Horror",
-        "Comedy"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "runtime": null,
-      "imdb_id": "tt39386269",
-      "tmdb_id": null,
-      "imdb_rating": 6.5,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-12-06T17:58:53.879304+00:00",
-      "last_updated_at": "2026-12-06T17:59:19.625773+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEBRip",
-      "best_resolution": "1080p",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "f80250f1cc2c2e76",
-          "movie_id": "m_a50935c20d59",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-06T11:33:21+00:00",
-          "detected_at": "2026-12-06T17:58:53.879304+00:00",
-          "quality": "WEBRip",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "Sub",
-          "raw_title": "Нечестивая ночь / Unholy Night (2026) WEBRip 1080p | Sub",
-          "details": {
-            "quality": "WEBRip",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "Sub",
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
     {
       "id": "m_9b98b08885bf",
       "title": "Суперучилка спасает джунгли",
