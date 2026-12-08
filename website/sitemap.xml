@@ -16,6 +16,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://digitalreleases.github.io/movie/tt36408401.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://digitalreleases.github.io/movie/tt27808561.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -54,6 +60,12 @@
   <url>
     <loc>https://digitalreleases.github.io/movie/tt38192494.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digitalreleases.github.io/movie/tt50662545.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -545,7 +557,7 @@
   </url>
   <url>
     <loc>https://digitalreleases.github.io/movie/tt43655467.html</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1871,7 +1883,7 @@
   </url>
   <url>
     <loc>https://digitalreleases.github.io/movie/tt33296064.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2218,6 +2230,30 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://digitalreleases.github.io/movie/m_db421ad6e162.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digitalreleases.github.io/movie/m_60777ffcb712.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digitalreleases.github.io/movie/m_25ce2eb718e1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digitalreleases.github.io/movie/tt2056785.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://digitalreleases.github.io/movie/m_659434ed551b.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -2243,7 +2279,7 @@
   </url>
   <url>
     <loc>https://digitalreleases.github.io/movie/m_ef8b6d1d189b.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2351,13 +2387,13 @@
   </url>
   <url>
     <loc>https://digitalreleases.github.io/movie/m_64c1cfea8ca0.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://digitalreleases.github.io/movie/m_e6ba08595170.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

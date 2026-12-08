@@ -217,7 +217,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
-      "last_updated_at": "2026-12-05T18:09:40.403952+00:00",
+      "last_updated_at": "2026-12-08T18:45:30.642764+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -296,6 +296,30 @@
             "release_group": null,
             "is_secondary_signal": true
           }
+        },
+        {
+          "id": "45e4c7680f2ebaa0",
+          "movie_id": "m_64c1cfea8ca0",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-08T18:26:53+00:00",
+          "detected_at": "2026-12-08T18:45:17.050622+00:00",
+          "quality": "WEBRip",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Однажды на Ближнем Востоке / Huan ying lai Long can guan / Once Upon a Time in the Middle East (2026) WEBRip-AVC | КПК| A | Сербин",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
         }
       ]
     },
@@ -327,7 +351,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-01T05:53:06.519573+00:00",
-      "last_updated_at": "2026-12-07T00:22:16.949819+00:00",
+      "last_updated_at": "2026-12-08T18:45:35.436544+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -669,6 +693,61 @@
             "language": "RU",
             "release_group": null,
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "b52210d32f1fa317",
+          "movie_id": "m_e6ba08595170",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-08T12:20:01+00:00",
+          "detected_at": "2026-12-08T18:45:17.050622+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Клэйфейс / Clayface (2026) WEB-DL 1080p от EniaHD | D, P | Movie Dubbing, WinMedia, HDrezka",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "6dca0e97179b14e6",
+          "movie_id": "m_e6ba08595170",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-08T18:45:17.050622+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Clayface (2026)",
+          "details": {
+            "title": "Clayface",
+            "year": 2026,
+            "overview": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
+            "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+            "genres": [
+              "Horror",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "countries": [
+              "United Kingdom, United States"
+            ],
+            "imdb_rating": 7.5,
+            "runtime": null
           }
         }
       ]

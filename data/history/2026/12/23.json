@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-23",
+  "count": 1,
+  "movies": [
+    {
+      "id": "tt36408401",
+      "title": "Новые похождения Клиффа Бута",
+      "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026,
+      "overview": "Спустя восемь лет после событий «Однажды в… Голливуде» Клифф Бут возвращается в изменившийся Лос-Анджелес. Теперь он работает решалой в тени голливудской студийной системы, и вскоре оказывается втянут в опасную паутину секретов, преступлений и предательств, которая проверит на прочность всё, что он знает о верности и выживании.",
+      "poster": "https://image.tmdb.org/t/p/w500/mPX4RtwNOuf3Bhce77ApxOWhYKn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "genres": [
+        "триллер",
+        "криминал",
+        "комедия"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 141,
+      "imdb_id": "tt36408401",
+      "tmdb_id": 1457866,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 7.8,
+      "tmdb_vote_count": 48,
+      "popularity": 42.0241,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-25",
+      "digital_release_date": "2026-12-23",
+      "first_detected_at": "2026-12-08T18:45:17.050622+00:00",
+      "last_updated_at": "2026-12-08T18:45:24.350821+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "d7a4ac48b8b700f6",
+          "movie_id": "tt36408401",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-23",
+          "detected_at": "2026-12-08T18:45:17.050622+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Новые похождения Клиффа Бута",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Спустя восемь лет после событий «Однажды в… Голливуде» Клифф Бут возвращается в изменившийся Лос-Анджелес. Теперь он работает решалой в тени голливудской студийной системы, и вскоре оказывается втянут в опасную паутину секретов, преступлений и предательств, которая проверит на прочность всё, что он знает о верности и выживании.",
+            "poster": "https://image.tmdb.org/t/p/w500/mPX4RtwNOuf3Bhce77ApxOWhYKn.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+            "genres": [
+              "триллер",
+              "криминал",
+              "комедия"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 141,
+            "popularity": 42.0241,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.8,
+            "tmdb_vote_count": 48,
+            "theatrical_release_date": "2026-11-25",
+            "digital_release_date": "2026-12-23"
+          }
+        }
+      ]
+    }
+  ]
+}

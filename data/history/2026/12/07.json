@@ -7,7 +7,7 @@
       "title": "Оно. Новая глава",
       "original_title": "It Feeds",
       "year": 2025,
-      "overview": "After a young girl bursts into their home psychiatry practice claiming an entity is feeding on her, Jordan and her clairvoyant mother must find a way to stop the force before the girl is taken completely.",
+      "overview": "После того, как молодая девушка врывается в их частную психиатрическую клинику, утверждая, что некая сущность питается ею, Джордан и ее ясновидящая мать должны найти способ остановить эту силу, прежде чем она полностью поглотит девушку.",
       "poster": "https://images.metahub.space/poster/small/tt28230296/img",
       "backdrop": null,
       "genres": [
@@ -28,7 +28,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-07T13:48:04.786627+00:00",
-      "last_updated_at": "2026-12-07T13:48:12.631634+00:00",
+      "last_updated_at": "2026-12-08T18:45:37.501037+00:00",
       "status": "BLURAY_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "720p",
@@ -53,6 +53,30 @@
           "details": {
             "quality": "BluRay",
             "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Leff Sound",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "31822061fca9df01",
+          "movie_id": "m_ef8b6d1d189b",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-08T10:44:17+00:00",
+          "detected_at": "2026-12-08T18:45:17.050622+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Leff Sound",
+          "raw_title": "Оно. Новая глава / It Feeds (2025) WEB-DLRip-AVC от DoMiNo & селезень | D | Leff Sound",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
             "hdr": null,
             "audio": null,
             "language": "RU",

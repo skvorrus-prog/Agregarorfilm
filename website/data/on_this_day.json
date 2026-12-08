@@ -1,4 +1,23 @@
 {
+ "12-23": {
+  "2026": [
+   {
+    "id": "tt36408401",
+    "title": "Новые похождения Клиффа Бута",
+    "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/mPX4RtwNOuf3Bhce77ApxOWhYKn.jpg",
+    "digital_release_date": "2026-12-23",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   }
+  ]
+ },
  "12-04": {
   "2026": [
    {
@@ -185,6 +204,21 @@
  },
  "12-03": {
   "2026": [
+   {
+    "id": "tt50662545",
+    "title": "Gianmarco Soresi: God Forbid",
+    "original_title": "Gianmarco Soresi: God Forbid",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+    "digital_release_date": "2026-12-03",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
    {
     "id": "tt39107065",
     "title": "僕の狂ったフェミ彼女",
@@ -2916,7 +2950,7 @@
     "best_resolution": "2160p",
     "has_4k": true,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    },
    {
     "id": "m_18ebb58a7cac",
@@ -9256,6 +9290,66 @@
  "12-08": {
   "2026": [
    {
+    "id": "m_db421ad6e162",
+    "title": "Инферно",
+    "original_title": "No Me Sigas",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt11344566/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.1,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_60777ffcb712",
+    "title": "Чума",
+    "original_title": "The Plague",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt32792934/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.4,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_25ce2eb718e1",
+    "title": "Как ограбить банк",
+    "original_title": "How to Rob a Bank",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "tt2056785",
+    "title": "Wildwood",
+    "original_title": "Wildwood",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+    "digital_release_date": null,
+    "imdb_rating": 8.7,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "m_659434ed551b",
     "title": "Кукла",
     "original_title": "La poupée / The Doll",
@@ -9280,9 +9374,9 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
     "has_ru_audio": false
    },
    {
