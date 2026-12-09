@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-09",
+  "count": 3,
+  "movies": [
+    {
+      "id": "m_170667111e26",
+      "title": "Месть",
+      "original_title": null,
+      "year": 2025,
+      "overview": null,
+      "poster": null,
+      "backdrop": null,
+      "genres": [],
+      "countries": [],
+      "runtime": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-09T21:19:56.136145+00:00",
+      "last_updated_at": "2026-12-09T21:20:09.338731+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "ab709f632f231bb7",
+          "movie_id": "m_170667111e26",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-09T10:25:21+00:00",
+          "detected_at": "2026-12-09T21:19:56.136145+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "DLRip",
+          "raw_title": "Месть (2025) WEB-DLRip",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "DLRip",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_fd9649acc979",
+      "title": "Эбенезер Скрудж: Рождественская песня ужасов",
+      "original_title": "Ebenezer Scrooge: A Christmas Carol Horror",
+      "year": 2026,
+      "overview": "Классическая сказка в жанре хоррора. Когда в канун Рождества жестокого бизнесмена Эбенизера Скруджа посещают призраки, ему предстоит решить, прислушаться ли к их предостережению и измениться к лучшему или остаться бессердечным и беспощадным.",
+      "poster": "https://images.metahub.space/poster/small/tt44071505/img",
+      "backdrop": null,
+      "genres": [
+        "Horror"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt44071505",
+      "tmdb_id": null,
+      "imdb_rating": 4.5,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-09T21:19:56.136145+00:00",
+      "last_updated_at": "2026-12-09T21:20:08.944571+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "f1226245223d9b00",
+          "movie_id": "m_fd9649acc979",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-09T16:53:38+00:00",
+          "detected_at": "2026-12-09T21:19:56.136145+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Sub",
+          "raw_title": "Эбенезер Скрудж: Рождественская песня ужасов / Ebenezer Scrooge: A Christmas Carol Horror (2026) WEBRip 1080p | Sub",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Sub",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_01908dfc3b39",
+      "title": "Сопутствующий ущерб",
+      "original_title": "NAZA",
+      "year": 2026,
+      "overview": "Сопутствующий ущерб — ущерб, возникший случайно в ходе атаки намеренной цели. Обычно сопутствующим ущербом обозначается случайное убийство гражданских лиц или уничтожение гражданской собственности.",
+      "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+      "backdrop": null,
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "countries": [
+        "United Kingdom, United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt44766123",
+      "tmdb_id": null,
+      "imdb_rating": 7.9,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-09T21:19:56.136145+00:00",
+      "last_updated_at": "2026-12-09T21:20:03.865940+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "ebedb76c90d50b61",
+          "movie_id": "m_01908dfc3b39",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-09T20:28:26+00:00",
+          "detected_at": "2026-12-09T21:19:56.136145+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Сопутствующий ущерб / NAZA (2026) WEB-DL 1080p | SUB",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    }
+  ]
+}
