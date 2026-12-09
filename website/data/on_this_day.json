@@ -9361,7 +9361,7 @@
     "best_quality": "BluRay",
     "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
+    "has_hdr": true,
     "has_ru_audio": false
    },
    {
