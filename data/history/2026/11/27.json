@@ -1,7 +1,79 @@
 {
   "date": "2026-11-27",
-  "count": 8,
+  "count": 9,
   "movies": [
+    {
+      "id": "tt50307351",
+      "title": "Tyson Fury",
+      "original_title": "Tyson Fury",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
+      "genres": [
+        "документальный",
+        "драма"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "runtime": 103,
+      "imdb_id": "tt50307351",
+      "tmdb_id": 1811599,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.929,
+      "tmdb_vote_count": 7,
+      "popularity": 5.7041,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-27",
+      "digital_release_date": "2026-11-27",
+      "first_detected_at": "2026-12-10T14:34:40.650771+00:00",
+      "last_updated_at": "2026-12-10T14:34:47.579664+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "fa06885280643db4",
+          "movie_id": "tt50307351",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-11-27",
+          "detected_at": "2026-12-10T14:34:40.650771+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Tyson Fury",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
+            "genres": [
+              "документальный",
+              "драма"
+            ],
+            "countries": [
+              "United Kingdom"
+            ],
+            "runtime": 103,
+            "popularity": 5.7041,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.929,
+            "tmdb_vote_count": 7,
+            "theatrical_release_date": "2026-11-27",
+            "digital_release_date": "2026-11-27"
+          }
+        }
+      ]
+    },
     {
       "id": "tt30768979",
       "title": "ఆదర్శ కుటుంబం హౌస్ నెం: 47 - AK47",
@@ -97,9 +169,9 @@
       "tmdb_id": 1506401,
       "imdb_rating": 7.4,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.6,
-      "tmdb_vote_count": 27,
-      "popularity": 12.3764,
+      "tmdb_rating": 7.607,
+      "tmdb_vote_count": 28,
+      "popularity": 10.8235,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-11-27",
@@ -216,9 +288,9 @@
       "tmdb_id": 1480665,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.643,
-      "tmdb_vote_count": 168,
-      "popularity": 35.7585,
+      "tmdb_rating": 6.641,
+      "tmdb_vote_count": 170,
+      "popularity": 30.83,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-11-27",

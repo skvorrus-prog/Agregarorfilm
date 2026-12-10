@@ -660,6 +660,21 @@
  "11-27": {
   "2026": [
    {
+    "id": "tt50307351",
+    "title": "Tyson Fury",
+    "original_title": "Tyson Fury",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
+    "digital_release_date": "2026-11-27",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt30768979",
     "title": "ఆదర్శ కుటుంబం హౌస్ నెం: 47 - AK47",
     "original_title": "ఆదర్శ కుటుంబం హౌస్ నెం: 47 - AK47",
@@ -3224,7 +3239,7 @@
     "digital_release_date": "2026-10-27",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "REMUX",
     "best_resolution": "2160p",
     "has_4k": true,
     "has_hdr": true,
@@ -6066,7 +6081,7 @@
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    },
    {
     "id": "tt12446086",
@@ -9406,6 +9421,38 @@
     "best_quality": "WEB-DL",
     "best_resolution": "2160p",
     "has_4k": true,
+    "has_hdr": false,
+    "has_ru_audio": true
+   }
+  ],
+  "2026": [
+   {
+    "id": "m_f5a99d54cd74",
+    "title": "Любовь и ярость",
+    "original_title": "Una figlia",
+    "year": 2025,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_3f10a586b262",
+    "title": "Охота на киллера",
+    "original_title": "Cult Killer",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt21151212/img",
+    "digital_release_date": null,
+    "imdb_rating": 4.8,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true
    }
