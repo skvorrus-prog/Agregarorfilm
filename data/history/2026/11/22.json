@@ -102,9 +102,9 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-11-22T11:38:56.455475+00:00",
-      "last_updated_at": "2026-11-22T11:39:10.786839+00:00",
+      "last_updated_at": "2026-12-11T07:39:59.905758+00:00",
       "status": "WEB_RELEASE",
-      "best_quality": "WEBRip",
+      "best_quality": "WEB-DL",
       "best_resolution": "1080p",
       "has_4k": false,
       "has_hdr": false,
@@ -131,6 +131,30 @@
             "audio": null,
             "language": null,
             "release_group": "Sub",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "ebd52cf5dffea3e8",
+          "movie_id": "m_f4a69f3ef54a",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-11T05:27:40+00:00",
+          "detected_at": "2026-12-11T07:39:52.922343+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Последнее искушение Бекки / The Last Temptation of Becky (2026) WEB-DL 1080p от New-Team | А | Яроцкий",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
             "is_secondary_signal": true
           }
         }

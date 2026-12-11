@@ -21,6 +21,21 @@
  "12-08": {
   "2026": [
    {
+    "id": "tt10098420",
+    "title": "Drummer Boy",
+    "original_title": "Drummer Boy",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+    "digital_release_date": "2026-12-08",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "m_25ce2eb718e1",
     "title": "Как ограбить банк",
     "original_title": "How to Rob a Bank",
@@ -1288,7 +1303,7 @@
     "digital_release_date": null,
     "imdb_rating": 7.1,
     "imdb_vote_count": null,
-    "best_quality": "WEBRip",
+    "best_quality": "WEB-DL",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
@@ -6078,9 +6093,9 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "BluRay",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
     "has_ru_audio": true
    },
    {
@@ -9431,9 +9446,9 @@
     "title": "Любовь и ярость",
     "original_title": "Una figlia",
     "year": 2025,
-    "poster": null,
+    "poster": "https://images.metahub.space/poster/small/tt34767962/img",
     "digital_release_date": null,
-    "imdb_rating": null,
+    "imdb_rating": 6.2,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
     "best_resolution": "1080p",
@@ -9455,6 +9470,40 @@
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true
+   }
+  ]
+ },
+ "12-11": {
+  "2026": [
+   {
+    "id": "m_9af1a848e1ac",
+    "title": "Мастер",
+    "original_title": "A Working Man",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt9150192/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.7,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_dc992c4fb7dd",
+    "title": "Операция «Вечная мерзлота»",
+    "original_title": "Permafrost",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt13445688/img",
+    "digital_release_date": null,
+    "imdb_rating": 4.3,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
    }
   ]
  },

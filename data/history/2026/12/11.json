@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-11",
+  "count": 2,
+  "movies": [
+    {
+      "id": "m_9af1a848e1ac",
+      "title": "Мастер",
+      "original_title": "A Working Man",
+      "year": 2025,
+      "overview": "Левон Кейд оставил свою профессию, чтобы работать на стройке и быть хорошим отцом для своей дочери. Но когда пропадает местная девушка, его просят вернуться к навыкам, которые сделали его легендарной фигурой в темном мире борьбы с терроризмом.",
+      "poster": "https://images.metahub.space/poster/small/tt9150192/img",
+      "backdrop": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "countries": [
+        "United Kingdom, United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt9150192",
+      "tmdb_id": null,
+      "imdb_rating": 5.7,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-11T07:39:52.922343+00:00",
+      "last_updated_at": "2026-12-11T07:40:10.444515+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "720p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "0110ba0e66068bab",
+          "movie_id": "m_9af1a848e1ac",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-10T20:22:37+00:00",
+          "detected_at": "2026-12-11T07:39:52.922343+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Мастер / A Working Man (2025) WEB-DLRip 720p от DoMiNo & селезень | D, P, L | Велес, TVShows, WStudio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_dc992c4fb7dd",
+      "title": "Операция «Вечная мерзлота»",
+      "original_title": "Permafrost",
+      "year": 2026,
+      "overview": "Безжалостный и сломленный охотник за головами бродит по замерзшей пустоши, находя искупление в неожиданном месте.",
+      "poster": "https://images.metahub.space/poster/small/tt13445688/img",
+      "backdrop": null,
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt13445688",
+      "tmdb_id": null,
+      "imdb_rating": 4.3,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-11T07:39:52.922343+00:00",
+      "last_updated_at": "2026-12-11T07:40:08.272450+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "cfe0cf6582a9df61",
+          "movie_id": "m_dc992c4fb7dd",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-10T21:19:43+00:00",
+          "detected_at": "2026-12-11T07:39:52.922343+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Операция «Вечная мерзлота» / Permafrost (2026) WEB-DL 1080p | SUB",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    }
+  ]
+}
