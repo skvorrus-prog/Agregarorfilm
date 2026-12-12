@@ -1,7 +1,77 @@
 {
   "date": "2026-12-11",
-  "count": 3,
+  "count": 4,
   "movies": [
+    {
+      "id": "tt49892305",
+      "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "original_title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "genres": [
+        "комедия"
+      ],
+      "countries": [
+        "Turkey"
+      ],
+      "runtime": 88,
+      "imdb_id": "tt49892305",
+      "tmdb_id": 1584720,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.714,
+      "tmdb_vote_count": 7,
+      "popularity": 347.0977,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-11",
+      "digital_release_date": "2026-12-11",
+      "first_detected_at": "2026-12-12T18:31:19.983883+00:00",
+      "last_updated_at": "2026-12-12T18:31:26.916727+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "a935441813d6d6a1",
+          "movie_id": "tt49892305",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-11",
+          "detected_at": "2026-12-12T18:31:19.983883+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+            "genres": [
+              "комедия"
+            ],
+            "countries": [
+              "Turkey"
+            ],
+            "runtime": 88,
+            "popularity": 347.0977,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.714,
+            "tmdb_vote_count": 7,
+            "theatrical_release_date": "2026-12-11",
+            "digital_release_date": "2026-12-11"
+          }
+        }
+      ]
+    },
     {
       "id": "tt37593192",
       "title": "День наперекосяк",
@@ -21,9 +91,9 @@
       "tmdb_id": 1515392,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.4,
-      "tmdb_vote_count": 14,
-      "popularity": 8.4007,
+      "tmdb_rating": 6.521,
+      "tmdb_vote_count": 48,
+      "popularity": 97.4239,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",
       "digital_release_date": "2026-12-11",
@@ -214,7 +284,7 @@
       "imdb_rating": null,
       "imdb_vote_count": null,
       "tmdb_rating": 8.5,
-      "tmdb_vote_count": 7,
+      "tmdb_vote_count": 22,
       "popularity": 41.0717,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",

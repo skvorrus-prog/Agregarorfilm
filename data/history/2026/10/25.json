@@ -30,7 +30,7 @@
       "theatrical_release_date": null,
       "digital_release_date": "2026-10-25",
       "first_detected_at": "2026-10-12T21:18:52.358190+00:00",
-      "last_updated_at": "2026-12-02T02:59:45.004436+00:00",
+      "last_updated_at": "2026-12-12T18:31:28.066046+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "2160p",
@@ -690,6 +690,30 @@
             "audio": null,
             "language": "RU",
             "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "374ec56c8008876a",
+          "movie_id": "m_10b6bb853ed1",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-12T15:48:42+00:00",
+          "detected_at": "2026-12-12T18:31:19.983883+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Movie Dubbing",
+          "raw_title": "Практическая магия 2 / Practical Magic 2 (2026) BDRip 720p от DoMiNo & селезень | D | Movie Dubbing",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Movie Dubbing",
             "is_secondary_signal": true
           }
         }

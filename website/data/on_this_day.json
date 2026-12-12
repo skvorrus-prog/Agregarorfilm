@@ -21,6 +21,21 @@
  "12-11": {
   "2026": [
    {
+    "id": "tt49892305",
+    "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+    "original_title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+    "digital_release_date": "2026-12-11",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt37593192",
     "title": "День наперекосяк",
     "original_title": "Bad Day",
@@ -133,6 +148,70 @@
    }
   ]
  },
+ "12-09": {
+  "2026": [
+   {
+    "id": "tt44878818",
+    "title": "ഭൗമ",
+    "original_title": "ഭൗമ",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
+    "digital_release_date": "2026-12-09",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_170667111e26",
+    "title": "Месть",
+    "original_title": null,
+    "year": 2025,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_fd9649acc979",
+    "title": "Эбенезер Скрудж: Рождественская песня ужасов",
+    "original_title": "Ebenezer Scrooge: A Christmas Carol Horror",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt44071505/img",
+    "digital_release_date": null,
+    "imdb_rating": 4.5,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_01908dfc3b39",
+    "title": "Сопутствующий ущерб",
+    "original_title": "NAZA",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+    "digital_release_date": null,
+    "imdb_rating": 7.9,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   }
+  ]
+ },
  "12-08": {
   "2026": [
    {
@@ -160,8 +239,8 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
    },
@@ -2978,7 +3057,7 @@
     "digital_release_date": null,
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "BluRay",
     "best_resolution": "2160p",
     "has_4k": true,
     "has_hdr": true,
@@ -9540,6 +9619,36 @@
  "12-12": {
   "2026": [
    {
+    "id": "m_d7f0a4a61f9c",
+    "title": "Внеурочная география",
+    "original_title": "Extra Geography",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34798706/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.3,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_e0b27c7d5a09",
+    "title": "Ноябрь 63",
+    "original_title": "November 1963",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt9219630/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.4,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
     "id": "m_5e3525051ee1",
     "title": "Чокнутые",
     "original_title": "Riff Raff",
@@ -9553,55 +9662,6 @@
     "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
-   }
-  ]
- },
- "12-09": {
-  "2026": [
-   {
-    "id": "m_170667111e26",
-    "title": "Месть",
-    "original_title": null,
-    "year": 2025,
-    "poster": null,
-    "digital_release_date": null,
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
-   },
-   {
-    "id": "m_fd9649acc979",
-    "title": "Эбенезер Скрудж: Рождественская песня ужасов",
-    "original_title": "Ebenezer Scrooge: A Christmas Carol Horror",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt44071505/img",
-    "digital_release_date": null,
-    "imdb_rating": 4.5,
-    "imdb_vote_count": null,
-    "best_quality": "WEBRip",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
-   },
-   {
-    "id": "m_01908dfc3b39",
-    "title": "Сопутствующий ущерб",
-    "original_title": "NAZA",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt44766123/img",
-    "digital_release_date": null,
-    "imdb_rating": 7.9,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
    }
   ]
  },
@@ -9631,7 +9691,7 @@
     "digital_release_date": null,
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEBRip",
+    "best_quality": "WEB-DL",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
