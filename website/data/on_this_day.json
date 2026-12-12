@@ -18,6 +18,121 @@
    }
   ]
  },
+ "12-11": {
+  "2026": [
+   {
+    "id": "tt37593192",
+    "title": "День наперекосяк",
+    "original_title": "Bad Day",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/kWZaUs1doSiMBhrMT3UGIx2RNkR.jpg",
+    "digital_release_date": "2026-12-11",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
+    "id": "tt38973703",
+    "title": "От чужого имени",
+    "original_title": "En nombre de otro",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/lDijgw5qbXeNFC7uCuzTPmwSeNF.jpg",
+    "digital_release_date": "2026-12-11",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_9af1a848e1ac",
+    "title": "Мастер",
+    "original_title": "A Working Man",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt9150192/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.7,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   }
+  ]
+ },
+ "12-10": {
+  "2026": [
+   {
+    "id": "m_dc992c4fb7dd",
+    "title": "Операция «Вечная мерзлота»",
+    "original_title": "Permafrost",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt13445688/img",
+    "digital_release_date": "2026-12-10",
+    "imdb_rating": 4.3,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_f5a99d54cd74",
+    "title": "Любовь и ярость",
+    "original_title": "Una figlia",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt34767962/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.2,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_3f10a586b262",
+    "title": "Охота на киллера",
+    "original_title": "Cult Killer",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt21151212/img",
+    "digital_release_date": null,
+    "imdb_rating": 4.8,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   }
+  ],
+  "2025": [
+   {
+    "id": "tt35519455",
+    "title": "Всё закончится",
+    "original_title": "It Ends",
+    "year": 2025,
+    "poster": "https://image.tmdb.org/t/p/w500/uPnCL5Moa9zRPy3BEf8m63OdXVA.jpg",
+    "digital_release_date": "2025-12-10",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": false,
+    "has_ru_audio": true
+   }
+  ]
+ },
  "12-08": {
   "2026": [
    {
@@ -30,9 +145,9 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
-    "has_4k": false,
-    "has_hdr": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
     "has_ru_audio": false
    },
    {
@@ -1173,7 +1288,7 @@
     "year": 2026,
     "poster": "https://images.metahub.space/poster/small/tt45368240/img",
     "digital_release_date": null,
-    "imdb_rating": 8.7,
+    "imdb_rating": 7.9,
     "imdb_vote_count": null,
     "best_quality": "unknown",
     "best_resolution": "unknown",
@@ -9422,88 +9537,22 @@
    }
   ]
  },
- "12-10": {
-  "2025": [
-   {
-    "id": "tt35519455",
-    "title": "Всё закончится",
-    "original_title": "It Ends",
-    "year": 2025,
-    "poster": "https://image.tmdb.org/t/p/w500/uPnCL5Moa9zRPy3BEf8m63OdXVA.jpg",
-    "digital_release_date": "2025-12-10",
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "2160p",
-    "has_4k": true,
-    "has_hdr": false,
-    "has_ru_audio": true
-   }
-  ],
+ "12-12": {
   "2026": [
    {
-    "id": "m_f5a99d54cd74",
-    "title": "Любовь и ярость",
-    "original_title": "Una figlia",
-    "year": 2025,
-    "poster": "https://images.metahub.space/poster/small/tt34767962/img",
-    "digital_release_date": null,
-    "imdb_rating": 6.2,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
-   },
-   {
-    "id": "m_3f10a586b262",
-    "title": "Охота на киллера",
-    "original_title": "Cult Killer",
+    "id": "m_5e3525051ee1",
+    "title": "Чокнутые",
+    "original_title": "Riff Raff",
     "year": 2024,
-    "poster": "https://images.metahub.space/poster/small/tt21151212/img",
-    "digital_release_date": null,
-    "imdb_rating": 4.8,
-    "imdb_vote_count": null,
-    "best_quality": "BluRay",
-    "best_resolution": "720p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": true
-   }
-  ]
- },
- "12-11": {
-  "2026": [
-   {
-    "id": "m_9af1a848e1ac",
-    "title": "Мастер",
-    "original_title": "A Working Man",
-    "year": 2025,
-    "poster": "https://images.metahub.space/poster/small/tt9150192/img",
+    "poster": "https://images.metahub.space/poster/small/tt27775403/img",
     "digital_release_date": null,
     "imdb_rating": 5.7,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "720p",
-    "has_4k": false,
-    "has_hdr": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
     "has_ru_audio": true
-   },
-   {
-    "id": "m_dc992c4fb7dd",
-    "title": "Операция «Вечная мерзлота»",
-    "original_title": "Permafrost",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt13445688/img",
-    "digital_release_date": null,
-    "imdb_rating": 4.3,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
    }
   ]
  },

@@ -1,7 +1,103 @@
 {
   "date": "2026-12-10",
-  "count": 2,
+  "count": 3,
   "movies": [
+    {
+      "id": "m_dc992c4fb7dd",
+      "title": "Операция «Вечная мерзлота»",
+      "original_title": "Permafrost",
+      "year": 2026,
+      "overview": "Безжалостный и сломленный охотник за головами бродит по замерзшей пустоши, находя искупление в неожиданном месте.",
+      "poster": "https://images.metahub.space/poster/small/tt13445688/img",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 105,
+      "imdb_id": "tt13445688",
+      "tmdb_id": 1625106,
+      "imdb_rating": 4.3,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.857,
+      "tmdb_vote_count": 14,
+      "popularity": 46.1719,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": null,
+      "digital_release_date": "2026-12-10",
+      "first_detected_at": "2026-12-11T07:39:52.922343+00:00",
+      "last_updated_at": "2026-12-12T02:35:51.423664+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "297b9eab69da731b",
+          "movie_id": "m_dc992c4fb7dd",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-10",
+          "detected_at": "2026-12-12T02:35:44.508832+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Операция «Вечная мерзлота»",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Смертельный вирус попадает не в те руки, и двум совершенно разным полицейским приходится объединиться – чтобы предотвратить теракт на вручении Нобелевской премии в Стокгольме.",
+            "poster": "https://image.tmdb.org/t/p/w500/4shmxwN37obgRXYritaIZFRJrHk.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+            "genres": [
+              "комедия",
+              "боевик"
+            ],
+            "countries": [
+              "Sweden"
+            ],
+            "runtime": 105,
+            "popularity": 46.1719,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.857,
+            "tmdb_vote_count": 14,
+            "theatrical_release_date": "2026-12-10",
+            "digital_release_date": "2026-12-10"
+          }
+        },
+        {
+          "id": "cfe0cf6582a9df61",
+          "movie_id": "m_dc992c4fb7dd",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-10T21:19:43+00:00",
+          "detected_at": "2026-12-11T07:39:52.922343+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Операция «Вечная мерзлота» / Permafrost (2026) WEB-DL 1080p | SUB",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
     {
       "id": "m_f5a99d54cd74",
       "title": "Любовь и ярость",
