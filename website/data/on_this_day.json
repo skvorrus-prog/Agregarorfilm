@@ -18,6 +18,25 @@
    }
   ]
  },
+ "12-14": {
+  "2026": [
+   {
+    "id": "tt42694116",
+    "title": "the eternal sunshine tour",
+    "original_title": "the eternal sunshine tour",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
+    "digital_release_date": "2026-12-14",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   }
+  ]
+ },
  "12-11": {
   "2026": [
    {
@@ -9613,6 +9632,25 @@
     "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
+   }
+  ]
+ },
+ "12-13": {
+  "2026": [
+   {
+    "id": "m_e4e3bdeb8e02",
+    "title": "Отходная молитва",
+    "original_title": "A Prayer for the Dying",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt31183803/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.6,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
    }
   ]
  },
