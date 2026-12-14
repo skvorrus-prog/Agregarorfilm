@@ -92,7 +92,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-12T18:31:19.983883+00:00",
-      "last_updated_at": "2026-12-12T18:31:28.088945+00:00",
+      "last_updated_at": "2026-12-14T01:05:51.868325+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -147,6 +147,30 @@
             "release_group": null,
             "is_secondary_signal": true
           }
+        },
+        {
+          "id": "c711518ff5e4ad28",
+          "movie_id": "m_e0b27c7d5a09",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-13T19:18:07+00:00",
+          "detected_at": "2026-12-14T01:05:44.419891+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Ноябрь 63 / November 1963 (2026) WEB-DLRip | D | Мосфильм-Мастер",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
         }
       ]
     },
@@ -178,9 +202,9 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-12T02:35:44.508832+00:00",
-      "last_updated_at": "2026-12-12T02:35:53.857879+00:00",
+      "last_updated_at": "2026-12-14T01:05:51.874503+00:00",
       "status": "UHD_RELEASE",
-      "best_quality": "WEB-DL",
+      "best_quality": "BluRay",
       "best_resolution": "2160p",
       "has_4k": true,
       "has_hdr": true,
@@ -203,6 +227,30 @@
           "details": {
             "quality": "WEB-DL",
             "resolution": "2160p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "55deeaa2fb8b5a65",
+          "movie_id": "m_5e3525051ee1",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-13T15:51:55+00:00",
+          "detected_at": "2026-12-14T01:05:44.419891+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Чокнутые / Riff Raff (2024) BDRip 720p от DoMiNo & селезень | D, P,  A | Мосфильм-Мастер, HDrezka Studio, Яроцкий",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
             "hdr": null,
             "audio": null,
             "language": "RU",

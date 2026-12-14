@@ -217,14 +217,14 @@
       "tmdb_id": 1437511,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.558,
-      "tmdb_vote_count": 191,
+      "tmdb_rating": 6.602,
+      "tmdb_vote_count": 201,
       "popularity": 123.3761,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-12-08",
       "first_detected_at": "2026-12-08T18:45:17.050622+00:00",
-      "last_updated_at": "2026-12-12T18:31:28.076190+00:00",
+      "last_updated_at": "2026-12-14T01:05:51.904116+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -409,6 +409,30 @@
             "audio": null,
             "language": "RU",
             "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "a44a49e1c3c1658d",
+          "movie_id": "m_25ce2eb718e1",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-13T12:18:31+00:00",
+          "detected_at": "2026-12-14T01:05:44.419891+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDrezka Studio",
+          "raw_title": "Как ограбить банк / How to Rob a Bank (2026) WEB-DLRip-AVC от ExKinoRay | D | HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDrezka Studio",
             "is_secondary_signal": true
           }
         }
