@@ -21,9 +21,9 @@
       "tmdb_id": 1584720,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 4.7,
-      "tmdb_vote_count": 12,
-      "popularity": 1379.6697,
+      "tmdb_rating": 5.1,
+      "tmdb_vote_count": 14,
+      "popularity": 970.8714,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",
       "digital_release_date": "2026-12-11",
@@ -91,9 +91,9 @@
       "tmdb_id": 1515392,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.158,
-      "tmdb_vote_count": 114,
-      "popularity": 188.8364,
+      "tmdb_rating": 6.051,
+      "tmdb_vote_count": 128,
+      "popularity": 186.7734,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",
       "digital_release_date": "2026-12-11",
@@ -307,14 +307,14 @@
       "tmdb_id": 1623160,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 8.0,
-      "tmdb_vote_count": 97,
-      "popularity": 98.9949,
+      "tmdb_rating": 8.025,
+      "tmdb_vote_count": 122,
+      "popularity": 113.1369,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",
       "digital_release_date": "2026-12-11",
       "first_detected_at": "2026-12-12T02:35:44.508832+00:00",
-      "last_updated_at": "2026-12-12T02:35:51.614614+00:00",
+      "last_updated_at": "2026-12-15T15:29:01.919065+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -452,6 +452,35 @@
             "language": "RU",
             "release_group": null,
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "d00d13c72e4913d7",
+          "movie_id": "tt38973703",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-15T15:28:54.708582+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "En nombre de otro (2026)",
+          "details": {
+            "title": "En nombre de otro",
+            "year": 2026,
+            "overview": null,
+            "poster": "https://images.metahub.space/poster/small/tt38973703/img",
+            "genres": [
+              "Thriller"
+            ],
+            "countries": [
+              "Spain"
+            ],
+            "imdb_rating": null,
+            "runtime": null
           }
         }
       ]

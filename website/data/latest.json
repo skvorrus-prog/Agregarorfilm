@@ -74,6 +74,80 @@
   ]
  },
  {
+  "id": "tt38807532",
+  "title": "Бэтмен: Падение рыцаря. Часть вторая",
+  "original_title": "Batman: Knightfall Part 2: Knightquest",
+  "year": 2026,
+  "overview": "После разрушения Аркхема самые опасные злодеи Готэма оказываются на свободе. Бэтмену нужно остановить их, пока город не погрузился в хаос. Но погони и схватки даются ему всё тяжелее, а впереди ждёт встреча с Бэйном. На этот раз ставки особенно высоки.",
+  "poster": "https://image.tmdb.org/t/p/w500/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+  "genres": [
+   "мультфильм",
+   "боевик",
+   "приключения"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 76,
+  "imdb_id": "tt38807532",
+  "tmdb_id": 1389765,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 8.4,
+  "tmdb_vote_count": 17,
+  "popularity": 54.0965,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-12-15",
+  "digital_release_date": "2026-12-15",
+  "first_detected_at": "2026-12-15T15:28:54.708582+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.726322+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "f9569b1e6c883f13",
+    "movie_id": "tt38807532",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-15",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Бэтмен: Падение рыцаря. Часть вторая",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "После разрушения Аркхема самые опасные злодеи Готэма оказываются на свободе. Бэтмену нужно остановить их, пока город не погрузился в хаос. Но погони и схватки даются ему всё тяжелее, а впереди ждёт встреча с Бэйном. На этот раз ставки особенно высоки.",
+     "poster": "https://image.tmdb.org/t/p/w500/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+     "genres": [
+      "мультфильм",
+      "боевик",
+      "приключения"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 76,
+     "popularity": 54.0965,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 8.4,
+     "tmdb_vote_count": 17,
+     "theatrical_release_date": "2026-12-15",
+     "digital_release_date": "2026-12-15"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt52316149",
   "title": "the eternal sunshine diaries: the making of the tour",
   "original_title": "the eternal sunshine diaries: the making of the tour",
@@ -95,7 +169,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 9.4,
   "tmdb_vote_count": 5,
-  "popularity": 5.5446,
+  "popularity": 5.7504,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-14",
@@ -164,9 +238,9 @@
   "tmdb_id": 1841136,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 9.4,
-  "tmdb_vote_count": 9,
-  "popularity": 19.4902,
+  "tmdb_rating": 8.5,
+  "tmdb_vote_count": 10,
+  "popularity": 17.597,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-12",
   "digital_release_date": "2026-12-14",
@@ -216,6 +290,80 @@
   ]
  },
  {
+  "id": "tt39380754",
+  "title": "A Grand Biltmore Christmas",
+  "original_title": "A Grand Biltmore Christmas",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
+  "genres": [
+   "мелодрама",
+   "фэнтези",
+   "телевизионный фильм"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 84,
+  "imdb_id": "tt39380754",
+  "tmdb_id": 1602653,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 6.8,
+  "tmdb_vote_count": 5,
+  "popularity": 4.7498,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-12-05",
+  "digital_release_date": "2026-12-13",
+  "first_detected_at": "2026-12-15T15:28:54.708582+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.900353+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "a151830f6415674b",
+    "movie_id": "tt39380754",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-13",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "A Grand Biltmore Christmas",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
+     "genres": [
+      "мелодрама",
+      "фэнтези",
+      "телевизионный фильм"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 84,
+     "popularity": 4.7498,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 6.8,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-12-05",
+     "digital_release_date": "2026-12-13"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt16462978",
   "title": "Captain Callum: Fallen Universe",
   "original_title": "Captain Callum: Fallen Universe",
@@ -239,7 +387,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 9.8,
   "tmdb_vote_count": 5,
-  "popularity": 1.1446,
+  "popularity": 0.6306,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-06",
   "digital_release_date": "2026-12-12",
@@ -310,9 +458,9 @@
   "tmdb_id": 1584720,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 4.7,
-  "tmdb_vote_count": 12,
-  "popularity": 1379.6697,
+  "tmdb_rating": 5.1,
+  "tmdb_vote_count": 14,
+  "popularity": 970.8714,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-11",
@@ -380,9 +528,9 @@
   "tmdb_id": 1515392,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.158,
-  "tmdb_vote_count": 114,
-  "popularity": 188.8364,
+  "tmdb_rating": 6.051,
+  "tmdb_vote_count": 128,
+  "popularity": 186.7734,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-11",
@@ -596,14 +744,14 @@
   "tmdb_id": 1623160,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 8.0,
-  "tmdb_vote_count": 97,
-  "popularity": 98.9949,
+  "tmdb_rating": 8.025,
+  "tmdb_vote_count": 122,
+  "popularity": 113.1369,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-11",
   "first_detected_at": "2026-12-12T02:35:44.508832+00:00",
-  "last_updated_at": "2026-12-12T02:35:51.614614+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.919065+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -742,6 +890,35 @@
      "release_group": null,
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "d00d13c72e4913d7",
+    "movie_id": "tt38973703",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "En nombre de otro (2026)",
+    "details": {
+     "title": "En nombre de otro",
+     "year": 2026,
+     "overview": null,
+     "poster": "https://images.metahub.space/poster/small/tt38973703/img",
+     "genres": [
+      "Thriller"
+     ],
+     "countries": [
+      "Spain"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -765,9 +942,9 @@
   "tmdb_id": 1625106,
   "imdb_rating": 4.3,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.621,
-  "tmdb_vote_count": 33,
-  "popularity": 53.1647,
+  "tmdb_rating": 6.7,
+  "tmdb_vote_count": 36,
+  "popularity": 51.5278,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-10",
@@ -1011,7 +1188,7 @@
   "theatrical_release_date": "2026-11-05",
   "digital_release_date": "2026-12-08",
   "first_detected_at": "2026-12-11T07:39:52.922343+00:00",
-  "last_updated_at": "2026-12-12T18:31:28.093017+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.955288+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -1174,6 +1351,37 @@
      "release_group": "TVShows",
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "37d7a7ba77abccfe",
+    "movie_id": "tt10098420",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Drummer Boy (2026)",
+    "details": {
+     "title": "Drummer Boy",
+     "year": 2026,
+     "overview": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
+     "poster": "https://images.metahub.space/poster/small/tt10098420/img",
+     "genres": [
+      "Action",
+      "Family",
+      "Musical"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -1205,7 +1413,7 @@
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-08",
   "first_detected_at": "2026-12-08T18:45:17.050622+00:00",
-  "last_updated_at": "2026-12-14T01:05:51.904116+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.938624+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -1416,6 +1624,37 @@
      "release_group": "HDrezka Studio",
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "20ef6f2f18c71e98",
+    "movie_id": "m_25ce2eb718e1",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "How to Rob a Bank (2026)",
+    "details": {
+     "title": "How to Rob a Bank",
+     "year": 2026,
+     "overview": "Bank robbers are posting their heists on social media, causing police to chase them.",
+     "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+     "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -1439,9 +1678,9 @@
   "tmdb_id": 1337187,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.813,
-  "tmdb_vote_count": 8,
-  "popularity": 3.9471,
+  "tmdb_rating": 6.786,
+  "tmdb_vote_count": 7,
+  "popularity": 3.6286,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
@@ -1513,7 +1752,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 5.5,
   "tmdb_vote_count": 9,
-  "popularity": 4.5903,
+  "popularity": 5.1973,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
@@ -1583,9 +1822,9 @@
   "tmdb_id": 1629109,
   "imdb_rating": 6.5,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.35,
-  "tmdb_vote_count": 10,
-  "popularity": 6.676,
+  "tmdb_rating": 6.682,
+  "tmdb_vote_count": 11,
+  "popularity": 6.3531,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-04",
@@ -1755,7 +1994,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 6.5,
   "tmdb_vote_count": 16,
-  "popularity": 18.3126,
+  "popularity": 15.8312,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
@@ -1828,9 +2067,9 @@
   "tmdb_id": 1379537,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.179,
-  "tmdb_vote_count": 120,
-  "popularity": 43.1403,
+  "tmdb_rating": 6.172,
+  "tmdb_vote_count": 122,
+  "popularity": 34.9468,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
@@ -2074,7 +2313,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 5.6,
   "tmdb_vote_count": 5,
-  "popularity": 1.6396,
+  "popularity": 1.3278,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-03",
   "digital_release_date": "2026-12-03",
@@ -2143,9 +2382,9 @@
   "tmdb_id": 1591961,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.406,
-  "tmdb_vote_count": 16,
-  "popularity": 11.0148,
+  "tmdb_rating": 6.382,
+  "tmdb_vote_count": 17,
+  "popularity": 10.661,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-03",
   "digital_release_date": "2026-12-03",
@@ -2215,9 +2454,9 @@
   "tmdb_id": 1616675,
   "imdb_rating": 5.7,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.611,
+  "tmdb_rating": 7.6,
   "tmdb_vote_count": 18,
-  "popularity": 16.435,
+  "popularity": 14.4878,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-03",
@@ -2405,9 +2644,9 @@
   "tmdb_id": 1588626,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.2,
-  "tmdb_vote_count": 118,
-  "popularity": 27.0892,
+  "tmdb_rating": 6.236,
+  "tmdb_vote_count": 125,
+  "popularity": 25.1571,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-02",
@@ -2528,9 +2767,9 @@
   "tmdb_id": 1137888,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.559,
-  "tmdb_vote_count": 383,
-  "popularity": 108.7455,
+  "tmdb_rating": 6.563,
+  "tmdb_vote_count": 396,
+  "popularity": 92.3893,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-02",
   "digital_release_date": "2026-12-02",
@@ -2961,9 +3200,9 @@
   "tmdb_id": 1594516,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.4,
-  "tmdb_vote_count": 54,
-  "popularity": 12.6835,
+  "tmdb_rating": 7.309,
+  "tmdb_vote_count": 55,
+  "popularity": 10.3554,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-28",
   "digital_release_date": "2026-11-29",
@@ -7091,278 +7330,6 @@
      "tmdb_vote_count": 6,
      "theatrical_release_date": "2026-10-15",
      "digital_release_date": "2026-11-13"
-    }
-   }
-  ]
- },
- {
-  "id": "tt50969289",
-  "title": "Russell Brand: Open Secret",
-  "original_title": "Russell Brand: Open Secret",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/sdYU5S9SMWk9Wr3IMP0538k341l.jpg",
-  "genres": [
-   "документальный",
-   "криминал"
-  ],
-  "countries": [
-   "United Kingdom"
-  ],
-  "runtime": 83,
-  "imdb_id": "tt50969289",
-  "tmdb_id": 1823907,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 5.115,
-  "tmdb_vote_count": 13,
-  "popularity": 4.7236,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-13",
-  "digital_release_date": "2026-11-13",
-  "first_detected_at": "2026-11-18T11:54:42.142174+00:00",
-  "last_updated_at": "2026-11-18T11:54:48.974774+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": true,
-  "events": [
-   {
-    "id": "ea3b41703284e253",
-    "movie_id": "tt50969289",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-13",
-    "detected_at": "2026-11-18T11:54:42.142174+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Russell Brand: Open Secret",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/sdYU5S9SMWk9Wr3IMP0538k341l.jpg",
-     "genres": [
-      "документальный",
-      "криминал"
-     ],
-     "countries": [
-      "United Kingdom"
-     ],
-     "runtime": 83,
-     "popularity": 12.7088,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 5.7,
-     "tmdb_vote_count": 6,
-     "theatrical_release_date": "2026-11-13",
-     "digital_release_date": "2026-11-13"
-    }
-   }
-  ]
- },
- {
-  "id": "m_e427b6ab6229",
-  "title": "Быть человеком: История Джуди Хьюман",
-  "original_title": "Быть Хьюмен / Being Heumann",
-  "year": 2026,
-  "overview": "В 1977 году активистка по защите прав людей с инвалидностью Джуди Хьюман возглавила историческую 28-дневную оккупацию Федерального здания в Сан-Франциско, объединив протестующих в борьбе за законы о доступной среде и равные права.",
-  "poster": "https://images.metahub.space/poster/small/tt15095848/img",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-  "genres": [
-   "Biography",
-   "Drama",
-   "History"
-  ],
-  "countries": [
-   "United States"
-  ],
-  "runtime": 127,
-  "imdb_id": "tt15095848",
-  "tmdb_id": 1050981,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 7.019,
-  "tmdb_vote_count": 27,
-  "popularity": 31.6965,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": null,
-  "digital_release_date": "2026-11-13",
-  "first_detected_at": "2026-11-17T16:13:04.928269+00:00",
-  "last_updated_at": "2026-11-18T20:40:31.100699+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "1080p",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "be0d1c0c875377d1",
-    "movie_id": "m_e427b6ab6229",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-13",
-    "detected_at": "2026-11-18T01:00:29.240591+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Быть человеком: История Джуди Хьюман",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "Дерзкая, непокорная и уставшая от пренебрежительного отношения, Джуди Хьюман обращает свое негодование в революцию. В 1977 году она и более 100 борцов за права людей с инвалидностью громко заявили: «Сломана система, не мы».",
-     "poster": "https://image.tmdb.org/t/p/w500/qvxIrRZUsPBTtnwHZg08JpPTJ3N.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-     "genres": [
-      "драма",
-      "история"
-     ],
-     "countries": [
-      "United States of America"
-     ],
-     "runtime": 127,
-     "popularity": 31.6965,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 7.019,
-     "tmdb_vote_count": 27,
-     "theatrical_release_date": "2026-11-06",
-     "digital_release_date": "2026-11-13"
-    }
-   },
-   {
-    "id": "fea35685e3ecf145",
-    "movie_id": "m_e427b6ab6229",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-17T10:26:12+00:00",
-    "detected_at": "2026-11-17T16:13:04.928269+00:00",
-    "quality": "WEB-DL",
-    "resolution": "1080p",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "WinMedia",
-    "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DL 1080p от New-Team | P | WinMedia",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "1080p",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "WinMedia",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "19cea518befd1b71",
-    "movie_id": "m_e427b6ab6229",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-17T10:36:13+00:00",
-    "detected_at": "2026-11-17T16:13:04.928269+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "WinMedia",
-    "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DLRip-AVC от New-Team | P | WinMedia",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "WinMedia",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "ecf67965e1884f28",
-    "movie_id": "m_e427b6ab6229",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-17T11:35:43+00:00",
-    "detected_at": "2026-11-17T16:13:04.928269+00:00",
-    "quality": "WEB-DL",
-    "resolution": "720p",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "WinMedia",
-    "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DL 720p от New-Team | P | WinMedia",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "720p",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "WinMedia",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "998e815ef06107c9",
-    "movie_id": "m_e427b6ab6229",
-    "event_type": "RELEASE_DETECTED",
-    "source_name": "Cinemeta",
-    "source_release_date": null,
-    "detected_at": "2026-11-18T01:00:29.240591+00:00",
-    "quality": "unknown",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Being Heumann (2026)",
-    "details": {
-     "title": "Being Heumann",
-     "year": 2026,
-     "overview": "In 1977, disability rights activist Judy Heumann leads a historic 28-day occupation of San Francisco's Federal Building, uniting protesters in a fight for accessibility laws and equal rights.",
-     "poster": "https://images.metahub.space/poster/small/tt15095848/img",
-     "genres": [
-      "Biography",
-      "Drama",
-      "History"
-     ],
-     "countries": [
-      "United States"
-     ],
-     "imdb_rating": null,
-     "runtime": null
-    }
-   },
-   {
-    "id": "9b98f7b93ef31b67",
-    "movie_id": "m_e427b6ab6229",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-18T17:17:06+00:00",
-    "detected_at": "2026-11-18T20:40:20.204549+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "WinMedia",
-    "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DLRip | P | WinMedia",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "WinMedia",
-     "is_secondary_signal": true
     }
    }
   ]

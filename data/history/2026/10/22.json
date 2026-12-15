@@ -305,7 +305,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-10-22T12:03:47.100506+00:00",
-      "last_updated_at": "2026-12-08T04:28:17.683725+00:00",
+      "last_updated_at": "2026-12-15T15:29:01.958165+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -359,6 +359,36 @@
             "language": "RU",
             "release_group": null,
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "81b894cff122324a",
+          "movie_id": "m_4559d65d7922",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-15T15:28:54.708582+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Shelter (2026)",
+          "details": {
+            "title": "Shelter",
+            "year": 2026,
+            "overview": "A reclusive former government assassin finds his forced isolation shattered when a stranded supply girl triggers a lethal tracking system, forcing him to defend her against his old handler's relentless execution squads.",
+            "poster": "https://images.metahub.space/poster/small/tt32357218/img",
+            "genres": [
+              "Action",
+              "Thriller"
+            ],
+            "countries": [
+              "United Kingdom, United States, Canada"
+            ],
+            "imdb_rating": 6.1,
+            "runtime": null
           }
         }
       ]

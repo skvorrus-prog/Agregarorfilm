@@ -74,6 +74,80 @@
   ]
  },
  {
+  "id": "tt38807532",
+  "title": "Бэтмен: Падение рыцаря. Часть вторая",
+  "original_title": "Batman: Knightfall Part 2: Knightquest",
+  "year": 2026,
+  "overview": "После разрушения Аркхема самые опасные злодеи Готэма оказываются на свободе. Бэтмену нужно остановить их, пока город не погрузился в хаос. Но погони и схватки даются ему всё тяжелее, а впереди ждёт встреча с Бэйном. На этот раз ставки особенно высоки.",
+  "poster": "https://image.tmdb.org/t/p/w500/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+  "genres": [
+   "мультфильм",
+   "боевик",
+   "приключения"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 76,
+  "imdb_id": "tt38807532",
+  "tmdb_id": 1389765,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 8.4,
+  "tmdb_vote_count": 17,
+  "popularity": 54.0965,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-12-15",
+  "digital_release_date": "2026-12-15",
+  "first_detected_at": "2026-12-15T15:28:54.708582+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.726322+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "f9569b1e6c883f13",
+    "movie_id": "tt38807532",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-15",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Бэтмен: Падение рыцаря. Часть вторая",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "После разрушения Аркхема самые опасные злодеи Готэма оказываются на свободе. Бэтмену нужно остановить их, пока город не погрузился в хаос. Но погони и схватки даются ему всё тяжелее, а впереди ждёт встреча с Бэйном. На этот раз ставки особенно высоки.",
+     "poster": "https://image.tmdb.org/t/p/w500/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+     "genres": [
+      "мультфильм",
+      "боевик",
+      "приключения"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 76,
+     "popularity": 54.0965,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 8.4,
+     "tmdb_vote_count": 17,
+     "theatrical_release_date": "2026-12-15",
+     "digital_release_date": "2026-12-15"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt52316149",
   "title": "the eternal sunshine diaries: the making of the tour",
   "original_title": "the eternal sunshine diaries: the making of the tour",
@@ -95,7 +169,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 9.4,
   "tmdb_vote_count": 5,
-  "popularity": 5.5446,
+  "popularity": 5.7504,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-14",
@@ -164,9 +238,9 @@
   "tmdb_id": 1841136,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 9.4,
-  "tmdb_vote_count": 9,
-  "popularity": 19.4902,
+  "tmdb_rating": 8.5,
+  "tmdb_vote_count": 10,
+  "popularity": 17.597,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-12",
   "digital_release_date": "2026-12-14",
@@ -216,6 +290,80 @@
   ]
  },
  {
+  "id": "tt39380754",
+  "title": "A Grand Biltmore Christmas",
+  "original_title": "A Grand Biltmore Christmas",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
+  "genres": [
+   "мелодрама",
+   "фэнтези",
+   "телевизионный фильм"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 84,
+  "imdb_id": "tt39380754",
+  "tmdb_id": 1602653,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 6.8,
+  "tmdb_vote_count": 5,
+  "popularity": 4.7498,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-12-05",
+  "digital_release_date": "2026-12-13",
+  "first_detected_at": "2026-12-15T15:28:54.708582+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.900353+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "a151830f6415674b",
+    "movie_id": "tt39380754",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-13",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "A Grand Biltmore Christmas",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
+     "genres": [
+      "мелодрама",
+      "фэнтези",
+      "телевизионный фильм"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 84,
+     "popularity": 4.7498,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 6.8,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-12-05",
+     "digital_release_date": "2026-12-13"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt16462978",
   "title": "Captain Callum: Fallen Universe",
   "original_title": "Captain Callum: Fallen Universe",
@@ -239,7 +387,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 9.8,
   "tmdb_vote_count": 5,
-  "popularity": 1.1446,
+  "popularity": 0.6306,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-06",
   "digital_release_date": "2026-12-12",
@@ -310,9 +458,9 @@
   "tmdb_id": 1584720,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 4.7,
-  "tmdb_vote_count": 12,
-  "popularity": 1379.6697,
+  "tmdb_rating": 5.1,
+  "tmdb_vote_count": 14,
+  "popularity": 970.8714,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-11",
@@ -380,9 +528,9 @@
   "tmdb_id": 1515392,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.158,
-  "tmdb_vote_count": 114,
-  "popularity": 188.8364,
+  "tmdb_rating": 6.051,
+  "tmdb_vote_count": 128,
+  "popularity": 186.7734,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-11",
@@ -596,14 +744,14 @@
   "tmdb_id": 1623160,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 8.0,
-  "tmdb_vote_count": 97,
-  "popularity": 98.9949,
+  "tmdb_rating": 8.025,
+  "tmdb_vote_count": 122,
+  "popularity": 113.1369,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-11",
   "first_detected_at": "2026-12-12T02:35:44.508832+00:00",
-  "last_updated_at": "2026-12-12T02:35:51.614614+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.919065+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -742,6 +890,35 @@
      "release_group": null,
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "d00d13c72e4913d7",
+    "movie_id": "tt38973703",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "En nombre de otro (2026)",
+    "details": {
+     "title": "En nombre de otro",
+     "year": 2026,
+     "overview": null,
+     "poster": "https://images.metahub.space/poster/small/tt38973703/img",
+     "genres": [
+      "Thriller"
+     ],
+     "countries": [
+      "Spain"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -765,9 +942,9 @@
   "tmdb_id": 1625106,
   "imdb_rating": 4.3,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.621,
-  "tmdb_vote_count": 33,
-  "popularity": 53.1647,
+  "tmdb_rating": 6.7,
+  "tmdb_vote_count": 36,
+  "popularity": 51.5278,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-10",
@@ -1011,7 +1188,7 @@
   "theatrical_release_date": "2026-11-05",
   "digital_release_date": "2026-12-08",
   "first_detected_at": "2026-12-11T07:39:52.922343+00:00",
-  "last_updated_at": "2026-12-12T18:31:28.093017+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.955288+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -1174,6 +1351,37 @@
      "release_group": "TVShows",
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "37d7a7ba77abccfe",
+    "movie_id": "tt10098420",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Drummer Boy (2026)",
+    "details": {
+     "title": "Drummer Boy",
+     "year": 2026,
+     "overview": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
+     "poster": "https://images.metahub.space/poster/small/tt10098420/img",
+     "genres": [
+      "Action",
+      "Family",
+      "Musical"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -1205,7 +1413,7 @@
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-08",
   "first_detected_at": "2026-12-08T18:45:17.050622+00:00",
-  "last_updated_at": "2026-12-14T01:05:51.904116+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.938624+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -1416,6 +1624,37 @@
      "release_group": "HDrezka Studio",
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "20ef6f2f18c71e98",
+    "movie_id": "m_25ce2eb718e1",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "How to Rob a Bank (2026)",
+    "details": {
+     "title": "How to Rob a Bank",
+     "year": 2026,
+     "overview": "Bank robbers are posting their heists on social media, causing police to chase them.",
+     "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+     "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -1439,9 +1678,9 @@
   "tmdb_id": 1337187,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.813,
-  "tmdb_vote_count": 8,
-  "popularity": 3.9471,
+  "tmdb_rating": 6.786,
+  "tmdb_vote_count": 7,
+  "popularity": 3.6286,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
@@ -1513,7 +1752,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 5.5,
   "tmdb_vote_count": 9,
-  "popularity": 4.5903,
+  "popularity": 5.1973,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
@@ -1583,9 +1822,9 @@
   "tmdb_id": 1629109,
   "imdb_rating": 6.5,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.35,
-  "tmdb_vote_count": 10,
-  "popularity": 6.676,
+  "tmdb_rating": 6.682,
+  "tmdb_vote_count": 11,
+  "popularity": 6.3531,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-04",
@@ -1755,7 +1994,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 6.5,
   "tmdb_vote_count": 16,
-  "popularity": 18.3126,
+  "popularity": 15.8312,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
@@ -1828,9 +2067,9 @@
   "tmdb_id": 1379537,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.179,
-  "tmdb_vote_count": 120,
-  "popularity": 43.1403,
+  "tmdb_rating": 6.172,
+  "tmdb_vote_count": 122,
+  "popularity": 34.9468,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-04",
   "digital_release_date": "2026-12-04",
@@ -2074,7 +2313,7 @@
   "imdb_vote_count": null,
   "tmdb_rating": 5.6,
   "tmdb_vote_count": 5,
-  "popularity": 1.6396,
+  "popularity": 1.3278,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-03",
   "digital_release_date": "2026-12-03",
@@ -2143,9 +2382,9 @@
   "tmdb_id": 1591961,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.406,
-  "tmdb_vote_count": 16,
-  "popularity": 11.0148,
+  "tmdb_rating": 6.382,
+  "tmdb_vote_count": 17,
+  "popularity": 10.661,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-03",
   "digital_release_date": "2026-12-03",
@@ -2215,9 +2454,9 @@
   "tmdb_id": 1616675,
   "imdb_rating": 5.7,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.611,
+  "tmdb_rating": 7.6,
   "tmdb_vote_count": 18,
-  "popularity": 16.435,
+  "popularity": 14.4878,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-03",
@@ -2405,9 +2644,9 @@
   "tmdb_id": 1588626,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.2,
-  "tmdb_vote_count": 118,
-  "popularity": 27.0892,
+  "tmdb_rating": 6.236,
+  "tmdb_vote_count": 125,
+  "popularity": 25.1571,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-02",
@@ -2528,9 +2767,9 @@
   "tmdb_id": 1137888,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.559,
-  "tmdb_vote_count": 383,
-  "popularity": 108.7455,
+  "tmdb_rating": 6.563,
+  "tmdb_vote_count": 396,
+  "popularity": 92.3893,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-02",
   "digital_release_date": "2026-12-02",
@@ -2961,9 +3200,9 @@
   "tmdb_id": 1594516,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.4,
-  "tmdb_vote_count": 54,
-  "popularity": 12.6835,
+  "tmdb_rating": 7.309,
+  "tmdb_vote_count": 55,
+  "popularity": 10.3554,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-28",
   "digital_release_date": "2026-11-29",
@@ -19857,9 +20096,9 @@
   "theatrical_release_date": "2026-09-02",
   "digital_release_date": "2026-10-06",
   "first_detected_at": "2026-10-06T06:30:40.997289+00:00",
-  "last_updated_at": "2026-10-31T05:54:53.246930+00:00",
+  "last_updated_at": "2026-12-15T15:29:02.668990+00:00",
   "status": "UHD_RELEASE",
-  "best_quality": "WEB-DL",
+  "best_quality": "REMUX",
   "best_resolution": "2160p",
   "has_4k": true,
   "has_hdr": true,
@@ -20253,6 +20492,174 @@
     "raw_title": "Натиск / Onslaught (2026) WEB-DLRip-AVC от ExKinoRay | D | Flarrow Films",
     "details": {
      "quality": "WEB-DL",
+     "resolution": "unknown",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "Flarrow Films",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "ba1ecbdf05b60313",
+    "movie_id": "tt32268691",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-15T08:17:52+00:00",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "BluRay",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "Flarrow Films",
+    "raw_title": "Натиск / Onslaught (2026) BDRip 1080p от New-Team | D | Flarrow Films",
+    "details": {
+     "quality": "BluRay",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "Flarrow Films",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "5d87456bbd975c67",
+    "movie_id": "tt32268691",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-15T09:09:23+00:00",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "REMUX",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "Flarrow Films",
+    "raw_title": "Натиск / Onslaught (2026) Blu-Ray Remux 1080p | D | Flarrow Films",
+    "details": {
+     "quality": "REMUX",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "Flarrow Films",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "2e3dad027f129336",
+    "movie_id": "tt32268691",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-15T11:25:20+00:00",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "BluRay",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "Flarrow Films",
+    "raw_title": "Натиск / Onslaught (2026) BDRip от MegaPeer | D | Flarrow Films",
+    "details": {
+     "quality": "BluRay",
+     "resolution": "unknown",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "Flarrow Films",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "7de507ae231589f0",
+    "movie_id": "tt32268691",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-15T11:25:22+00:00",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "BluRay",
+    "resolution": "720p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": null,
+    "raw_title": "Натиск / Onslaught (2026) BDRip 720p от MegaPeer | D, P, A | Flarrow Films, HDrezka Studio, Яроцкий",
+    "details": {
+     "quality": "BluRay",
+     "resolution": "720p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": null,
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "9464789f7dc63a81",
+    "movie_id": "tt32268691",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-15T11:25:24+00:00",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "BluRay",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": null,
+    "raw_title": "Натиск / Onslaught (2026) BDRip 1080p от MegaPeer | D, P, A | Flarrow Films, HDrezka Studio, Яроцкий",
+    "details": {
+     "quality": "BluRay",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": null,
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "e38052171bd39971",
+    "movie_id": "tt32268691",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-15T12:40:26+00:00",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "BluRay",
+    "resolution": "720p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "Flarrow Films",
+    "raw_title": "Натиск / Onslaught (2026) BDRip 720p от DoMiNo & селезень | D | Flarrow Films",
+    "details": {
+     "quality": "BluRay",
+     "resolution": "720p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "Flarrow Films",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "e269c138ec3b05ef",
+    "movie_id": "tt32268691",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-15T13:21:45+00:00",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "BluRay",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "Flarrow Films",
+    "raw_title": "Натиск / Onslaught (2026) BDRip от DoMiNo & селезень | D | Flarrow Films",
+    "details": {
+     "quality": "BluRay",
      "resolution": "unknown",
      "hdr": null,
      "audio": null,
@@ -44422,6 +44829,75 @@
   ]
  },
  {
+  "id": "tt10676052",
+  "title": "The Fantastic Four: First Steps",
+  "original_title": "The Fantastic Four: First Steps",
+  "year": 2025,
+  "overview": "«Фантасти́ческая четвёрка: Пе́рвые шаги́» — американский супергеройский фильм, основанный на комиксах об одноимённой команде издательства Marvel Comics. За его производство отвечала Marvel Studios, а за дистрибуцию — Walt Disney Studios Motion Pictures. Картина является 37-м по счёту фильмом медиафраншизы «Киновселенная Marvel» (КВM) и вторым перезапуском серии фильмов о Фантастической четвёрке. Мэтт Шекман срежиссировал фильм по сценарию Джоша Фридмана, Эрика Пирсона, Джеффа Каплана и Иэна Спрингера. Помимо Педро Паскаля, Ванессы Кирби, Джозефа Куинна и Эбона Мосс-Бакрака, которые исполнили роли членов одноимённой команды, в фильме также сыграли Джулия Гарнер и Ральф Айнесон.",
+  "poster": "https://images.metahub.space/poster/small/tt10676052/img",
+  "backdrop": null,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "countries": [
+   "United Kingdom, United States, Canada, New Zealand"
+  ],
+  "runtime": null,
+  "imdb_id": "tt10676052",
+  "tmdb_id": null,
+  "imdb_rating": 6.8,
+  "imdb_vote_count": null,
+  "tmdb_rating": null,
+  "tmdb_vote_count": null,
+  "popularity": null,
+  "popularity_source": null,
+  "theatrical_release_date": null,
+  "digital_release_date": null,
+  "first_detected_at": "2026-12-15T15:28:54.708582+00:00",
+  "last_updated_at": "2026-12-15T15:29:02.624201+00:00",
+  "status": "ANNOUNCED",
+  "best_quality": "unknown",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "f6b0f721b4260b2a",
+    "movie_id": "tt10676052",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "The Fantastic Four: First Steps (2025)",
+    "details": {
+     "title": "The Fantastic Four: First Steps",
+     "year": 2025,
+     "overview": "Forced to balance their roles as heroes with the strength of their family bond, the Fantastic Four must defend Earth from a ravenous space god called Galactus and his enigmatic herald, the Silver Surfer.",
+     "poster": "https://images.metahub.space/poster/small/tt10676052/img",
+     "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+     ],
+     "countries": [
+      "United Kingdom, United States, Canada, New Zealand"
+     ],
+     "imdb_rating": 6.8,
+     "runtime": null
+    }
+   }
+  ]
+ },
+ {
   "id": "m_9faedef72b76",
   "title": "Уродина",
   "original_title": "Uglies",
@@ -45785,7 +46261,7 @@
   "runtime": null,
   "imdb_id": "tt14371256",
   "tmdb_id": null,
-  "imdb_rating": null,
+  "imdb_rating": 6.4,
   "imdb_vote_count": null,
   "tmdb_rating": null,
   "tmdb_vote_count": null,
@@ -45794,7 +46270,7 @@
   "theatrical_release_date": null,
   "digital_release_date": null,
   "first_detected_at": "2026-12-08T04:28:09.321764+00:00",
-  "last_updated_at": "2026-12-10T14:34:51.421401+00:00",
+  "last_updated_at": "2026-12-15T15:29:02.626423+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -45920,6 +46396,36 @@
      "language": null,
      "release_group": "Syncmer",
      "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "908d6cc0e8d61763",
+    "movie_id": "m_6389fdb6d4cf",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Klara and the Sun (2026)",
+    "details": {
+     "title": "Klara and the Sun",
+     "year": 2026,
+     "overview": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
+     "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+     "genres": [
+      "Drama",
+      "Sci-Fi"
+     ],
+     "countries": [
+      "United States, United Kingdom, New Zealand"
+     ],
+     "imdb_rating": 6.4,
+     "runtime": null
     }
    }
   ]
@@ -46173,7 +46679,7 @@
   "theatrical_release_date": null,
   "digital_release_date": null,
   "first_detected_at": "2026-12-07T00:22:09.912782+00:00",
-  "last_updated_at": "2026-12-12T18:31:28.074691+00:00",
+  "last_updated_at": "2026-12-15T15:29:02.679883+00:00",
   "status": "WEB_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "1080p",
@@ -46222,6 +46728,30 @@
     "details": {
      "quality": "WEB-DL",
      "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": "Sub",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "3a451b4e3e39b2ca",
+    "movie_id": "m_9ea4a18d9ce4",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-14T21:21:10+00:00",
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": "Sub",
+    "raw_title": "Омега / Omega (2026) WEB-DLRip-AVC от DoMiNo & селезень | Sub",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "unknown",
      "hdr": null,
      "audio": null,
      "language": null,
@@ -61747,7 +62277,7 @@
   "theatrical_release_date": null,
   "digital_release_date": null,
   "first_detected_at": "2026-10-22T12:03:47.100506+00:00",
-  "last_updated_at": "2026-12-08T04:28:17.683725+00:00",
+  "last_updated_at": "2026-12-15T15:29:01.958165+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -61801,6 +62331,36 @@
      "language": "RU",
      "release_group": null,
      "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "81b894cff122324a",
+    "movie_id": "m_4559d65d7922",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-15T15:28:54.708582+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Shelter (2026)",
+    "details": {
+     "title": "Shelter",
+     "year": 2026,
+     "overview": "A reclusive former government assassin finds his forced isolation shattered when a stranded supply girl triggers a lethal tracking system, forcing him to defend her against his old handler's relentless execution squads.",
+     "poster": "https://images.metahub.space/poster/small/tt32357218/img",
+     "genres": [
+      "Action",
+      "Thriller"
+     ],
+     "countries": [
+      "United Kingdom, United States, Canada"
+     ],
+     "imdb_rating": 6.1,
+     "runtime": null
     }
    }
   ]

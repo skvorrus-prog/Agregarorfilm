@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-15",
+  "count": 2,
+  "movies": [
+    {
+      "id": "tt38807532",
+      "title": "Бэтмен: Падение рыцаря. Часть вторая",
+      "original_title": "Batman: Knightfall Part 2: Knightquest",
+      "year": 2026,
+      "overview": "После разрушения Аркхема самые опасные злодеи Готэма оказываются на свободе. Бэтмену нужно остановить их, пока город не погрузился в хаос. Но погони и схватки даются ему всё тяжелее, а впереди ждёт встреча с Бэйном. На этот раз ставки особенно высоки.",
+      "poster": "https://image.tmdb.org/t/p/w500/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "genres": [
+        "мультфильм",
+        "боевик",
+        "приключения"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 76,
+      "imdb_id": "tt38807532",
+      "tmdb_id": 1389765,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.4,
+      "tmdb_vote_count": 17,
+      "popularity": 54.0965,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-15",
+      "digital_release_date": "2026-12-15",
+      "first_detected_at": "2026-12-15T15:28:54.708582+00:00",
+      "last_updated_at": "2026-12-15T15:29:01.726322+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "f9569b1e6c883f13",
+          "movie_id": "tt38807532",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-15",
+          "detected_at": "2026-12-15T15:28:54.708582+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Бэтмен: Падение рыцаря. Часть вторая",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "После разрушения Аркхема самые опасные злодеи Готэма оказываются на свободе. Бэтмену нужно остановить их, пока город не погрузился в хаос. Но погони и схватки даются ему всё тяжелее, а впереди ждёт встреча с Бэйном. На этот раз ставки особенно высоки.",
+            "poster": "https://image.tmdb.org/t/p/w500/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+            "genres": [
+              "мультфильм",
+              "боевик",
+              "приключения"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 76,
+            "popularity": 54.0965,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.4,
+            "tmdb_vote_count": 17,
+            "theatrical_release_date": "2026-12-15",
+            "digital_release_date": "2026-12-15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt10676052",
+      "title": "The Fantastic Four: First Steps",
+      "original_title": "The Fantastic Four: First Steps",
+      "year": 2025,
+      "overview": "«Фантасти́ческая четвёрка: Пе́рвые шаги́» — американский супергеройский фильм, основанный на комиксах об одноимённой команде издательства Marvel Comics. За его производство отвечала Marvel Studios, а за дистрибуцию — Walt Disney Studios Motion Pictures. Картина является 37-м по счёту фильмом медиафраншизы «Киновселенная Marvel» (КВM) и вторым перезапуском серии фильмов о Фантастической четвёрке. Мэтт Шекман срежиссировал фильм по сценарию Джоша Фридмана, Эрика Пирсона, Джеффа Каплана и Иэна Спрингера. Помимо Педро Паскаля, Ванессы Кирби, Джозефа Куинна и Эбона Мосс-Бакрака, которые исполнили роли членов одноимённой команды, в фильме также сыграли Джулия Гарнер и Ральф Айнесон.",
+      "poster": "https://images.metahub.space/poster/small/tt10676052/img",
+      "backdrop": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "countries": [
+        "United Kingdom, United States, Canada, New Zealand"
+      ],
+      "runtime": null,
+      "imdb_id": "tt10676052",
+      "tmdb_id": null,
+      "imdb_rating": 6.8,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-15T15:28:54.708582+00:00",
+      "last_updated_at": "2026-12-15T15:29:02.624201+00:00",
+      "status": "ANNOUNCED",
+      "best_quality": "unknown",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "f6b0f721b4260b2a",
+          "movie_id": "tt10676052",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-15T15:28:54.708582+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "The Fantastic Four: First Steps (2025)",
+          "details": {
+            "title": "The Fantastic Four: First Steps",
+            "year": 2025,
+            "overview": "Forced to balance their roles as heroes with the strength of their family bond, the Fantastic Four must defend Earth from a ravenous space god called Galactus and his enigmatic herald, the Silver Surfer.",
+            "poster": "https://images.metahub.space/poster/small/tt10676052/img",
+            "genres": [
+              "Action",
+              "Adventure",
+              "Sci-Fi"
+            ],
+            "countries": [
+              "United Kingdom, United States, Canada, New Zealand"
+            ],
+            "imdb_rating": 6.8,
+            "runtime": null
+          }
+        }
+      ]
+    }
+  ]
+}

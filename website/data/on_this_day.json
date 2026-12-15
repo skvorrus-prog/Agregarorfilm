@@ -18,6 +18,40 @@
    }
   ]
  },
+ "12-15": {
+  "2026": [
+   {
+    "id": "tt38807532",
+    "title": "Бэтмен: Падение рыцаря. Часть вторая",
+    "original_title": "Batman: Knightfall Part 2: Knightquest",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
+    "digital_release_date": "2026-12-15",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "tt10676052",
+    "title": "The Fantastic Four: First Steps",
+    "original_title": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt10676052/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.8,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   }
+  ]
+ },
  "12-14": {
   "2026": [
    {
@@ -109,6 +143,40 @@
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true
+   }
+  ]
+ },
+ "12-13": {
+  "2026": [
+   {
+    "id": "tt39380754",
+    "title": "A Grand Biltmore Christmas",
+    "original_title": "A Grand Biltmore Christmas",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+    "digital_release_date": "2026-12-13",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_e4e3bdeb8e02",
+    "title": "Отходная молитва",
+    "original_title": "A Prayer for the Dying",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt31183803/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.6,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
    }
   ]
  },
@@ -484,7 +552,7 @@
     "year": 2026,
     "poster": "https://images.metahub.space/poster/small/tt14371256/img",
     "digital_release_date": null,
-    "imdb_rating": null,
+    "imdb_rating": 6.4,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
     "best_resolution": "2160p",
@@ -5380,7 +5448,7 @@
     "digital_release_date": "2026-10-06",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "REMUX",
     "best_resolution": "2160p",
     "has_4k": true,
     "has_hdr": true,
@@ -9786,25 +9854,6 @@
     "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
-   }
-  ]
- },
- "12-13": {
-  "2026": [
-   {
-    "id": "m_e4e3bdeb8e02",
-    "title": "Отходная молитва",
-    "original_title": "A Prayer for the Dying",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt31183803/img",
-    "digital_release_date": null,
-    "imdb_rating": 5.6,
-    "imdb_vote_count": null,
-    "best_quality": "WEBRip",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
    }
   ]
  },

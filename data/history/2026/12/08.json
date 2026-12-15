@@ -100,7 +100,7 @@
       "theatrical_release_date": "2026-11-05",
       "digital_release_date": "2026-12-08",
       "first_detected_at": "2026-12-11T07:39:52.922343+00:00",
-      "last_updated_at": "2026-12-12T18:31:28.093017+00:00",
+      "last_updated_at": "2026-12-15T15:29:01.955288+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -263,6 +263,37 @@
             "release_group": "TVShows",
             "is_secondary_signal": true
           }
+        },
+        {
+          "id": "37d7a7ba77abccfe",
+          "movie_id": "tt10098420",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-15T15:28:54.708582+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Drummer Boy (2026)",
+          "details": {
+            "title": "Drummer Boy",
+            "year": 2026,
+            "overview": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
+            "poster": "https://images.metahub.space/poster/small/tt10098420/img",
+            "genres": [
+              "Action",
+              "Family",
+              "Musical"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": null,
+            "runtime": null
+          }
         }
       ]
     },
@@ -294,7 +325,7 @@
       "theatrical_release_date": null,
       "digital_release_date": "2026-12-08",
       "first_detected_at": "2026-12-08T18:45:17.050622+00:00",
-      "last_updated_at": "2026-12-14T01:05:51.904116+00:00",
+      "last_updated_at": "2026-12-15T15:29:01.938624+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -504,6 +535,37 @@
             "language": "RU",
             "release_group": "HDrezka Studio",
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "20ef6f2f18c71e98",
+          "movie_id": "m_25ce2eb718e1",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-15T15:28:54.708582+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "How to Rob a Bank (2026)",
+          "details": {
+            "title": "How to Rob a Bank",
+            "year": 2026,
+            "overview": "Bank robbers are posting their heists on social media, causing police to chase them.",
+            "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+            "genres": [
+              "Action",
+              "Crime",
+              "Thriller"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": null,
+            "runtime": null
           }
         }
       ]
@@ -874,7 +936,7 @@
       "runtime": null,
       "imdb_id": "tt14371256",
       "tmdb_id": null,
-      "imdb_rating": null,
+      "imdb_rating": 6.4,
       "imdb_vote_count": null,
       "tmdb_rating": null,
       "tmdb_vote_count": null,
@@ -883,7 +945,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-08T04:28:09.321764+00:00",
-      "last_updated_at": "2026-12-10T14:34:51.421401+00:00",
+      "last_updated_at": "2026-12-15T15:29:02.626423+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -1009,6 +1071,36 @@
             "language": null,
             "release_group": "Syncmer",
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "908d6cc0e8d61763",
+          "movie_id": "m_6389fdb6d4cf",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-15T15:28:54.708582+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Klara and the Sun (2026)",
+          "details": {
+            "title": "Klara and the Sun",
+            "year": 2026,
+            "overview": "A robot girl designed to prevent loneliness tries to save a heartbroken family of humans.",
+            "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+            "genres": [
+              "Drama",
+              "Sci-Fi"
+            ],
+            "countries": [
+              "United States, United Kingdom, New Zealand"
+            ],
+            "imdb_rating": 6.4,
+            "runtime": null
           }
         }
       ]
