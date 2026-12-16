@@ -595,6 +595,21 @@
  "12-04": {
   "2026": [
    {
+    "id": "tt52219324",
+    "title": "Jagun Jagun 2 (War of Warriors)",
+    "original_title": "Jagun Jagun 2 (War of Warriors)",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+    "digital_release_date": "2026-12-04",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt27808561",
     "title": "The Designer",
     "original_title": "The Designer",
@@ -9860,6 +9875,36 @@
  "12-16": {
   "2026": [
    {
+    "id": "m_947116a6d4d9",
+    "title": "Психопатка",
+    "original_title": "Victorian Psycho",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34374553/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.1,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_2a03a3bd42a2",
+    "title": "Бумажный тигр",
+    "original_title": "Paper Tiger",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+    "digital_release_date": null,
+    "imdb_rating": 7.0,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
     "id": "m_accb3deff9b3",
     "title": "Что-то не так с Сарой",
     "original_title": "Something's Wrong with Sarah",
@@ -9898,11 +9943,11 @@
     "digital_release_date": null,
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "unknown",
-    "best_resolution": "unknown",
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
+    "has_hdr": true,
+    "has_ru_audio": true
    }
   ]
  },
