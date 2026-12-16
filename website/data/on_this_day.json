@@ -4765,8 +4765,8 @@
     "imdb_rating": 6.6,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
    },
@@ -9854,6 +9854,55 @@
     "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
+   }
+  ]
+ },
+ "12-16": {
+  "2026": [
+   {
+    "id": "m_accb3deff9b3",
+    "title": "Что-то не так с Сарой",
+    "original_title": "Something's Wrong with Sarah",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt49692210/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.5,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_f63027f6d8f7",
+    "title": "Красный снег",
+    "original_title": "Punaista lunta",
+    "year": 2026,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "tt11995650",
+    "title": "I Play Rocky",
+    "original_title": "I Play Rocky",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
    }
   ]
  },

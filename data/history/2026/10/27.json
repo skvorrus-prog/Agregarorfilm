@@ -502,7 +502,7 @@
       "theatrical_release_date": "2026-09-30",
       "digital_release_date": "2026-10-27",
       "first_detected_at": "2026-10-27T00:33:29.779717+00:00",
-      "last_updated_at": "2026-12-14T19:37:26.901601+00:00",
+      "last_updated_at": "2026-12-16T08:41:57.277861+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "REMUX",
       "best_resolution": "2160p",
@@ -981,6 +981,78 @@
             "audio": null,
             "language": "RU",
             "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "026cdd5e25e1727a",
+          "movie_id": "tt32261958",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-15T19:14:09+00:00",
+          "detected_at": "2026-12-16T08:41:49.407467+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Тайный дневник Верити / Verity (2026) BDRip 1080p от EniaHD | D, P | MovieDalen, WinMedia, HDrezka, TVShows",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "9da0c3f4274a7f37",
+          "movie_id": "tt32261958",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-16T05:21:35+00:00",
+          "detected_at": "2026-12-16T08:41:49.407467+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "MovieDalen",
+          "raw_title": "Тайный дневник Верити / Verity (2026) BDRip 720p от DoMiNo & селезень | D | MovieDalen",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "MovieDalen",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "32d2460e51400f65",
+          "movie_id": "tt32261958",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-16T06:15:16+00:00",
+          "detected_at": "2026-12-16T08:41:49.407467+00:00",
+          "quality": "BluRay",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "MovieDalen",
+          "raw_title": "Тайный дневник Верити / Verity (2026) BDRip от DoMiNo & селезень | D | MovieDalen",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "MovieDalen",
             "is_secondary_signal": true
           }
         }

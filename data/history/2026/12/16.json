@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-16",
+  "count": 3,
+  "movies": [
+    {
+      "id": "m_accb3deff9b3",
+      "title": "Что-то не так с Сарой",
+      "original_title": "Something's Wrong with Sarah",
+      "year": 2026,
+      "overview": "\" Obsession meets Paranormal Activity \" When Kyle begins noticing strange changes in his girlfriend Sarah, he installs hidden cameras to uncover the truth but what he captures raises more questions than answers. As disturbing footage emerges and secrets begins to unravel, Kyle realizes the woman he loves may be hiding something far more sinister than he ever imagined. A gripping found-footage psychological thriller/horror that turns an ordinary relationship into a disturbing mystery. Filled with suspense, shocking discoveries, and an unpredictable ending, Something's Wrong with Sarah will keep horror audiences questioning everything until the final frame.",
+      "poster": "https://images.metahub.space/poster/small/tt49692210/img",
+      "backdrop": null,
+      "genres": [
+        "Horror"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt49692210",
+      "tmdb_id": null,
+      "imdb_rating": 5.5,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-16T08:41:49.407467+00:00",
+      "last_updated_at": "2026-12-16T08:42:01.456355+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "0e837951cf46107d",
+          "movie_id": "m_accb3deff9b3",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-15T16:55:35+00:00",
+          "detected_at": "2026-12-16T08:41:49.407467+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Sub",
+          "raw_title": "Что-то не так с Сарой / Something's Wrong with Sarah (2026) WEBRip 1080p | Sub",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Sub",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_f63027f6d8f7",
+      "title": "Красный снег",
+      "original_title": "Punaista lunta",
+      "year": 2026,
+      "overview": null,
+      "poster": null,
+      "backdrop": null,
+      "genres": [],
+      "countries": [],
+      "runtime": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-16T08:41:49.407467+00:00",
+      "last_updated_at": "2026-12-16T08:41:57.712907+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "3eb88f1b7ee5b616",
+          "movie_id": "m_f63027f6d8f7",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-15T18:40:40+00:00",
+          "detected_at": "2026-12-16T08:41:49.407467+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Sub",
+          "raw_title": "Красный снег / Punaista lunta (2026) WEBRip 1080p | Sub",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Sub",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt11995650",
+      "title": "I Play Rocky",
+      "original_title": "I Play Rocky",
+      "year": 2026,
+      "overview": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
+      "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+      "backdrop": null,
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt11995650",
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-16T08:41:49.407467+00:00",
+      "last_updated_at": "2026-12-16T08:41:57.255764+00:00",
+      "status": "ANNOUNCED",
+      "best_quality": "unknown",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "415f95bf0882af72",
+          "movie_id": "tt11995650",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-16T08:41:49.407467+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "I Play Rocky (2026)",
+          "details": {
+            "title": "I Play Rocky",
+            "year": 2026,
+            "overview": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
+            "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+            "genres": [
+              "Biography",
+              "Drama"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": null,
+            "runtime": null
+          }
+        }
+      ]
+    }
+  ]
+}
