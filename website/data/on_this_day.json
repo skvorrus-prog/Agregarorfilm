@@ -21,6 +21,21 @@
  "12-15": {
   "2026": [
    {
+    "id": "tt17055444",
+    "title": "Херши",
+    "original_title": "Hershey",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/4eihjyhuUCB1TVNuMuQpmzULu6O.jpg",
+    "digital_release_date": "2026-12-15",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt39385923",
     "title": "Чемпионский состав",
     "original_title": "Campioni",
@@ -4794,7 +4809,7 @@
     "digital_release_date": "2026-10-13",
     "imdb_rating": 6.6,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "BluRay",
     "best_resolution": "2160p",
     "has_4k": true,
     "has_hdr": true,
@@ -9889,6 +9904,36 @@
  },
  "12-17": {
   "2026": [
+   {
+    "id": "m_a2286a925beb",
+    "title": "Поверьте мне, я врач",
+    "original_title": "Trust Me, I'm a Doctor",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt31456607/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.9,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_05d56302577f",
+    "title": "Ячейка 234",
+    "original_title": "Unit 234",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt6906106/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.4,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
    {
     "id": "m_9f982a779537",
     "title": "Не жалей сахара",
