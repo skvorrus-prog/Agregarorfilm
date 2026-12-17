@@ -18,6 +18,100 @@
    }
   ]
  },
+ "12-16": {
+  "2026": [
+   {
+    "id": "m_9f982a779537",
+    "title": "Не жалей сахара",
+    "original_title": "Give Me Some Sugah",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt38884617/img",
+    "digital_release_date": "2026-12-16",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_947116a6d4d9",
+    "title": "Психопатка",
+    "original_title": "Victorian Psycho",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34374553/img",
+    "digital_release_date": null,
+    "imdb_rating": 6.1,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_2a03a3bd42a2",
+    "title": "Бумажный тигр",
+    "original_title": "Paper Tiger",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+    "digital_release_date": null,
+    "imdb_rating": 7.0,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_accb3deff9b3",
+    "title": "Что-то не так с Сарой",
+    "original_title": "Something's Wrong with Sarah",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt49692210/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.5,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_f63027f6d8f7",
+    "title": "Красный снег",
+    "original_title": "Punaista lunta",
+    "year": 2026,
+    "poster": null,
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "tt11995650",
+    "title": "I Play Rocky",
+    "original_title": "I Play Rocky",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
+   }
+  ]
+ },
  "12-15": {
   "2026": [
    {
@@ -9905,6 +9999,21 @@
  "12-17": {
   "2026": [
    {
+    "id": "m_2116ea2da2ce",
+    "title": "Первобытная война",
+    "original_title": "Primitive War",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt18312380/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.3,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
     "id": "m_a2286a925beb",
     "title": "Поверьте мне, я врач",
     "original_title": "Trust Me, I'm a Doctor",
@@ -9929,21 +10038,6 @@
     "imdb_rating": 5.4,
     "imdb_vote_count": null,
     "best_quality": "BluRay",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_9f982a779537",
-    "title": "Не жалей сахара",
-    "original_title": "Give Me Some Sugah",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt38884617/img",
-    "digital_release_date": null,
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
@@ -9978,85 +10072,6 @@
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": false
-   }
-  ]
- },
- "12-16": {
-  "2026": [
-   {
-    "id": "m_947116a6d4d9",
-    "title": "Психопатка",
-    "original_title": "Victorian Psycho",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt34374553/img",
-    "digital_release_date": null,
-    "imdb_rating": 6.1,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "2160p",
-    "has_4k": true,
-    "has_hdr": true,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_2a03a3bd42a2",
-    "title": "Бумажный тигр",
-    "original_title": "Paper Tiger",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt34385689/img",
-    "digital_release_date": null,
-    "imdb_rating": 7.0,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "2160p",
-    "has_4k": true,
-    "has_hdr": true,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_accb3deff9b3",
-    "title": "Что-то не так с Сарой",
-    "original_title": "Something's Wrong with Sarah",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt49692210/img",
-    "digital_release_date": null,
-    "imdb_rating": 5.5,
-    "imdb_vote_count": null,
-    "best_quality": "WEBRip",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
-   },
-   {
-    "id": "m_f63027f6d8f7",
-    "title": "Красный снег",
-    "original_title": "Punaista lunta",
-    "year": 2026,
-    "poster": null,
-    "digital_release_date": null,
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEBRip",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
-   },
-   {
-    "id": "tt11995650",
-    "title": "I Play Rocky",
-    "original_title": "I Play Rocky",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt11995650/img",
-    "digital_release_date": null,
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "2160p",
-    "has_4k": true,
-    "has_hdr": true,
-    "has_ru_audio": true
    }
   ]
  },
