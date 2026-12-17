@@ -21,6 +21,21 @@
  "12-15": {
   "2026": [
    {
+    "id": "tt39385923",
+    "title": "Чемпионский состав",
+    "original_title": "Campioni",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+    "digital_release_date": "2026-12-15",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt38807532",
     "title": "Бэтмен: Падение рыцаря. Часть вторая",
     "original_title": "Batman: Knightfall Part 2: Knightquest",
@@ -9869,6 +9884,40 @@
     "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
+   }
+  ]
+ },
+ "12-17": {
+  "2026": [
+   {
+    "id": "m_e7eef45d0b4c",
+    "title": "Крэйвен-охотник",
+    "original_title": "Kraven: The Hunter",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt8790086/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.5,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_ab515e1e7531",
+    "title": "Очередной отпуск‑катастрофа",
+    "original_title": "Another Disaster Holiday",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt45862036/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
    }
   ]
  },
