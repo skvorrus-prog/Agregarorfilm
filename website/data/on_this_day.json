@@ -7374,11 +7374,11 @@
     "digital_release_date": "2026-09-01",
     "imdb_rating": null,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    },
    {
     "id": "tt35060353",
@@ -9890,6 +9890,21 @@
  "12-17": {
   "2026": [
    {
+    "id": "m_9f982a779537",
+    "title": "Не жалей сахара",
+    "original_title": "Give Me Some Sugah",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt38884617/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
     "id": "m_e7eef45d0b4c",
     "title": "Крэйвен-охотник",
     "original_title": "Kraven: The Hunter",
@@ -9993,8 +10008,8 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
    }
