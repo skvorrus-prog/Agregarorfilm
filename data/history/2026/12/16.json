@@ -1,7 +1,77 @@
 {
   "date": "2026-12-16",
-  "count": 6,
+  "count": 7,
   "movies": [
+    {
+      "id": "tt51547873",
+      "title": "Смертельный роман: история Памелы Смарт",
+      "original_title": "A Deadly Affair: The Pamela Smart Story",
+      "year": 2026,
+      "overview": "Когда мужа Памелы Смарт убивают, расследование выходит на ее связь со школьником-подростком. Документальный фильм о преступлении, потрясшем всю страну.",
+      "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+      "genres": [
+        "документальный"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "runtime": 0,
+      "imdb_id": "tt51547873",
+      "tmdb_id": 1831555,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.4,
+      "tmdb_vote_count": 5,
+      "popularity": 12.783,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-16",
+      "digital_release_date": "2026-12-16",
+      "first_detected_at": "2026-12-18T12:59:04.126354+00:00",
+      "last_updated_at": "2026-12-18T12:59:11.029131+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "1a7938634d93b4f4",
+          "movie_id": "tt51547873",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-16",
+          "detected_at": "2026-12-18T12:59:04.126354+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Смертельный роман: история Памелы Смарт",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Когда мужа Памелы Смарт убивают, расследование выходит на ее связь со школьником-подростком. Документальный фильм о преступлении, потрясшем всю страну.",
+            "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+            "genres": [
+              "документальный"
+            ],
+            "countries": [
+              "United Kingdom"
+            ],
+            "runtime": 0,
+            "popularity": 12.783,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.4,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-12-16",
+            "digital_release_date": "2026-12-16"
+          }
+        }
+      ]
+    },
     {
       "id": "m_9f982a779537",
       "title": "Не жалей сахара",
@@ -21,9 +91,9 @@
       "tmdb_id": 1559982,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.313,
-      "tmdb_vote_count": 8,
-      "popularity": 22.9347,
+      "tmdb_rating": 7.611,
+      "tmdb_vote_count": 9,
+      "popularity": 33.9987,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-12-16",
