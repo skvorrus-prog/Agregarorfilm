@@ -211,7 +211,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-11-07T00:58:21.179652+00:00",
-      "last_updated_at": "2026-11-12T00:49:41.139938+00:00",
+      "last_updated_at": "2026-12-18T05:36:18.526068+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -678,6 +678,30 @@
             "hdr": null,
             "audio": null,
             "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "0cff510703e16a9c",
+          "movie_id": "m_e63987f67834",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-18T03:27:26+00:00",
+          "detected_at": "2026-12-18T05:36:11.873167+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": "Dolby Vision / HDR10",
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Сердце зверя / Heart of the Beast (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, Р, A",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
+            "hdr": "Dolby Vision / HDR10",
+            "audio": null,
+            "language": "RU",
             "release_group": null,
             "is_secondary_signal": true
           }

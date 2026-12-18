@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-18",
+  "count": 2,
+  "movies": [
+    {
+      "id": "tt18270542",
+      "title": "Рэй Ганн",
+      "original_title": "Ray Gunn",
+      "year": 2026,
+      "overview": "В Метропии, гигантском городе альтернативного будущего, каким его представляли в 1939-ом году, частный детектив Рэй Ганн берётся за новое дело, связанное с загадочным убийством, инопланетянами и знаменитой мультимедийной звездой Венерой Новой. Вместе со своим необычным напарником, одноглазым пришельцем Эйерой, Рэй погружается в мир преступлений, коррупции и опасных секретов. Расследование быстро превращается в запутанную историю, где за ярким фасадом футуристического города скрываются гораздо более мрачные тайны.",
+      "poster": "https://image.tmdb.org/t/p/w500/5xZWG7HdgxI8EAABKQHZtGeG7Ea.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+      "genres": [
+        "мультфильм",
+        "фантастика",
+        "криминал",
+        "детектив"
+      ],
+      "countries": [
+        "United States",
+        "Spain"
+      ],
+      "runtime": 120,
+      "imdb_id": "tt18270542",
+      "tmdb_id": 940009,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.0,
+      "tmdb_vote_count": 14,
+      "popularity": 19.0193,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-02",
+      "digital_release_date": "2026-12-18",
+      "first_detected_at": "2026-12-18T05:36:11.873167+00:00",
+      "last_updated_at": "2026-12-18T05:36:18.487216+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "22de19b08efe28b3",
+          "movie_id": "tt18270542",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-18",
+          "detected_at": "2026-12-18T05:36:11.873167+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Рэй Ганн",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "В Метропии, гигантском городе альтернативного будущего, каким его представляли в 1939-ом году, частный детектив Рэй Ганн берётся за новое дело, связанное с загадочным убийством, инопланетянами и знаменитой мультимедийной звездой Венерой Новой. Вместе со своим необычным напарником, одноглазым пришельцем Эйерой, Рэй погружается в мир преступлений, коррупции и опасных секретов. Расследование быстро превращается в запутанную историю, где за ярким фасадом футуристического города скрываются гораздо более мрачные тайны.",
+            "poster": "https://image.tmdb.org/t/p/w500/5xZWG7HdgxI8EAABKQHZtGeG7Ea.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+            "genres": [
+              "мультфильм",
+              "фантастика",
+              "криминал",
+              "детектив"
+            ],
+            "countries": [
+              "United States",
+              "Spain"
+            ],
+            "runtime": 120,
+            "popularity": 19.0193,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.0,
+            "tmdb_vote_count": 14,
+            "theatrical_release_date": "2026-12-02",
+            "digital_release_date": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt30057115",
+      "title": "Убить Кастро",
+      "original_title": "Killing Castro",
+      "year": 2026,
+      "overview": "В центре сюжета фильма визит Фиделя Кастро в Нью-Йорк в 1960 году.",
+      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg",
+      "genres": [
+        "драма",
+        "история"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 113,
+      "imdb_id": "tt30057115",
+      "tmdb_id": 1213643,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 4.0,
+      "tmdb_vote_count": 7,
+      "popularity": 3.0069,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-11",
+      "digital_release_date": "2026-12-18",
+      "first_detected_at": "2026-12-18T05:36:11.873167+00:00",
+      "last_updated_at": "2026-12-18T05:36:18.410720+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "288bbae785a91356",
+          "movie_id": "tt30057115",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-18",
+          "detected_at": "2026-12-18T05:36:11.873167+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Убить Кастро",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "В центре сюжета фильма визит Фиделя Кастро в Нью-Йорк в 1960 году.",
+            "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg",
+            "genres": [
+              "драма",
+              "история"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 113,
+            "popularity": 3.0069,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 4.0,
+            "tmdb_vote_count": 7,
+            "theatrical_release_date": "2026-12-11",
+            "digital_release_date": "2026-12-18"
+          }
+        }
+      ]
+    }
+  ]
+}

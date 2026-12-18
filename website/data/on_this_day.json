@@ -18,6 +18,40 @@
    }
   ]
  },
+ "12-18": {
+  "2026": [
+   {
+    "id": "tt18270542",
+    "title": "Рэй Ганн",
+    "original_title": "Ray Gunn",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/5xZWG7HdgxI8EAABKQHZtGeG7Ea.jpg",
+    "digital_release_date": "2026-12-18",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "tt30057115",
+    "title": "Убить Кастро",
+    "original_title": "Killing Castro",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+    "digital_release_date": "2026-12-18",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   }
+  ]
+ },
  "12-16": {
   "2026": [
    {
@@ -30,9 +64,9 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
     "has_ru_audio": true
    },
    {
