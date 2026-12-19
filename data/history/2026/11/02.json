@@ -193,7 +193,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-11-02T19:35:04.294235+00:00",
-      "last_updated_at": "2026-12-16T08:42:01.465882+00:00",
+      "last_updated_at": "2026-12-19T17:10:57.025337+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "2160p",
@@ -685,6 +685,30 @@
             "audio": null,
             "language": "RU",
             "release_group": "MovieDalen",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "a7e95c0b27a2b40b",
+          "movie_id": "m_dabef0503101",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-19T12:06:49+00:00",
+          "detected_at": "2026-12-19T17:10:48.348303+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "D",
+          "raw_title": "Обитель зла / Resident Evil (2026) HDRip-AVC от ExKinoRay | D",
+          "details": {
+            "quality": "unknown",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "D",
             "is_secondary_signal": true
           }
         }

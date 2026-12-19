@@ -60,10 +60,10 @@
     "imdb_rating": null,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
-    "best_resolution": "unknown",
+    "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
+    "has_hdr": true,
+    "has_ru_audio": true
    },
    {
     "id": "m_53c3794a2a20",
@@ -2012,7 +2012,7 @@
     "digital_release_date": null,
     "imdb_rating": 7.6,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "BluRay",
     "best_resolution": "2160p",
     "has_4k": true,
     "has_hdr": true,
@@ -10306,6 +10306,36 @@
  },
  "12-19": {
   "2026": [
+   {
+    "id": "m_57f1c86c5229",
+    "title": "Братья под огнём",
+    "original_title": "Sierra Madre / Brothers Under Fire",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt32394984/img",
+    "digital_release_date": null,
+    "imdb_rating": 4.9,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_335426fb9697",
+    "title": "Скрудж",
+    "original_title": "Ebenezer",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt38773219/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
    {
     "id": "m_0da20c603535",
     "title": "Кибер-девушки",
