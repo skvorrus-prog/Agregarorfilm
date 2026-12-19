@@ -1,7 +1,177 @@
 {
   "date": "2026-12-17",
-  "count": 5,
+  "count": 7,
   "movies": [
+    {
+      "id": "tt41687980",
+      "title": "அப்பா குட்டி",
+      "original_title": "அப்பா குட்டி",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
+      "genres": [
+        "криминал",
+        "триллер",
+        "драма"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 134,
+      "imdb_id": "tt41687980",
+      "tmdb_id": 1680033,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 10.0,
+      "tmdb_vote_count": 5,
+      "popularity": 5.5813,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-20",
+      "digital_release_date": "2026-12-17",
+      "first_detected_at": "2026-12-19T00:39:37.062499+00:00",
+      "last_updated_at": "2026-12-19T00:39:45.740125+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "8112348cfb066a44",
+          "movie_id": "tt41687980",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-17",
+          "detected_at": "2026-12-19T00:39:37.062499+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "அப்பா குட்டி",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
+            "genres": [
+              "криминал",
+              "триллер",
+              "драма"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 134,
+            "popularity": 5.5813,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 10.0,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-11-20",
+            "digital_release_date": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_fc37cf499b9a",
+      "title": "Блестящая кража 2",
+      "original_title": "Chor Nikal Ke Bhaga 2",
+      "year": 2026,
+      "overview": "Загнанная в угол и находящаяся в бегах, искусная воровка Неха сталкивается с мстительными врагами, которые шантажируют ее, чтобы заставить совершить невозможное ограбление на круизном лайнере: украсть королевскую корону.",
+      "poster": "https://images.metahub.space/poster/small/tt38354266/img",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 112,
+      "imdb_id": "tt38354266",
+      "tmdb_id": 1417487,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 2.3,
+      "tmdb_vote_count": 5,
+      "popularity": 24.2901,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": null,
+      "digital_release_date": "2026-12-17",
+      "first_detected_at": "2026-12-18T19:50:14.896493+00:00",
+      "last_updated_at": "2026-12-19T00:39:45.658654+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "8e85d042c509c090",
+          "movie_id": "m_fc37cf499b9a",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-17",
+          "detected_at": "2026-12-19T00:39:37.062499+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "चोर निकल के भागा २",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+            "genres": [
+              "боевик",
+              "драма"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 112,
+            "popularity": 24.2901,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 2.3,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-12-16",
+            "digital_release_date": "2026-12-17"
+          }
+        },
+        {
+          "id": "792e23d276648c19",
+          "movie_id": "m_fc37cf499b9a",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-18T16:59:33+00:00",
+          "detected_at": "2026-12-18T19:50:14.896493+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Блестящая кража 2 / Chor Nikal Ke Bhaga 2 (2026) WEB-DL 1080p | SUB",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
     {
       "id": "m_2116ea2da2ce",
       "title": "Первобытная война",

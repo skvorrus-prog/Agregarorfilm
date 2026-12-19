@@ -1023,7 +1023,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-11-24T23:56:39.910130+00:00",
-      "last_updated_at": "2026-11-24T23:56:55.418406+00:00",
+      "last_updated_at": "2026-12-19T00:39:45.921702+00:00",
       "status": "BLURAY_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "1080p",
@@ -1076,6 +1076,30 @@
             "audio": null,
             "language": null,
             "release_group": "Pazl Voice",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "17b08ddbb317d941",
+          "movie_id": "m_685bb4849be5",
+          "event_type": "BLURAY_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-18T20:27:02+00:00",
+          "detected_at": "2026-12-19T00:39:37.062499+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Official",
+          "raw_title": "Идеальный шторм / Balandrau, vent salvatge (2026) BDRip 1080p от ELEKTRI4KA | P | Official",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "Official",
             "is_secondary_signal": true
           }
         }

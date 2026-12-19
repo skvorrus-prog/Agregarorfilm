@@ -74,6 +74,80 @@
   ]
  },
  {
+  "id": "tt34515768",
+  "title": "ஓ.ம்: ஆபரேஷன் மோல்",
+  "original_title": "ஓ.ம்: ஆபரேஷன் மோல்",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/ohyzHC7naW2Cnq4rNYjYTy2FVcb.jpg",
+  "genres": [
+   "криминал",
+   "боевик",
+   "триллер"
+  ],
+  "countries": [
+   "India"
+  ],
+  "runtime": 178,
+  "imdb_id": "tt34515768",
+  "tmdb_id": 1384528,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 7.4,
+  "tmdb_vote_count": 10,
+  "popularity": 24.5355,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-19",
+  "digital_release_date": "2026-12-18",
+  "first_detected_at": "2026-12-19T00:39:37.062499+00:00",
+  "last_updated_at": "2026-12-19T00:39:45.825167+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "3cde329e4551fd3b",
+    "movie_id": "tt34515768",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-18",
+    "detected_at": "2026-12-19T00:39:37.062499+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "ஓ.ம்: ஆபரேஷன் மோல்",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/ohyzHC7naW2Cnq4rNYjYTy2FVcb.jpg",
+     "genres": [
+      "криминал",
+      "боевик",
+      "триллер"
+     ],
+     "countries": [
+      "India"
+     ],
+     "runtime": 178,
+     "popularity": 24.5355,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 7.4,
+     "tmdb_vote_count": 10,
+     "theatrical_release_date": "2026-11-19",
+     "digital_release_date": "2026-12-18"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt18270542",
   "title": "Рэй Ганн",
   "original_title": "Ray Gunn",
@@ -96,8 +170,8 @@
   "tmdb_id": 940009,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.8,
-  "tmdb_vote_count": 20,
+  "tmdb_rating": 7.714,
+  "tmdb_vote_count": 42,
   "popularity": 19.2637,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-02",
@@ -219,6 +293,176 @@
      "tmdb_vote_count": 7,
      "theatrical_release_date": "2026-12-11",
      "digital_release_date": "2026-12-18"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tt41687980",
+  "title": "அப்பா குட்டி",
+  "original_title": "அப்பா குட்டி",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
+  "genres": [
+   "криминал",
+   "триллер",
+   "драма"
+  ],
+  "countries": [
+   "India"
+  ],
+  "runtime": 134,
+  "imdb_id": "tt41687980",
+  "tmdb_id": 1680033,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 10.0,
+  "tmdb_vote_count": 5,
+  "popularity": 5.5813,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-20",
+  "digital_release_date": "2026-12-17",
+  "first_detected_at": "2026-12-19T00:39:37.062499+00:00",
+  "last_updated_at": "2026-12-19T00:39:45.740125+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "8112348cfb066a44",
+    "movie_id": "tt41687980",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-17",
+    "detected_at": "2026-12-19T00:39:37.062499+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "அப்பா குட்டி",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
+     "genres": [
+      "криминал",
+      "триллер",
+      "драма"
+     ],
+     "countries": [
+      "India"
+     ],
+     "runtime": 134,
+     "popularity": 5.5813,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 10.0,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-11-20",
+     "digital_release_date": "2026-12-17"
+    }
+   }
+  ]
+ },
+ {
+  "id": "m_fc37cf499b9a",
+  "title": "Блестящая кража 2",
+  "original_title": "Chor Nikal Ke Bhaga 2",
+  "year": 2026,
+  "overview": "Загнанная в угол и находящаяся в бегах, искусная воровка Неха сталкивается с мстительными врагами, которые шантажируют ее, чтобы заставить совершить невозможное ограбление на круизном лайнере: украсть королевскую корону.",
+  "poster": "https://images.metahub.space/poster/small/tt38354266/img",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "countries": [
+   "India"
+  ],
+  "runtime": 112,
+  "imdb_id": "tt38354266",
+  "tmdb_id": 1417487,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 2.3,
+  "tmdb_vote_count": 5,
+  "popularity": 24.2901,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": null,
+  "digital_release_date": "2026-12-17",
+  "first_detected_at": "2026-12-18T19:50:14.896493+00:00",
+  "last_updated_at": "2026-12-19T00:39:45.658654+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "1080p",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "8e85d042c509c090",
+    "movie_id": "m_fc37cf499b9a",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-17",
+    "detected_at": "2026-12-19T00:39:37.062499+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "चोर निकल के भागा २",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+     "genres": [
+      "боевик",
+      "драма"
+     ],
+     "countries": [
+      "India"
+     ],
+     "runtime": 112,
+     "popularity": 24.2901,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 2.3,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-12-16",
+     "digital_release_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "792e23d276648c19",
+    "movie_id": "m_fc37cf499b9a",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-18T16:59:33+00:00",
+    "detected_at": "2026-12-18T19:50:14.896493+00:00",
+    "quality": "WEB-DL",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": "SUB",
+    "raw_title": "Блестящая кража 2 / Chor Nikal Ke Bhaga 2 (2026) WEB-DL 1080p | SUB",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": "SUB",
+     "is_secondary_signal": true
     }
    }
   ]
@@ -456,8 +700,8 @@
   "tmdb_id": 1461490,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 8.778,
-  "tmdb_vote_count": 18,
+  "tmdb_rating": 8.905,
+  "tmdb_vote_count": 21,
   "popularity": 22.7164,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-11-25",
@@ -529,8 +773,8 @@
   "tmdb_id": 1620662,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.0,
-  "tmdb_vote_count": 11,
+  "tmdb_rating": 7.083,
+  "tmdb_vote_count": 12,
   "popularity": 24.0285,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-15",
@@ -582,6 +826,206 @@
   ]
  },
  {
+  "id": "m_2a03a3bd42a2",
+  "title": "Бумажный тигр",
+  "original_title": "Paper Tiger",
+  "year": 2026,
+  "overview": "Бумажный тигр — старинная китайская метафора, которая используется в современном китайском языке для обозначения человека или группы людей, с виду мощных, свирепых, но на самом деле пустых и бессильных. Выражение попало в английский язык в XIX веке, а в других языках получило известность в 1950-х годах благодаря китайской пропаганде и лично Мао Цзэдуну, который часто использовал это словосочетание. Бумажным тигром Мао называл американский «империализм», советский «ревизионизм», ядерное оружие и собственную жену Цзян Цин.",
+  "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "countries": [
+   "France, United States, Poland, Italy"
+  ],
+  "runtime": 115,
+  "imdb_id": "tt34385689",
+  "tmdb_id": 1381273,
+  "imdb_rating": 7.0,
+  "imdb_vote_count": null,
+  "tmdb_rating": 7.0,
+  "tmdb_vote_count": 140,
+  "popularity": 64.1359,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": null,
+  "digital_release_date": "2026-12-15",
+  "first_detected_at": "2026-12-16T19:30:29.784310+00:00",
+  "last_updated_at": "2026-12-19T00:39:45.884877+00:00",
+  "status": "UHD_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "2160p",
+  "has_4k": true,
+  "has_hdr": true,
+  "has_ru_audio": true,
+  "events": [
+   {
+    "id": "b4489be4bc73795a",
+    "movie_id": "m_2a03a3bd42a2",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-15",
+    "detected_at": "2026-12-19T00:39:37.062499+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Бумажный тигр",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "Нью-Йорк, 1986 год. Бывший коп Гарри и его брат, инженер Айзек, изо всех сил стремятся преуспеть в жизни и в итоге случайно оказываются втянуты в рискованную схему. Пытаясь проложить себе путь через опасный мир коррупции и насилия, братья вскоре попадают в поле зрения жестокой русской мафии, из-за чего их крепкая связь начинает рушиться, а предательство становится не таким уж немыслимым.",
+     "poster": "https://image.tmdb.org/t/p/w500/aPcKpUolnr296qpEqCZhHXqq7BB.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+     "genres": [
+      "криминал",
+      "драма",
+      "триллер"
+     ],
+     "countries": [
+      "United States",
+      "Brazil",
+      "Italy",
+      "France",
+      "Cyprus",
+      "United Kingdom",
+      "Qatar"
+     ],
+     "runtime": 115,
+     "popularity": 64.1359,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 7.0,
+     "tmdb_vote_count": 140,
+     "theatrical_release_date": "2026-11-13",
+     "digital_release_date": "2026-12-15"
+    }
+   },
+   {
+    "id": "90f6e602feb7c53b",
+    "movie_id": "m_2a03a3bd42a2",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-16T16:47:24+00:00",
+    "detected_at": "2026-12-16T19:30:29.784310+00:00",
+    "quality": "WEB-DL",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "HDrezka Studio",
+    "raw_title": "Бумажный тигр / Paper Tiger (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "HDrezka Studio",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "dd28e924e89b7277",
+    "movie_id": "m_2a03a3bd42a2",
+    "event_type": "UHD_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-16T17:04:16+00:00",
+    "detected_at": "2026-12-16T19:30:29.784310+00:00",
+    "quality": "WEB-DL",
+    "resolution": "2160p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "HDrezka Studio",
+    "raw_title": "Бумажный тигр / Paper Tiger (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDrezka Studio",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "2160p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "HDrezka Studio",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "883047db78d798c2",
+    "movie_id": "m_2a03a3bd42a2",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-16T17:43:44+00:00",
+    "detected_at": "2026-12-16T19:30:29.784310+00:00",
+    "quality": "WEB-DL",
+    "resolution": "720p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "HDRezka Studio",
+    "raw_title": "Бумажный тигр / Paper Tiger (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "720p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "HDRezka Studio",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "2c4af12852521c62",
+    "movie_id": "m_2a03a3bd42a2",
+    "event_type": "UHD_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-16T18:19:02+00:00",
+    "detected_at": "2026-12-16T19:30:29.784310+00:00",
+    "quality": "WEB-DL",
+    "resolution": "2160p",
+    "hdr": "Dolby Vision / HDR10",
+    "audio": null,
+    "language": "RU",
+    "release_group": "HDrezka Studio",
+    "raw_title": "Бумажный тигр / Paper Tiger (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDrezka Studio",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "2160p",
+     "hdr": "Dolby Vision / HDR10",
+     "audio": null,
+     "language": "RU",
+     "release_group": "HDrezka Studio",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "9d19163683fcd8c9",
+    "movie_id": "m_2a03a3bd42a2",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-16T19:35:33+00:00",
+    "detected_at": "2026-12-17T01:48:45.728890+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": "HDrezka Studio",
+    "raw_title": "Бумажный тигр / Paper Tiger (2026) WEB-DLRip-AVC от DoMiNo & селезень | D, P | HDrezka Studio",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "unknown",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": "HDrezka Studio",
+     "is_secondary_signal": true
+    }
+   }
+  ]
+ },
+ {
   "id": "tt38807532",
   "title": "Бэтмен: Падение рыцаря. Часть вторая",
   "original_title": "Batman: Knightfall Part 2: Knightquest",
@@ -602,8 +1046,8 @@
   "tmdb_id": 1389765,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 8.1,
-  "tmdb_vote_count": 32,
+  "tmdb_rating": 8.086,
+  "tmdb_vote_count": 35,
   "popularity": 65.3949,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-15",
@@ -746,8 +1190,8 @@
   "tmdb_id": 1841136,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 8.0,
-  "tmdb_vote_count": 14,
+  "tmdb_rating": 7.967,
+  "tmdb_vote_count": 15,
   "popularity": 16.1177,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-12",
@@ -948,6 +1392,80 @@
   ]
  },
  {
+  "id": "tt49855692",
+  "title": "ஜான் டோ",
+  "original_title": "ஜான் டோ",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg",
+  "genres": [
+   "боевик",
+   "детектив",
+   "триллер"
+  ],
+  "countries": [
+   "India"
+  ],
+  "runtime": 149,
+  "imdb_id": "tt49855692",
+  "tmdb_id": 1655020,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 7.5,
+  "tmdb_vote_count": 6,
+  "popularity": 10.1323,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-11-13",
+  "digital_release_date": "2026-12-11",
+  "first_detected_at": "2026-12-19T00:39:37.062499+00:00",
+  "last_updated_at": "2026-12-19T00:39:45.883475+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "e97ad9f5cb0bf449",
+    "movie_id": "tt49855692",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-11",
+    "detected_at": "2026-12-19T00:39:37.062499+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "ஜான் டோ",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg",
+     "genres": [
+      "боевик",
+      "детектив",
+      "триллер"
+     ],
+     "countries": [
+      "India"
+     ],
+     "runtime": 149,
+     "popularity": 10.1323,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 7.5,
+     "tmdb_vote_count": 6,
+     "theatrical_release_date": "2026-11-13",
+     "digital_release_date": "2026-12-11"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt49892305",
   "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
   "original_title": "Recep İvedik 8 - Bölüm 1: Veresiye",
@@ -1036,8 +1554,8 @@
   "tmdb_id": 1515392,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.12,
-  "tmdb_vote_count": 175,
+  "tmdb_rating": 6.126,
+  "tmdb_vote_count": 179,
   "popularity": 164.6193,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
@@ -1252,8 +1770,8 @@
   "tmdb_id": 1623160,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.925,
-  "tmdb_vote_count": 181,
+  "tmdb_rating": 7.935,
+  "tmdb_vote_count": 191,
   "popularity": 165.5627,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
@@ -1474,8 +1992,8 @@
   "tmdb_id": 1625106,
   "imdb_rating": 4.3,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.556,
-  "tmdb_vote_count": 45,
+  "tmdb_rating": 6.587,
+  "tmdb_vote_count": 46,
   "popularity": 35.936,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -6447,551 +6965,6 @@
      "tmdb_vote_count": 7,
      "theatrical_release_date": "2026-10-22",
      "digital_release_date": "2026-11-20"
-    }
-   }
-  ]
- },
- {
-  "id": "tt48434154",
-  "title": "Проповедники прайм-тайма",
-  "original_title": "Primetime Preacher$",
-  "year": 2026,
-  "overview": "Миллионы зрителей слушали их проповеди в 80-е. А что происходило за кадром? Участники событий рассказывают о вражде между Джимом Бейкером, Джерри Фолуэллом и Джимми Сваггертом.",
-  "poster": "https://image.tmdb.org/t/p/w500/ilFRKYUhsYyW0mpSifpFZmpR9yo.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/gwrGO8A61CtuxxurWjo3OAl1wcO.jpg",
-  "genres": [
-   "документальный"
-  ],
-  "countries": [
-   "United States of America"
-  ],
-  "runtime": 115,
-  "imdb_id": "tt48434154",
-  "tmdb_id": 1791730,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 6.292,
-  "tmdb_vote_count": 13,
-  "popularity": 2.6581,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-14",
-  "digital_release_date": "2026-11-20",
-  "first_detected_at": "2026-11-24T02:18:49.150825+00:00",
-  "last_updated_at": "2026-11-24T02:18:56.142479+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "a0dc8249c0ec7f07",
-    "movie_id": "tt48434154",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-20",
-    "detected_at": "2026-11-24T02:18:49.150825+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Проповедники прайм-тайма",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "Миллионы зрителей слушали их проповеди в 80-е. А что происходило за кадром? Участники событий рассказывают о вражде между Джимом Бейкером, Джерри Фолуэллом и Джимми Сваггертом.",
-     "poster": "https://image.tmdb.org/t/p/w500/ilFRKYUhsYyW0mpSifpFZmpR9yo.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/gwrGO8A61CtuxxurWjo3OAl1wcO.jpg",
-     "genres": [
-      "документальный"
-     ],
-     "countries": [
-      "United States of America"
-     ],
-     "runtime": 115,
-     "popularity": 10.0029,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 7.0,
-     "tmdb_vote_count": 5,
-     "theatrical_release_date": "2026-11-14",
-     "digital_release_date": "2026-11-20"
-    }
-   }
-  ]
- },
- {
-  "id": "tt33402927",
-  "title": "Vicentina Pede Desculpas",
-  "original_title": "Vicentina Pede Desculpas",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/v6JBUlm6nIYx3ixF38I5ZVpQZgq.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
-  "genres": [
-   "драма"
-  ],
-  "countries": [
-   "Brazil"
-  ],
-  "runtime": 148,
-  "imdb_id": "tt33402927",
-  "tmdb_id": 1307474,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 8.0,
-  "tmdb_vote_count": 12,
-  "popularity": 5.847,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-05",
-  "digital_release_date": "2026-11-20",
-  "first_detected_at": "2026-11-22T19:49:33.730643+00:00",
-  "last_updated_at": "2026-11-22T19:50:02.052821+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "ad176bebfd46e7d6",
-    "movie_id": "tt33402927",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-20",
-    "detected_at": "2026-11-22T19:49:33.730643+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Vicentina Pede Desculpas",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/v6JBUlm6nIYx3ixF38I5ZVpQZgq.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
-     "genres": [
-      "драма"
-     ],
-     "countries": [
-      "Brazil"
-     ],
-     "runtime": 148,
-     "popularity": 22.7283,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 7.4,
-     "tmdb_vote_count": 6,
-     "theatrical_release_date": "2026-11-05",
-     "digital_release_date": "2026-11-20"
-    }
-   }
-  ]
- },
- {
-  "id": "tt38258118",
-  "title": "Best Pancakes in the County",
-  "original_title": "Best Pancakes in the County",
-  "year": 2026,
-  "overview": "После провалившегося ограбления хитрый преступник возвращается в придорожную закусочную, расположенную вдали от большого города. Однако тихое заведение быстро становится центром смертельно опасного противостояния между беглецами, наёмниками и коррумпированными федеральными агентами. В конфликт оказывается втянута и официантка, которая скрывает гораздо больше, чем кажется на первый взгляд. В течение одной безумной ночи участники меняют стороны, заключают временные союзы и пытаются перехитрить друг друга, чтобы выбраться из закусочной живыми.",
-  "poster": "https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/34eWzsWpZa17DqT8KeL5InlvRK7.jpg",
-  "genres": [
-   "боевик",
-   "триллер",
-   "криминал"
-  ],
-  "countries": [
-   "United States of America"
-  ],
-  "runtime": 91,
-  "imdb_id": "tt38258118",
-  "tmdb_id": 1615596,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 6.211,
-  "tmdb_vote_count": 19,
-  "popularity": 14.3164,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-12",
-  "digital_release_date": "2026-11-20",
-  "first_detected_at": "2026-11-22T19:49:33.730643+00:00",
-  "last_updated_at": "2026-11-26T03:38:32.158584+00:00",
-  "status": "UHD_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "2160p",
-  "has_4k": true,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "5199ac9d335520bf",
-    "movie_id": "tt38258118",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-20",
-    "detected_at": "2026-11-22T19:49:33.730643+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Best Pancakes in the County",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/34eWzsWpZa17DqT8KeL5InlvRK7.jpg",
-     "genres": [
-      "боевик",
-      "триллер",
-      "криминал"
-     ],
-     "countries": [
-      "United States of America"
-     ],
-     "runtime": 91,
-     "popularity": 11.6648,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 5.857,
-     "tmdb_vote_count": 7,
-     "theatrical_release_date": "2026-11-12",
-     "digital_release_date": "2026-11-20"
-    }
-   },
-   {
-    "id": "1cc5f3c899871712",
-    "movie_id": "tt38258118",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T14:53:00+00:00",
-    "detected_at": "2026-11-25T19:24:52.673935+00:00",
-    "quality": "WEB-DL",
-    "resolution": "1080p",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "TVShows",
-    "raw_title": "Лучшие блинчики в округе / est Pancakes in the County (2026) WEB-DL 1080p | Р | TVShows",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "1080p",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "TVShows",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "b1065121aa6930b1",
-    "movie_id": "tt38258118",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T14:57:22+00:00",
-    "detected_at": "2026-11-25T19:24:52.673935+00:00",
-    "quality": "WEB-DL",
-    "resolution": "1080p",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "TVShows",
-    "raw_title": "Лучшие блинчики в округе / Best Pancakes in the County (2026) WEB-DL 1080p от New-Team | P | TVShows",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "1080p",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "TVShows",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "dd611b7f0c0aae09",
-    "movie_id": "tt38258118",
-    "event_type": "UHD_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T15:09:36+00:00",
-    "detected_at": "2026-11-25T19:24:52.673935+00:00",
-    "quality": "WEB-DL",
-    "resolution": "2160p",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "TVShows",
-    "raw_title": "Лучшие блинчики в округе / Best Pancakes in the County (2026) UHD WEB-DL 2160p | 4K | SDR | P | TVShows",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "2160p",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "TVShows",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "676b97dca2f49e6e",
-    "movie_id": "tt38258118",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T17:24:06+00:00",
-    "detected_at": "2026-11-25T19:24:52.673935+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "TVShows",
-    "raw_title": "Лучшие блинчики в округе / Best Pancakes in the County (2026) WEB-DLRip-AVC от DoMiNo & селезень | P | TVShows",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "TVShows",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "2e61bb3a93c579ec",
-    "movie_id": "tt38258118",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T22:07:51+00:00",
-    "detected_at": "2026-11-26T03:38:24.999808+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "TVShows",
-    "raw_title": "Лучшие блинчики в округе / Best Pancakes in the County (2026) WEB-DLRip | P | TVShows",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "TVShows",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "d1592befee6fc38b",
-    "movie_id": "tt38258118",
-    "event_type": "WEB_DL_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T22:34:14+00:00",
-    "detected_at": "2026-11-26T03:38:24.999808+00:00",
-    "quality": "WEB-DL",
-    "resolution": "720p",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": "TVShows",
-    "raw_title": "Лучшие блинчики в округе / Best Pancakes in the County (2026) WEB-DL 720p | P | TVShows",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "720p",
-     "hdr": null,
-     "audio": null,
-     "language": null,
-     "release_group": "TVShows",
-     "is_secondary_signal": true
-    }
-   }
-  ]
- },
- {
-  "id": "tt18351090",
-  "title": "Perfectos mentirosos",
-  "original_title": "Perfectos mentirosos",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/OiXyM1w9NxdV450GpV92B0YPMj.jpg",
-  "genres": [
-   "драма",
-   "мелодрама",
-   "триллер"
-  ],
-  "countries": [
-   "Spain",
-   "United States of America"
-  ],
-  "runtime": 108,
-  "imdb_id": "tt18351090",
-  "tmdb_id": 1568060,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 7.169,
-  "tmdb_vote_count": 62,
-  "popularity": 21.1538,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-20",
-  "digital_release_date": "2026-11-20",
-  "first_detected_at": "2026-11-21T11:22:21.066303+00:00",
-  "last_updated_at": "2026-11-21T11:22:28.055516+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "ad5bd9f6ded5ea9a",
-    "movie_id": "tt18351090",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-20",
-    "detected_at": "2026-11-21T11:22:21.066303+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Perfectos mentirosos",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/OiXyM1w9NxdV450GpV92B0YPMj.jpg",
-     "genres": [
-      "драма",
-      "мелодрама",
-      "триллер"
-     ],
-     "countries": [
-      "Spain",
-      "United States of America"
-     ],
-     "runtime": 108,
-     "popularity": 63.3375,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 6.9,
-     "tmdb_vote_count": 10,
-     "theatrical_release_date": "2026-11-20",
-     "digital_release_date": "2026-11-20"
-    }
-   }
-  ]
- },
- {
-  "id": "tt14413964",
-  "title": "Сводные сестры",
-  "original_title": "Steps",
-  "year": 2026,
-  "overview": "В этой очаровательной и динамичной комедии «злая» сводная сестра Золушки Лилит крадёт палочку Феи-Крёстной и полностью меняет сюжет знакомой сказки.",
-  "poster": "https://image.tmdb.org/t/p/w500/2hXK5NBEWWfb06RWDI5Lv52gHZQ.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-  "genres": [
-   "мультфильм",
-   "фэнтези",
-   "комедия",
-   "семейный",
-   "приключения"
-  ],
-  "countries": [
-   "United States of America",
-   "Australia"
-  ],
-  "runtime": 102,
-  "imdb_id": "tt14413964",
-  "tmdb_id": 1595124,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 7.207,
-  "tmdb_vote_count": 176,
-  "popularity": 80.2035,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-20",
-  "digital_release_date": "2026-11-20",
-  "first_detected_at": "2026-11-21T02:27:17.744105+00:00",
-  "last_updated_at": "2026-11-24T02:18:56.168417+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "e0460e91c730d75c",
-    "movie_id": "tt14413964",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-20",
-    "detected_at": "2026-11-21T02:27:17.744105+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Сводные сестры",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/2hXK5NBEWWfb06RWDI5Lv52gHZQ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-     "genres": [
-      "мультфильм",
-      "фэнтези",
-      "комедия",
-      "семейный",
-      "приключения"
-     ],
-     "countries": [
-      "United States of America",
-      "Australia"
-     ],
-     "runtime": 102,
-     "popularity": 7.939,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 9.0,
-     "tmdb_vote_count": 5,
-     "theatrical_release_date": "2026-11-20",
-     "digital_release_date": "2026-11-20"
-    }
-   },
-   {
-    "id": "2228d32778b2ba81",
-    "movie_id": "tt14413964",
-    "event_type": "RELEASE_DETECTED",
-    "source_name": "Cinemeta",
-    "source_release_date": null,
-    "detected_at": "2026-11-24T02:18:49.150825+00:00",
-    "quality": "unknown",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Steps (2026)",
-    "details": {
-     "title": "Steps",
-     "year": 2026,
-     "overview": "Blamed for magical mischief at the Royal Ball, stepsister Lilith turns her sister into a frog. She must work with Cinderella and a troll to save the kingdom and prove villains deserve happy endings too.",
-     "poster": "https://images.metahub.space/poster/small/tt14413964/img",
-     "genres": [
-      "Animation",
-      "Adventure",
-      "Comedy"
-     ],
-     "countries": [
-      "United States, Australia, Canada"
-     ],
-     "imdb_rating": null,
-     "runtime": null
     }
    }
   ]

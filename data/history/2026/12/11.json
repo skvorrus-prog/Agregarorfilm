@@ -1,7 +1,81 @@
 {
   "date": "2026-12-11",
-  "count": 4,
+  "count": 5,
   "movies": [
+    {
+      "id": "tt49855692",
+      "title": "ஜான் டோ",
+      "original_title": "ஜான் டோ",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg",
+      "genres": [
+        "боевик",
+        "детектив",
+        "триллер"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 149,
+      "imdb_id": "tt49855692",
+      "tmdb_id": 1655020,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 7.5,
+      "tmdb_vote_count": 6,
+      "popularity": 10.1323,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-13",
+      "digital_release_date": "2026-12-11",
+      "first_detected_at": "2026-12-19T00:39:37.062499+00:00",
+      "last_updated_at": "2026-12-19T00:39:45.883475+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "e97ad9f5cb0bf449",
+          "movie_id": "tt49855692",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-11",
+          "detected_at": "2026-12-19T00:39:37.062499+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "ஜான் டோ",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg",
+            "genres": [
+              "боевик",
+              "детектив",
+              "триллер"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 149,
+            "popularity": 10.1323,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.5,
+            "tmdb_vote_count": 6,
+            "theatrical_release_date": "2026-11-13",
+            "digital_release_date": "2026-12-11"
+          }
+        }
+      ]
+    },
     {
       "id": "tt49892305",
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
@@ -91,8 +165,8 @@
       "tmdb_id": 1515392,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.12,
-      "tmdb_vote_count": 175,
+      "tmdb_rating": 6.126,
+      "tmdb_vote_count": 179,
       "popularity": 164.6193,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",
@@ -307,8 +381,8 @@
       "tmdb_id": 1623160,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.925,
-      "tmdb_vote_count": 181,
+      "tmdb_rating": 7.935,
+      "tmdb_vote_count": 191,
       "popularity": 165.5627,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",

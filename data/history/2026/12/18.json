@@ -3,6 +3,80 @@
   "count": 11,
   "movies": [
     {
+      "id": "tt34515768",
+      "title": "ஓ.ம்: ஆபரேஷன் மோல்",
+      "original_title": "ஓ.ம்: ஆபரேஷன் மோல்",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ohyzHC7naW2Cnq4rNYjYTy2FVcb.jpg",
+      "genres": [
+        "криминал",
+        "боевик",
+        "триллер"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 178,
+      "imdb_id": "tt34515768",
+      "tmdb_id": 1384528,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 7.4,
+      "tmdb_vote_count": 10,
+      "popularity": 24.5355,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-19",
+      "digital_release_date": "2026-12-18",
+      "first_detected_at": "2026-12-19T00:39:37.062499+00:00",
+      "last_updated_at": "2026-12-19T00:39:45.825167+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "3cde329e4551fd3b",
+          "movie_id": "tt34515768",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-18",
+          "detected_at": "2026-12-19T00:39:37.062499+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "ஓ.ம்: ஆபரேஷன் மோல்",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/ohyzHC7naW2Cnq4rNYjYTy2FVcb.jpg",
+            "genres": [
+              "криминал",
+              "боевик",
+              "триллер"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 178,
+            "popularity": 24.5355,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.4,
+            "tmdb_vote_count": 10,
+            "theatrical_release_date": "2026-11-19",
+            "digital_release_date": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
       "id": "tt18270542",
       "title": "Рэй Ганн",
       "original_title": "Ray Gunn",
@@ -25,8 +99,8 @@
       "tmdb_id": 940009,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.8,
-      "tmdb_vote_count": 20,
+      "tmdb_rating": 7.714,
+      "tmdb_vote_count": 42,
       "popularity": 19.2637,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-02",
@@ -157,7 +231,7 @@
       "title": "Шкатулка проклятия. Зло внутри",
       "original_title": "Paket Santet / Delivery from Hell",
       "year": 2026,
-      "overview": "A package arrives at their doorsteps. There is no sender's name. No explanation as to why it was delivered to them. But the moment they open it, their lives spiral into a nightmare. One by one, lives are put on the line. Now, the question is no longer how to avoid the package, but how to escape the curse once they have received it.",
+      "overview": "К ним домой приходит посылка. Имя отправителя отсутствует. Нет объяснения, почему его доставили именно им. Но в тот момент, когда они его открывают, их жизнь превращается в кошмар. Одна за другой жизни оказываются под угрозой. Теперь вопрос уже не в том, как избежать посылки, а в том, как избавиться от проклятия после ее получения.",
       "poster": "https://images.metahub.space/poster/small/tt42697813/img",
       "backdrop": null,
       "genres": [
@@ -275,7 +349,7 @@
       "title": "Нет покоя нечестивым",
       "original_title": "No Rest for the Wicked",
       "year": 2026,
-      "overview": "1862. Baldur lives a fisherman’s life on the isolated Faroe Islands far to the north in the Atlantic Ocean. His world is turned upside down when a stranger arrives: Helge, a rugged whaler, who awakens deep emotions within him. A mutual attraction starts to grow. When tragedy strikes, their forbidden passion unleashes natural forces so disturbing that the villagers rally to keep evil at bay. But Baldur and Helge refuse to let their love be buried. They will fight till the end – and after.",
+      "overview": "1862 год. Балдур живет жизнью рыбака на изолированных Фарерских островах, расположенных далеко на севере в Атлантическом океане. Его мир переворачивается с ног на голову, когда появляется незнакомец: Хельге, суровый китобой, который пробуждает в нём глубокие чувства. Между ними начинает зарождаться взаимное влечение. Когда случается трагедия, их запретная страсть высвобождает природные силы, настолько пугающие, что жители деревни объединяются, чтобы сдержать зло. Но Балдур и Хельге отказываются хоронить свою любовь.",
       "poster": "https://images.metahub.space/poster/small/tt35669487/img",
       "backdrop": null,
       "genres": [
@@ -321,65 +395,6 @@
           "raw_title": "Нет покоя нечестивым / No Rest for the Wicked (2026) WEBRip 1080p | SUB",
           "details": {
             "quality": "WEBRip",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "SUB",
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "m_fc37cf499b9a",
-      "title": "Блестящая кража 2",
-      "original_title": "Chor Nikal Ke Bhaga 2",
-      "year": 2026,
-      "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-      "poster": "https://images.metahub.space/poster/small/tt38354266/img",
-      "backdrop": null,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "countries": [],
-      "runtime": null,
-      "imdb_id": "tt38354266",
-      "tmdb_id": null,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-12-18T19:50:14.896493+00:00",
-      "last_updated_at": "2026-12-18T19:50:23.398711+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "1080p",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "792e23d276648c19",
-          "movie_id": "m_fc37cf499b9a",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-18T16:59:33+00:00",
-          "detected_at": "2026-12-18T19:50:14.896493+00:00",
-          "quality": "WEB-DL",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "SUB",
-          "raw_title": "Блестящая кража 2 / Chor Nikal Ke Bhaga 2 (2026) WEB-DL 1080p | SUB",
-          "details": {
-            "quality": "WEB-DL",
             "resolution": "1080p",
             "hdr": null,
             "audio": null,

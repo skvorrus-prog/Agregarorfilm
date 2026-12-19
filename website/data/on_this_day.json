@@ -21,6 +21,21 @@
  "12-18": {
   "2026": [
    {
+    "id": "tt34515768",
+    "title": "ஓ.ம்: ஆபரேஷன் மோல்",
+    "original_title": "ஓ.ம்: ஆபரேஷன் மோல்",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
+    "digital_release_date": "2026-12-18",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt18270542",
     "title": "Рэй Ганн",
     "original_title": "Ray Gunn",
@@ -90,21 +105,6 @@
     "imdb_rating": 6.7,
     "imdb_vote_count": null,
     "best_quality": "WEBRip",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
-   },
-   {
-    "id": "m_fc37cf499b9a",
-    "title": "Блестящая кража 2",
-    "original_title": "Chor Nikal Ke Bhaga 2",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt38354266/img",
-    "digital_release_date": null,
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
@@ -187,6 +187,115 @@
    }
   ]
  },
+ "12-17": {
+  "2026": [
+   {
+    "id": "tt41687980",
+    "title": "அப்பா குட்டி",
+    "original_title": "அப்பா குட்டி",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
+    "digital_release_date": "2026-12-17",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_fc37cf499b9a",
+    "title": "Блестящая кража 2",
+    "original_title": "Chor Nikal Ke Bhaga 2",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt38354266/img",
+    "digital_release_date": "2026-12-17",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "m_2116ea2da2ce",
+    "title": "Первобытная война",
+    "original_title": "Primitive War",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt18312380/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.3,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_a2286a925beb",
+    "title": "Поверьте мне, я врач",
+    "original_title": "Trust Me, I'm a Doctor",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt31456607/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.9,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_05d56302577f",
+    "title": "Ячейка 234",
+    "original_title": "Unit 234",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt6906106/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.4,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_e7eef45d0b4c",
+    "title": "Крэйвен-охотник",
+    "original_title": "Kraven: The Hunter",
+    "year": 2024,
+    "poster": "https://images.metahub.space/poster/small/tt8790086/img",
+    "digital_release_date": null,
+    "imdb_rating": 5.5,
+    "imdb_vote_count": null,
+    "best_quality": "BluRay",
+    "best_resolution": "720p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": true
+   },
+   {
+    "id": "m_ab515e1e7531",
+    "title": "Очередной отпуск‑катастрофа",
+    "original_title": "Another Disaster Holiday",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt45862036/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   }
+  ]
+ },
  "12-16": {
   "2026": [
    {
@@ -227,21 +336,6 @@
     "poster": "https://images.metahub.space/poster/small/tt34374553/img",
     "digital_release_date": null,
     "imdb_rating": 6.1,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "2160p",
-    "has_4k": true,
-    "has_hdr": true,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_2a03a3bd42a2",
-    "title": "Бумажный тигр",
-    "original_title": "Paper Tiger",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt34385689/img",
-    "digital_release_date": null,
-    "imdb_rating": 7.0,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
     "best_resolution": "2160p",
@@ -327,6 +421,21 @@
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": false
+   },
+   {
+    "id": "m_2a03a3bd42a2",
+    "title": "Бумажный тигр",
+    "original_title": "Paper Tiger",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+    "digital_release_date": "2026-12-15",
+    "imdb_rating": 7.0,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "2160p",
+    "has_4k": true,
+    "has_hdr": true,
+    "has_ru_audio": true
    },
    {
     "id": "tt38807532",
@@ -554,6 +663,21 @@
  },
  "12-11": {
   "2026": [
+   {
+    "id": "tt49855692",
+    "title": "ஜான் டோ",
+    "original_title": "ஜான் டோ",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+    "digital_release_date": "2026-12-11",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
    {
     "id": "tt49892305",
     "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
@@ -2061,7 +2185,7 @@
     "digital_release_date": null,
     "imdb_rating": 7.1,
     "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
+    "best_quality": "BluRay",
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
@@ -10177,85 +10301,6 @@
     "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
-   }
-  ]
- },
- "12-17": {
-  "2026": [
-   {
-    "id": "m_2116ea2da2ce",
-    "title": "Первобытная война",
-    "original_title": "Primitive War",
-    "year": 2025,
-    "poster": "https://images.metahub.space/poster/small/tt18312380/img",
-    "digital_release_date": null,
-    "imdb_rating": 5.3,
-    "imdb_vote_count": null,
-    "best_quality": "BluRay",
-    "best_resolution": "720p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_a2286a925beb",
-    "title": "Поверьте мне, я врач",
-    "original_title": "Trust Me, I'm a Doctor",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt31456607/img",
-    "digital_release_date": null,
-    "imdb_rating": 5.9,
-    "imdb_vote_count": null,
-    "best_quality": "WEBRip",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_05d56302577f",
-    "title": "Ячейка 234",
-    "original_title": "Unit 234",
-    "year": 2024,
-    "poster": "https://images.metahub.space/poster/small/tt6906106/img",
-    "digital_release_date": null,
-    "imdb_rating": 5.4,
-    "imdb_vote_count": null,
-    "best_quality": "BluRay",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_e7eef45d0b4c",
-    "title": "Крэйвен-охотник",
-    "original_title": "Kraven: The Hunter",
-    "year": 2024,
-    "poster": "https://images.metahub.space/poster/small/tt8790086/img",
-    "digital_release_date": null,
-    "imdb_rating": 5.5,
-    "imdb_vote_count": null,
-    "best_quality": "BluRay",
-    "best_resolution": "720p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": true
-   },
-   {
-    "id": "m_ab515e1e7531",
-    "title": "Очередной отпуск‑катастрофа",
-    "original_title": "Another Disaster Holiday",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt45862036/img",
-    "digital_release_date": null,
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
    }
   ]
  },
