@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-20",
+  "count": 2,
+  "movies": [
+    {
+      "id": "m_69dfd67214b4",
+      "title": "Смерть до рассвета",
+      "original_title": "Death Before Dawn",
+      "year": 2026,
+      "overview": "Когда существа, появившиеся в результате неудачного эксперимента, прерывают пытки агента ЦРУ Уитлок, ей приходится пройти через череду ужасов, чтобы вернуться к своей семье живой.",
+      "poster": "https://images.metahub.space/poster/small/tt42690877/img",
+      "backdrop": null,
+      "genres": [
+        "Action",
+        "Horror"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt42690877",
+      "tmdb_id": null,
+      "imdb_rating": 7.7,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-20T12:35:39.372203+00:00",
+      "last_updated_at": "2026-12-20T12:35:49.468839+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "46a2b749f4f656de",
+          "movie_id": "m_69dfd67214b4",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-20T11:39:59+00:00",
+          "detected_at": "2026-12-20T12:35:39.372203+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Смерть до рассвета / Death Before Dawn (2026) WEBRip 1080p | SUB",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m_fa1d47593df8",
+      "title": "Рамаяна. Возрождение легенды",
+      "original_title": "Ramayana: Rise of a Legend",
+      "year": 2026,
+      "overview": null,
+      "poster": null,
+      "backdrop": null,
+      "genres": [],
+      "countries": [],
+      "runtime": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-20T12:35:39.372203+00:00",
+      "last_updated_at": "2026-12-20T12:35:46.694555+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "223ae52ef963527e",
+          "movie_id": "m_fa1d47593df8",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-20T12:16:10+00:00",
+          "detected_at": "2026-12-20T12:35:39.372203+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Рамаяна. Возрождение легенды / Ramayana: Rise of a Legend (2026) WEBRip 1080p | SUB",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    }
+  ]
+}
