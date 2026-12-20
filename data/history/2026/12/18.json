@@ -1,7 +1,79 @@
 {
   "date": "2026-12-18",
-  "count": 11,
+  "count": 12,
   "movies": [
+    {
+      "id": "tt39379537",
+      "title": "Felicidades",
+      "original_title": "Felicidades",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "genres": [
+        "комедия"
+      ],
+      "countries": [
+        "Argentina",
+        "Spain"
+      ],
+      "runtime": 86,
+      "imdb_id": "tt39379537",
+      "tmdb_id": 1619544,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.375,
+      "tmdb_vote_count": 8,
+      "popularity": 28.7022,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-18",
+      "digital_release_date": "2026-12-18",
+      "first_detected_at": "2026-12-20T05:16:13.689055+00:00",
+      "last_updated_at": "2026-12-20T05:16:20.496427+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "6eeaf37b23223b74",
+          "movie_id": "tt39379537",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-18",
+          "detected_at": "2026-12-20T05:16:13.689055+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Felicidades",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+            "genres": [
+              "комедия"
+            ],
+            "countries": [
+              "Argentina",
+              "Spain"
+            ],
+            "runtime": 86,
+            "popularity": 28.7022,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.375,
+            "tmdb_vote_count": 8,
+            "theatrical_release_date": "2026-12-18",
+            "digital_release_date": "2026-12-18"
+          }
+        }
+      ]
+    },
     {
       "id": "tt34515768",
       "title": "ஓ.ம்: ஆபரேஷன் மோல்",
@@ -25,7 +97,7 @@
       "imdb_vote_count": null,
       "tmdb_rating": 7.7,
       "tmdb_vote_count": 13,
-      "popularity": 32.7927,
+      "popularity": 32.3203,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-19",
       "digital_release_date": "2026-12-18",
@@ -99,8 +171,8 @@
       "tmdb_id": 940009,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 8.032,
-      "tmdb_vote_count": 62,
+      "tmdb_rating": 7.872,
+      "tmdb_vote_count": 78,
       "popularity": 89.3376,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-02",
@@ -174,9 +246,9 @@
       "tmdb_id": 1213643,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 3.8,
-      "tmdb_vote_count": 9,
-      "popularity": 10.1837,
+      "tmdb_rating": 3.9,
+      "tmdb_vote_count": 10,
+      "popularity": 15.8928,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",
       "digital_release_date": "2026-12-18",
