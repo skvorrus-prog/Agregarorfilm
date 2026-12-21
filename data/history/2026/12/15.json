@@ -30,7 +30,7 @@
       "theatrical_release_date": "2026-11-25",
       "digital_release_date": "2026-12-15",
       "first_detected_at": "2026-12-17T17:57:27.153712+00:00",
-      "last_updated_at": "2026-12-19T09:24:57.329008+00:00",
+      "last_updated_at": "2026-12-21T21:09:20.374007+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -91,6 +91,30 @@
           "details": {
             "quality": "WEB-DL",
             "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "TVShows",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "9cc3213aba3a12a3",
+          "movie_id": "tt17055444",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-21T12:55:32+00:00",
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "TVShows",
+          "raw_title": "Херши / Hershey (2026) WEB-DL 720p от New-Team | P | TVShows",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
             "hdr": null,
             "audio": null,
             "language": null,
@@ -191,7 +215,7 @@
       "runtime": 115,
       "imdb_id": "tt34385689",
       "tmdb_id": 1381273,
-      "imdb_rating": 7.0,
+      "imdb_rating": 6.9,
       "imdb_vote_count": null,
       "tmdb_rating": 7.1,
       "tmdb_vote_count": 158,
@@ -200,7 +224,7 @@
       "theatrical_release_date": null,
       "digital_release_date": "2026-12-15",
       "first_detected_at": "2026-12-16T19:30:29.784310+00:00",
-      "last_updated_at": "2026-12-19T00:39:45.884877+00:00",
+      "last_updated_at": "2026-12-21T21:09:15.886153+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -369,6 +393,37 @@
             "release_group": "HDrezka Studio",
             "is_secondary_signal": true
           }
+        },
+        {
+          "id": "a461b320d5aaa8d9",
+          "movie_id": "m_2a03a3bd42a2",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Paper Tiger (2026)",
+          "details": {
+            "title": "Paper Tiger",
+            "year": 2026,
+            "overview": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+            "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+            "genres": [
+              "Crime",
+              "Drama",
+              "Thriller"
+            ],
+            "countries": [
+              "France, United States, Poland, Italy"
+            ],
+            "imdb_rating": 6.9,
+            "runtime": null
+          }
         }
       ]
     },
@@ -393,7 +448,7 @@
       "tmdb_id": 1389765,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.947,
+      "tmdb_rating": 7.9,
       "tmdb_vote_count": 47,
       "popularity": 73.4859,
       "popularity_source": "TMDB",

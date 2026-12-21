@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-21",
+  "count": 3,
+  "movies": [
+    {
+      "id": "m_787637ebe24c",
+      "title": "Рай",
+      "original_title": "The Paradise",
+      "year": 2026,
+      "overview": "Рай в религии обозначает место и/или состояние вечной совершенной жизни (бытия), место вечного счастья и наслаждений. Представления о рае в том или ином виде проистекают из мифологии древнейших культур мира и затем постепенно развиваются в различных видах политеистической религии, в зороастризме, иудаизме, христианстве, исламе.",
+      "poster": "https://images.metahub.space/poster/small/tt31969655/img",
+      "backdrop": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": null,
+      "imdb_id": "tt31969655",
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-21T21:09:08.935680+00:00",
+      "last_updated_at": "2026-12-21T21:09:19.958091+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "1de43456c8ebd59f",
+          "movie_id": "m_787637ebe24c",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-21T18:25:04+00:00",
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Рай / The Paradise (2026) WEBRip 1080p | L1 | Александр Лысков",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt20969586",
+      "title": "Thunderbolts*",
+      "original_title": "Thunderbolts*",
+      "year": 2025,
+      "overview": "«Громове́ржцы*» — американский полнометражный художественный супергеройский фильм 2025 года, основанный на одноимённой команде комиксов издания Marvel Comics. Производством картины занималась Marvel Studios, дистрибьютором выступила компания Walt Disney Studios Motion Pictures. Является 36-й по счёту кинокартиной в медиафраншизе «Киновселенная Marvel» (КВМ) и последней лентой в Пятой фазе данной франшизы. Режиссёром фильма выступил Джейк Шрейер, а сценаристами — Эрик Пирсон и Джоанна Кало. В фильме приняли участие Флоренс Пью, Себастиан Стэн, Уайатт Рассел, Ольга Куриленко, Льюис Пуллман, Джеральдин Вишванатан, Дэвид Харбор, Ханна Джон-Кеймен и Джулия Луи-Дрейфус. По сюжету, команда антигероев попадает в смертельную ловушку, участники которой должны работать вместе, чтобы выжить и выполнить опасную миссию.",
+      "poster": "https://images.metahub.space/poster/small/tt20969586/img",
+      "backdrop": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "countries": [
+        "United States, Australia, Canada"
+      ],
+      "runtime": null,
+      "imdb_id": "tt20969586",
+      "tmdb_id": null,
+      "imdb_rating": 7.1,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-21T21:09:08.935680+00:00",
+      "last_updated_at": "2026-12-21T21:09:19.014901+00:00",
+      "status": "ANNOUNCED",
+      "best_quality": "unknown",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "f98d1db712683784",
+          "movie_id": "tt20969586",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Thunderbolts* (2025)",
+          "details": {
+            "title": "Thunderbolts*",
+            "year": 2025,
+            "overview": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+            "poster": "https://images.metahub.space/poster/small/tt20969586/img",
+            "genres": [
+              "Action",
+              "Adventure",
+              "Crime"
+            ],
+            "countries": [
+              "United States, Australia, Canada"
+            ],
+            "imdb_rating": 7.1,
+            "runtime": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt36482679",
+      "title": "The Only Living Pickpocket in New York",
+      "original_title": "The Only Living Pickpocket in New York",
+      "year": 2026,
+      "overview": "Когда кража идет не по плану, опытного карманника отправляют на задание в Нью-Йорк, чтобы вернуть украденное.",
+      "poster": "https://images.metahub.space/poster/small/tt36482679/img",
+      "backdrop": null,
+      "genres": [
+        "Crime",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt36482679",
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-21T21:09:08.935680+00:00",
+      "last_updated_at": "2026-12-21T21:09:18.125862+00:00",
+      "status": "ANNOUNCED",
+      "best_quality": "unknown",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "391fc8a78186e3ff",
+          "movie_id": "tt36482679",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "The Only Living Pickpocket in New York (2026)",
+          "details": {
+            "title": "The Only Living Pickpocket in New York",
+            "year": 2026,
+            "overview": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
+            "poster": "https://images.metahub.space/poster/small/tt36482679/img",
+            "genres": [
+              "Crime",
+              "Sci-Fi",
+              "Thriller"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": null,
+            "runtime": null
+          }
+        }
+      ]
+    }
+  ]
+}

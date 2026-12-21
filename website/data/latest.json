@@ -74,6 +74,152 @@
   ]
  },
  {
+  "id": "tt32637236",
+  "title": "After the Silence",
+  "original_title": "After the Silence",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+  "genres": [
+   "детектив",
+   "триллер"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "runtime": 99,
+  "imdb_id": "tt32637236",
+  "tmdb_id": 1393964,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 7.7,
+  "tmdb_vote_count": 5,
+  "popularity": 8.6451,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-12-18",
+  "digital_release_date": "2026-12-18",
+  "first_detected_at": "2026-12-21T21:09:08.935680+00:00",
+  "last_updated_at": "2026-12-21T21:09:15.843211+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "87dd50dfeb2a21c7",
+    "movie_id": "tt32637236",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-18",
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "After the Silence",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+     "genres": [
+      "детектив",
+      "триллер"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 99,
+     "popularity": 8.6451,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 7.7,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-12-18",
+     "digital_release_date": "2026-12-18"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tt39480279",
+  "title": "Rain Catcher",
+  "original_title": "Rain Catcher",
+  "year": 2026,
+  "overview": "",
+  "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
+  "genres": [
+   "драма",
+   "триллер",
+   "детектив"
+  ],
+  "countries": [
+   "United Kingdom"
+  ],
+  "runtime": 110,
+  "imdb_id": "tt39480279",
+  "tmdb_id": 1692422,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 6.8,
+  "tmdb_vote_count": 5,
+  "popularity": 10.6862,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": "2026-12-18",
+  "digital_release_date": "2026-12-18",
+  "first_detected_at": "2026-12-21T21:09:08.935680+00:00",
+  "last_updated_at": "2026-12-21T21:09:15.753011+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "unknown",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "1c3b31068c9c1ac3",
+    "movie_id": "tt39480279",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-18",
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Rain Catcher",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
+     "genres": [
+      "драма",
+      "триллер",
+      "детектив"
+     ],
+     "countries": [
+      "United Kingdom"
+     ],
+     "runtime": 110,
+     "popularity": 10.6862,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 6.8,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-12-18",
+     "digital_release_date": "2026-12-18"
+    }
+   }
+  ]
+ },
+ {
   "id": "tt37543981",
   "title": "Il ministero dell’amore",
   "original_title": "Il ministero dell’amore",
@@ -93,8 +239,8 @@
   "tmdb_id": 1092934,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 5.708,
-  "tmdb_vote_count": 12,
+  "tmdb_rating": 5.8,
+  "tmdb_vote_count": 14,
   "popularity": 6.3929,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-18",
@@ -314,14 +460,14 @@
   "tmdb_id": 940009,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.87,
-  "tmdb_vote_count": 177,
+  "tmdb_rating": 7.9,
+  "tmdb_vote_count": 189,
   "popularity": 156.5829,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-02",
   "digital_release_date": "2026-12-18",
   "first_detected_at": "2026-12-18T05:36:11.873167+00:00",
-  "last_updated_at": "2026-12-18T05:36:18.487216+00:00",
+  "last_updated_at": "2026-12-21T21:09:15.871074+00:00",
   "status": "WEB_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "unknown",
@@ -366,6 +512,37 @@
      "theatrical_release_date": "2026-12-02",
      "digital_release_date": "2026-12-18"
     }
+   },
+   {
+    "id": "0d1effa20c537fd6",
+    "movie_id": "tt18270542",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Ray Gunn (2026)",
+    "details": {
+     "title": "Ray Gunn",
+     "year": 2026,
+     "overview": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
+     "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+     "genres": [
+      "Animation",
+      "Family",
+      "Sci-Fi"
+     ],
+     "countries": [
+      "United States, Spain"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
    }
   ]
  },
@@ -396,7 +573,7 @@
   "theatrical_release_date": "2026-12-11",
   "digital_release_date": "2026-12-18",
   "first_detected_at": "2026-12-18T05:36:11.873167+00:00",
-  "last_updated_at": "2026-12-20T12:35:49.476434+00:00",
+  "last_updated_at": "2026-12-21T21:09:15.863790+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -582,6 +759,41 @@
      "release_group": "HDrezka Studio",
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "e846c78dad0dd968",
+    "movie_id": "tt30057115",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-21",
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Убить Кастро",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "В центре сюжета фильма визит Фиделя Кастро в Нью-Йорк в 1960 году.",
+     "poster": "https://image.tmdb.org/t/p/w500/tVb3vxAyHyQ1HrPhBjwkXWFGWjN.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+     "genres": [
+      "драма",
+      "история"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "runtime": 102,
+     "popularity": 15.0066,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 5.0,
+     "tmdb_vote_count": 13,
+     "theatrical_release_date": "2026-12-11",
+     "digital_release_date": "2026-12-21"
+    }
    }
   ]
  },
@@ -679,8 +891,8 @@
   "tmdb_id": 1417487,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 3.923,
-  "tmdb_vote_count": 13,
+  "tmdb_rating": 4.357,
+  "tmdb_vote_count": 14,
   "popularity": 46.8975,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -774,8 +986,8 @@
   "tmdb_id": 1831555,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.545,
-  "tmdb_vote_count": 11,
+  "tmdb_rating": 6.583,
+  "tmdb_vote_count": 12,
   "popularity": 11.3644,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-16",
@@ -844,14 +1056,14 @@
   "tmdb_id": 1559982,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.738,
-  "tmdb_vote_count": 42,
+  "tmdb_rating": 7.793,
+  "tmdb_vote_count": 46,
   "popularity": 44.7745,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-16",
   "first_detected_at": "2026-12-17T10:03:18.798877+00:00",
-  "last_updated_at": "2026-12-20T12:35:49.474500+00:00",
+  "last_updated_at": "2026-12-21T21:09:19.106413+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -988,6 +1200,153 @@
      "release_group": null,
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "686c63114f3a0ac7",
+    "movie_id": "m_9f982a779537",
+    "event_type": "RU_AUDIO_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-21T20:24:21+00:00",
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "WEB-DL",
+    "resolution": "720p",
+    "hdr": null,
+    "audio": null,
+    "language": "RU",
+    "release_group": null,
+    "raw_title": "Не жалей сахара / Give Me Some Sugah (2026) WEB-DL 720p | D | Videofilm Int.",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "720p",
+     "hdr": null,
+     "audio": null,
+     "language": "RU",
+     "release_group": null,
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "dc5baaa2eb66b1e3",
+    "movie_id": "m_9f982a779537",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "'Tis So Sweet (2026)",
+    "details": {
+     "title": "'Tis So Sweet",
+     "year": 2026,
+     "overview": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
+     "poster": "https://images.metahub.space/poster/small/tt38884617/img",
+     "genres": [
+      "Drama"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "imdb_rating": null,
+     "runtime": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "m_ab515e1e7531",
+  "title": "Очередной отпуск‑катастрофа",
+  "original_title": "Another Disaster Holiday",
+  "year": 2026,
+  "overview": "Когда новый ухажер его бывшей жены завоевывает расположение его детей, невезучий отец Джозеф разрабатывает сумасшедший план, чтобы испортить их отпуск, используя для прикрытия предродовой отпуск своей жены.",
+  "poster": "https://images.metahub.space/poster/small/tt45862036/img",
+  "backdrop": "https://image.tmdb.org/t/p/w1280/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+  "genres": [
+   "Comedy"
+  ],
+  "countries": [
+   "South Africa"
+  ],
+  "runtime": 92,
+  "imdb_id": "tt45862036",
+  "tmdb_id": 1780021,
+  "imdb_rating": null,
+  "imdb_vote_count": null,
+  "tmdb_rating": 7.7,
+  "tmdb_vote_count": 5,
+  "popularity": 12.2699,
+  "popularity_source": "TMDB",
+  "theatrical_release_date": null,
+  "digital_release_date": "2026-12-16",
+  "first_detected_at": "2026-12-17T01:48:45.728890+00:00",
+  "last_updated_at": "2026-12-21T21:09:15.857731+00:00",
+  "status": "WEB_RELEASE",
+  "best_quality": "WEB-DL",
+  "best_resolution": "1080p",
+  "has_4k": false,
+  "has_hdr": false,
+  "has_ru_audio": false,
+  "events": [
+   {
+    "id": "65df94168ab8bae0",
+    "movie_id": "m_ab515e1e7531",
+    "event_type": "DIGITAL_PREMIERE",
+    "source_name": "TMDB",
+    "source_release_date": "2026-12-16",
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "WEB-DL",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Еще один отпуск наперекосяк",
+    "details": {
+     "quality": "WEB-DL",
+     "overview": "",
+     "poster": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+     "genres": [
+      "комедия"
+     ],
+     "countries": [
+      "South Africa"
+     ],
+     "runtime": 92,
+     "popularity": 12.2699,
+     "popularity_source": "TMDB",
+     "tmdb_rating": 7.7,
+     "tmdb_vote_count": 5,
+     "theatrical_release_date": "2026-12-11",
+     "digital_release_date": "2026-12-16"
+    }
+   },
+   {
+    "id": "dd2cb171b65744c8",
+    "movie_id": "m_ab515e1e7531",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-16T20:47:52+00:00",
+    "detected_at": "2026-12-17T01:48:45.728890+00:00",
+    "quality": "WEB-DL",
+    "resolution": "1080p",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": "SUB",
+    "raw_title": "Очередной отпуск‑катастрофа / Another Disaster Holiday (2026) WEB-DL 1080p | SUB",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": "SUB",
+     "is_secondary_signal": true
+    }
    }
   ]
  },
@@ -1019,7 +1378,7 @@
   "theatrical_release_date": "2026-11-25",
   "digital_release_date": "2026-12-15",
   "first_detected_at": "2026-12-17T17:57:27.153712+00:00",
-  "last_updated_at": "2026-12-19T09:24:57.329008+00:00",
+  "last_updated_at": "2026-12-21T21:09:20.374007+00:00",
   "status": "WEB_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "1080p",
@@ -1080,6 +1439,30 @@
     "details": {
      "quality": "WEB-DL",
      "resolution": "1080p",
+     "hdr": null,
+     "audio": null,
+     "language": null,
+     "release_group": "TVShows",
+     "is_secondary_signal": true
+    }
+   },
+   {
+    "id": "9cc3213aba3a12a3",
+    "movie_id": "tt17055444",
+    "event_type": "WEB_DL_DETECTED",
+    "source_name": "ReleaseRSS",
+    "source_release_date": "2026-12-21T12:55:32+00:00",
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "WEB-DL",
+    "resolution": "720p",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": "TVShows",
+    "raw_title": "Херши / Hershey (2026) WEB-DL 720p от New-Team | P | TVShows",
+    "details": {
+     "quality": "WEB-DL",
+     "resolution": "720p",
      "hdr": null,
      "audio": null,
      "language": null,
@@ -1180,7 +1563,7 @@
   "runtime": 115,
   "imdb_id": "tt34385689",
   "tmdb_id": 1381273,
-  "imdb_rating": 7.0,
+  "imdb_rating": 6.9,
   "imdb_vote_count": null,
   "tmdb_rating": 7.1,
   "tmdb_vote_count": 158,
@@ -1189,7 +1572,7 @@
   "theatrical_release_date": null,
   "digital_release_date": "2026-12-15",
   "first_detected_at": "2026-12-16T19:30:29.784310+00:00",
-  "last_updated_at": "2026-12-19T00:39:45.884877+00:00",
+  "last_updated_at": "2026-12-21T21:09:15.886153+00:00",
   "status": "UHD_RELEASE",
   "best_quality": "WEB-DL",
   "best_resolution": "2160p",
@@ -1358,6 +1741,37 @@
      "release_group": "HDrezka Studio",
      "is_secondary_signal": true
     }
+   },
+   {
+    "id": "a461b320d5aaa8d9",
+    "movie_id": "m_2a03a3bd42a2",
+    "event_type": "RELEASE_DETECTED",
+    "source_name": "Cinemeta",
+    "source_release_date": null,
+    "detected_at": "2026-12-21T21:09:08.935680+00:00",
+    "quality": "unknown",
+    "resolution": "unknown",
+    "hdr": null,
+    "audio": null,
+    "language": null,
+    "release_group": null,
+    "raw_title": "Paper Tiger (2026)",
+    "details": {
+     "title": "Paper Tiger",
+     "year": 2026,
+     "overview": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+     "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+     "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+     ],
+     "countries": [
+      "France, United States, Poland, Italy"
+     ],
+     "imdb_rating": 6.9,
+     "runtime": null
+    }
    }
   ]
  },
@@ -1382,7 +1796,7 @@
   "tmdb_id": 1389765,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.947,
+  "tmdb_rating": 7.9,
   "tmdb_vote_count": 47,
   "popularity": 73.4859,
   "popularity_source": "TMDB",
@@ -1526,8 +1940,8 @@
   "tmdb_id": 1841136,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.875,
-  "tmdb_vote_count": 20,
+  "tmdb_rating": 7.881,
+  "tmdb_vote_count": 21,
   "popularity": 11.9247,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-12",
@@ -1890,8 +2304,8 @@
   "tmdb_id": 1515392,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.176,
-  "tmdb_vote_count": 219,
+  "tmdb_rating": 6.212,
+  "tmdb_vote_count": 222,
   "popularity": 97.9565,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
@@ -2106,8 +2520,8 @@
   "tmdb_id": 1623160,
   "imdb_rating": null,
   "imdb_vote_count": null,
-  "tmdb_rating": 7.895,
-  "tmdb_vote_count": 275,
+  "tmdb_rating": 7.9,
+  "tmdb_vote_count": 279,
   "popularity": 195.2865,
   "popularity_source": "TMDB",
   "theatrical_release_date": "2026-12-11",
@@ -2352,8 +2766,8 @@
   "tmdb_id": 1625106,
   "imdb_rating": 4.3,
   "imdb_vote_count": null,
-  "tmdb_rating": 6.549,
-  "tmdb_vote_count": 51,
+  "tmdb_rating": 6.577,
+  "tmdb_vote_count": 52,
   "popularity": 19.0616,
   "popularity_source": "TMDB",
   "theatrical_release_date": null,
@@ -6704,542 +7118,6 @@
      "tmdb_vote_count": 5,
      "theatrical_release_date": "2026-11-24",
      "digital_release_date": "2026-11-24"
-    }
-   }
-  ]
- },
- {
-  "id": "tt29611136",
-  "title": "Wicker",
-  "original_title": "Wicker",
-  "year": 2026,
-  "overview": "«Плетёный муж» — фэнтезийная романтическая комедия 2026 года режиссёров Алекс Хастон Фишер и Элеоноры Уилсон. В основе сценария лежит рассказ Урсулы Уиллс-Джонс «Плетёный муж». Главные роли исполнили Оливия Колман и Александр Скарсгард.",
-  "poster": "https://images.metahub.space/poster/small/tt29611136/img",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-  "genres": [
-   "Comedy",
-   "Drama",
-   "Fantasy"
-  ],
-  "countries": [
-   "United Kingdom, United States, Australia, Hungary"
-  ],
-  "runtime": 105,
-  "imdb_id": "tt29611136",
-  "tmdb_id": 1195803,
-  "imdb_rating": 7.4,
-  "imdb_vote_count": null,
-  "tmdb_rating": 7.495,
-  "tmdb_vote_count": 94,
-  "popularity": 85.2088,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": null,
-  "digital_release_date": "2026-11-24",
-  "first_detected_at": "2026-11-24T23:56:39.910130+00:00",
-  "last_updated_at": "2026-12-21T00:29:17.596171+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "1080p",
-  "has_4k": false,
-  "has_hdr": true,
-  "has_ru_audio": true,
-  "events": [
-   {
-    "id": "790a07432dd8df4d",
-    "movie_id": "tt29611136",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-24",
-    "detected_at": "2026-11-30T00:26:13.767476+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Плетёный муж",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "Одинокая рыбачка, живущая на окраине небольшой прибрежной деревни, всю жизнь терпит насмешки от своих соседей. Однажды, устав от одиночества, она обращается к местному корзинщику и заказывает себе мужа, сплетённого из лозы. Её неожиданная привязанность к причудливому творению пробуждает ревность и угрожает порядкам деревни.",
-     "poster": "https://image.tmdb.org/t/p/w500/ej29DO6sC6IsxQLtYPj4ZxfwCQP.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-     "genres": [
-      "мелодрама",
-      "фэнтези",
-      "комедия"
-     ],
-     "countries": [
-      "United Kingdom",
-      "United States"
-     ],
-     "runtime": 105,
-     "popularity": 85.2088,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 7.495,
-     "tmdb_vote_count": 94,
-     "theatrical_release_date": "2026-10-21",
-     "digital_release_date": "2026-11-24"
-    }
-   },
-   {
-    "id": "40b43e0fe748df55",
-    "movie_id": "tt29611136",
-    "event_type": "RELEASE_DETECTED",
-    "source_name": "Cinemeta",
-    "source_release_date": null,
-    "detected_at": "2026-11-24T23:56:39.910130+00:00",
-    "quality": "unknown",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Wicker (2026)",
-    "details": {
-     "title": "Wicker",
-     "year": 2026,
-     "overview": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
-     "poster": "https://images.metahub.space/poster/small/tt29611136/img",
-     "genres": [
-      "Comedy",
-      "Drama",
-      "Fantasy"
-     ],
-     "countries": [
-      "United Kingdom, United States, Australia, Hungary"
-     ],
-     "imdb_rating": 7.4,
-     "runtime": null
-    }
-   },
-   {
-    "id": "f48cb356b48bae81",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T16:43:29+00:00",
-    "detected_at": "2026-11-25T19:24:52.673935+00:00",
-    "quality": "WEB-DL",
-    "resolution": "1080p",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": "HDrezka Studio",
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "1080p",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": "HDrezka Studio",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "ab539ae3933cbbbf",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T18:35:50+00:00",
-    "detected_at": "2026-11-25T19:24:52.673935+00:00",
-    "quality": "WEB-DL",
-    "resolution": "720p",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": "HDRezka Studio",
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "720p",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": "HDRezka Studio",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "6a7fdcbbbde652a4",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-25T19:51:44+00:00",
-    "detected_at": "2026-11-26T03:38:24.999808+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": "HDrezka Studio",
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DLRip-AVC от DoMiNo & селезень | D, P | HDrezka Studio",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": "HDrezka Studio",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "cce0096ffc11b0f3",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-11-26T02:32:12+00:00",
-    "detected_at": "2026-11-26T03:38:24.999808+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": "HDrezka Studio",
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DLRip-AVC от New-Team | D, P | HDrezka Studio",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": "HDrezka Studio",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "da4253b539c6650e",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-12-06T06:55:55+00:00",
-    "detected_at": "2026-12-06T07:48:25.292936+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": "HDRezka Studio",
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DLRip-AVC от ExKinoRay | D, P | HDRezka Studio",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": "HDRezka Studio",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "7c808198bc821225",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-12-17T16:30:29+00:00",
-    "detected_at": "2026-12-17T17:57:27.153712+00:00",
-    "quality": "WEB-DL",
-    "resolution": "1080p",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": "CPI Films",
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DL 1080p от New-Team | D | CPI Films",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "1080p",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": "CPI Films",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "c9c31ad416f8eb72",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-12-17T18:40:03+00:00",
-    "detected_at": "2026-12-17T22:14:15.523128+00:00",
-    "quality": "WEB-DL",
-    "resolution": "720p",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": null,
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DL 720p от New-Team | D, P | CPI Films, HDRezka Studio",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "720p",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": null,
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "732b80f2bf893a9b",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-12-17T19:47:35+00:00",
-    "detected_at": "2026-12-17T22:14:15.523128+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": "CPI Films",
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DLRip от DoMiNo & селезень | D | CPI Films",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": "CPI Films",
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "123feb1533081a87",
-    "movie_id": "tt29611136",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-12-20T21:47:57+00:00",
-    "detected_at": "2026-12-21T00:29:10.499468+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": "CPI Films",
-    "raw_title": "Плетёный муж / Wicker (2026) WEB-DLRip-AVC | D | CPI Films",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": "CPI Films",
-     "is_secondary_signal": true
-    }
-   }
-  ]
- },
- {
-  "id": "tt51547822",
-  "title": "Chiara",
-  "original_title": "Chiara",
-  "year": 2026,
-  "overview": "",
-  "poster": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
-  "genres": [
-   "документальный"
-  ],
-  "countries": [
-   "Italy"
-  ],
-  "runtime": 107,
-  "imdb_id": "tt51547822",
-  "tmdb_id": 1829270,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 5.855,
-  "tmdb_vote_count": 31,
-  "popularity": 3.4504,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-23",
-  "digital_release_date": "2026-11-23",
-  "first_detected_at": "2026-11-24T23:56:39.910130+00:00",
-  "last_updated_at": "2026-11-24T23:56:47.121668+00:00",
-  "status": "WEB_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "unknown",
-  "has_4k": false,
-  "has_hdr": false,
-  "has_ru_audio": false,
-  "events": [
-   {
-    "id": "eda6b6f7bc984931",
-    "movie_id": "tt51547822",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-23",
-    "detected_at": "2026-11-24T23:56:39.910130+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Chiara",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
-     "genres": [
-      "документальный"
-     ],
-     "countries": [
-      "Italy"
-     ],
-     "runtime": 0,
-     "popularity": 5.0093,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 5.6,
-     "tmdb_vote_count": 5,
-     "theatrical_release_date": "2026-11-23",
-     "digital_release_date": "2026-11-23"
-    }
-   }
-  ]
- },
- {
-  "id": "tt39316936",
-  "title": "Clashing Through the Snow",
-  "original_title": "Clashing Through the Snow",
-  "year": 2026,
-  "overview": "Из-за хаоса в праздничный сезон соперничающие коллеги вынуждены вместе отправиться в автомобильное путешествие через всю страну. Дорога, полная неожиданных препятствий и забавных ситуаций, постепенно сближает их и приводит к особой связи. Подобные раздачи найдено 3 раздачКомм.РазмерСидовПировРаздаетПробираясь сквозь снег / Clashing Through the Snow / 2026 / ПМ / WEB-DL (1080p)27.86 ГБ362vladislav75Пробираясь сквозь снег / Clashing Through the Snow / 2026 / ПМ, СТ / WEB-DLRip01.46 ГБ122skyminskyПробираясь сквозь снег / Clashing Through the Snow / 2026 / ПМ, СТ / WEB-DL (1080p)17.86 ГБ72JNS82 Комментарии ( Комментировать ) franco72вчера в 10:53 | Ответить Ссылки на Кинопоиск и IMDB ведут на другой фильм.",
-  "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
-  "genres": [
-   "мелодрама",
-   "комедия"
-  ],
-  "countries": [
-   "United States of America"
-  ],
-  "runtime": 110,
-  "imdb_id": "tt39316936",
-  "tmdb_id": 1611767,
-  "imdb_rating": null,
-  "imdb_vote_count": null,
-  "tmdb_rating": 6.219,
-  "tmdb_vote_count": 146,
-  "popularity": 24.2969,
-  "popularity_source": "TMDB",
-  "theatrical_release_date": "2026-11-23",
-  "digital_release_date": "2026-11-23",
-  "first_detected_at": "2026-11-24T02:18:49.150825+00:00",
-  "last_updated_at": "2026-12-05T08:00:21.786991+00:00",
-  "status": "UHD_RELEASE",
-  "best_quality": "WEB-DL",
-  "best_resolution": "2160p",
-  "has_4k": true,
-  "has_hdr": false,
-  "has_ru_audio": true,
-  "events": [
-   {
-    "id": "1b3253e5de5d9202",
-    "movie_id": "tt39316936",
-    "event_type": "DIGITAL_PREMIERE",
-    "source_name": "TMDB",
-    "source_release_date": "2026-11-23",
-    "detected_at": "2026-11-24T02:18:49.150825+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": null,
-    "release_group": null,
-    "raw_title": "Clashing Through the Snow",
-    "details": {
-     "quality": "WEB-DL",
-     "overview": "",
-     "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
-     "genres": [
-      "мелодрама",
-      "комедия"
-     ],
-     "countries": [
-      "United States of America"
-     ],
-     "runtime": 110,
-     "popularity": 5.612,
-     "popularity_source": "TMDB",
-     "tmdb_rating": 7.6,
-     "tmdb_vote_count": 7,
-     "theatrical_release_date": "2026-11-23",
-     "digital_release_date": "2026-11-23"
-    }
-   },
-   {
-    "id": "0cd9541d83569643",
-    "movie_id": "tt39316936",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-12-05T01:10:11+00:00",
-    "detected_at": "2026-12-05T08:00:14.850386+00:00",
-    "quality": "WEB-DL",
-    "resolution": "unknown",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": null,
-    "raw_title": "Пробираясь сквозь снег / Clashing Through the Snow (2026) WEB-DLRip-AVC | L | Дубляжная",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "unknown",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": null,
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "b7edee03e9c7ce1f",
-    "movie_id": "tt39316936",
-    "event_type": "RU_AUDIO_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-12-05T01:42:29+00:00",
-    "detected_at": "2026-12-05T08:00:14.850386+00:00",
-    "quality": "WEB-DL",
-    "resolution": "720p",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": null,
-    "raw_title": "Пробираясь сквозь снег / Clashing Through the Snow (2026) WEB-DL 720p | L | Дубляжная",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "720p",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": null,
-     "is_secondary_signal": true
-    }
-   },
-   {
-    "id": "4ed7de0206122133",
-    "movie_id": "tt39316936",
-    "event_type": "UHD_DETECTED",
-    "source_name": "ReleaseRSS",
-    "source_release_date": "2026-12-05T02:23:28+00:00",
-    "detected_at": "2026-12-05T08:00:14.850386+00:00",
-    "quality": "WEB-DL",
-    "resolution": "2160p",
-    "hdr": null,
-    "audio": null,
-    "language": "RU",
-    "release_group": null,
-    "raw_title": "Пробираясь сквозь снег / Clashing Through the Snow (2026) UHD WEB-DL 2160p | 4K | SDR | L | Дубляжная",
-    "details": {
-     "quality": "WEB-DL",
-     "resolution": "2160p",
-     "hdr": null,
-     "audio": null,
-     "language": "RU",
-     "release_group": null,
-     "is_secondary_signal": true
     }
    }
   ]

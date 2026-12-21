@@ -21,6 +21,36 @@
  "12-18": {
   "2026": [
    {
+    "id": "tt32637236",
+    "title": "After the Silence",
+    "original_title": "After the Silence",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+    "digital_release_date": "2026-12-18",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "tt39480279",
+    "title": "Rain Catcher",
+    "original_title": "Rain Catcher",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+    "digital_release_date": "2026-12-18",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
     "id": "tt37543981",
     "title": "Il ministero dell’amore",
     "original_title": "Il ministero dell’amore",
@@ -308,21 +338,6 @@
     "has_4k": false,
     "has_hdr": false,
     "has_ru_audio": true
-   },
-   {
-    "id": "m_ab515e1e7531",
-    "title": "Очередной отпуск‑катастрофа",
-    "original_title": "Another Disaster Holiday",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt45862036/img",
-    "digital_release_date": null,
-    "imdb_rating": null,
-    "imdb_vote_count": null,
-    "best_quality": "WEB-DL",
-    "best_resolution": "1080p",
-    "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
    }
   ]
  },
@@ -357,6 +372,21 @@
     "has_4k": true,
     "has_hdr": true,
     "has_ru_audio": true
+   },
+   {
+    "id": "m_ab515e1e7531",
+    "title": "Очередной отпуск‑катастрофа",
+    "original_title": "Another Disaster Holiday",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt45862036/img",
+    "digital_release_date": "2026-12-16",
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEB-DL",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
    },
    {
     "id": "m_947116a6d4d9",
@@ -459,7 +489,7 @@
     "year": 2026,
     "poster": "https://images.metahub.space/poster/small/tt34385689/img",
     "digital_release_date": "2026-12-15",
-    "imdb_rating": 7.0,
+    "imdb_rating": 6.9,
     "imdb_vote_count": null,
     "best_quality": "WEB-DL",
     "best_resolution": "2160p",
@@ -10334,6 +10364,55 @@
    }
   ]
  },
+ "12-21": {
+  "2026": [
+   {
+    "id": "m_787637ebe24c",
+    "title": "Рай",
+    "original_title": "The Paradise",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt31969655/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "WEBRip",
+    "best_resolution": "1080p",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "tt20969586",
+    "title": "Thunderbolts*",
+    "original_title": "Thunderbolts*",
+    "year": 2025,
+    "poster": "https://images.metahub.space/poster/small/tt20969586/img",
+    "digital_release_date": null,
+    "imdb_rating": 7.1,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   },
+   {
+    "id": "tt36482679",
+    "title": "The Only Living Pickpocket in New York",
+    "original_title": "The Only Living Pickpocket in New York",
+    "year": 2026,
+    "poster": "https://images.metahub.space/poster/small/tt36482679/img",
+    "digital_release_date": null,
+    "imdb_rating": null,
+    "imdb_vote_count": null,
+    "best_quality": "unknown",
+    "best_resolution": "unknown",
+    "has_4k": false,
+    "has_hdr": false,
+    "has_ru_audio": false
+   }
+  ]
+ },
  "12-20": {
   "2026": [
    {
@@ -10364,7 +10443,7 @@
     "best_resolution": "1080p",
     "has_4k": false,
     "has_hdr": false,
-    "has_ru_audio": false
+    "has_ru_audio": true
    }
   ]
  },
@@ -10382,7 +10461,7 @@
     "best_quality": "BluRay",
     "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
+    "has_hdr": true,
     "has_ru_audio": true
    },
    {
@@ -10397,8 +10476,8 @@
     "best_quality": "WEBRip",
     "best_resolution": "1080p",
     "has_4k": false,
-    "has_hdr": false,
-    "has_ru_audio": false
+    "has_hdr": true,
+    "has_ru_audio": true
    },
    {
     "id": "m_0da20c603535",

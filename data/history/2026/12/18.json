@@ -1,7 +1,153 @@
 {
   "date": "2026-12-18",
-  "count": 13,
+  "count": 15,
   "movies": [
+    {
+      "id": "tt32637236",
+      "title": "After the Silence",
+      "original_title": "After the Silence",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+      "genres": [
+        "детектив",
+        "триллер"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 99,
+      "imdb_id": "tt32637236",
+      "tmdb_id": 1393964,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 7.7,
+      "tmdb_vote_count": 5,
+      "popularity": 8.6451,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-18",
+      "digital_release_date": "2026-12-18",
+      "first_detected_at": "2026-12-21T21:09:08.935680+00:00",
+      "last_updated_at": "2026-12-21T21:09:15.843211+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "87dd50dfeb2a21c7",
+          "movie_id": "tt32637236",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-18",
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "After the Silence",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+            "genres": [
+              "детектив",
+              "триллер"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 99,
+            "popularity": 8.6451,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.7,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-12-18",
+            "digital_release_date": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt39480279",
+      "title": "Rain Catcher",
+      "original_title": "Rain Catcher",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
+      "genres": [
+        "драма",
+        "триллер",
+        "детектив"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "runtime": 110,
+      "imdb_id": "tt39480279",
+      "tmdb_id": 1692422,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.8,
+      "tmdb_vote_count": 5,
+      "popularity": 10.6862,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-18",
+      "digital_release_date": "2026-12-18",
+      "first_detected_at": "2026-12-21T21:09:08.935680+00:00",
+      "last_updated_at": "2026-12-21T21:09:15.753011+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "1c3b31068c9c1ac3",
+          "movie_id": "tt39480279",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-18",
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Rain Catcher",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
+            "genres": [
+              "драма",
+              "триллер",
+              "детектив"
+            ],
+            "countries": [
+              "United Kingdom"
+            ],
+            "runtime": 110,
+            "popularity": 10.6862,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.8,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-12-18",
+            "digital_release_date": "2026-12-18"
+          }
+        }
+      ]
+    },
     {
       "id": "tt37543981",
       "title": "Il ministero dell’amore",
@@ -22,8 +168,8 @@
       "tmdb_id": 1092934,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.708,
-      "tmdb_vote_count": 12,
+      "tmdb_rating": 5.8,
+      "tmdb_vote_count": 14,
       "popularity": 6.3929,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-18",
@@ -243,14 +389,14 @@
       "tmdb_id": 940009,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.87,
-      "tmdb_vote_count": 177,
+      "tmdb_rating": 7.9,
+      "tmdb_vote_count": 189,
       "popularity": 156.5829,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-02",
       "digital_release_date": "2026-12-18",
       "first_detected_at": "2026-12-18T05:36:11.873167+00:00",
-      "last_updated_at": "2026-12-18T05:36:18.487216+00:00",
+      "last_updated_at": "2026-12-21T21:09:15.871074+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "unknown",
@@ -295,6 +441,37 @@
             "theatrical_release_date": "2026-12-02",
             "digital_release_date": "2026-12-18"
           }
+        },
+        {
+          "id": "0d1effa20c537fd6",
+          "movie_id": "tt18270542",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Ray Gunn (2026)",
+          "details": {
+            "title": "Ray Gunn",
+            "year": 2026,
+            "overview": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
+            "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+            "genres": [
+              "Animation",
+              "Family",
+              "Sci-Fi"
+            ],
+            "countries": [
+              "United States, Spain"
+            ],
+            "imdb_rating": null,
+            "runtime": null
+          }
         }
       ]
     },
@@ -325,7 +502,7 @@
       "theatrical_release_date": "2026-12-11",
       "digital_release_date": "2026-12-18",
       "first_detected_at": "2026-12-18T05:36:11.873167+00:00",
-      "last_updated_at": "2026-12-20T12:35:49.476434+00:00",
+      "last_updated_at": "2026-12-21T21:09:15.863790+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -510,6 +687,41 @@
             "language": null,
             "release_group": "HDrezka Studio",
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "e846c78dad0dd968",
+          "movie_id": "tt30057115",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-21",
+          "detected_at": "2026-12-21T21:09:08.935680+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Убить Кастро",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "В центре сюжета фильма визит Фиделя Кастро в Нью-Йорк в 1960 году.",
+            "poster": "https://image.tmdb.org/t/p/w500/tVb3vxAyHyQ1HrPhBjwkXWFGWjN.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+            "genres": [
+              "драма",
+              "история"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 102,
+            "popularity": 15.0066,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.0,
+            "tmdb_vote_count": 13,
+            "theatrical_release_date": "2026-12-11",
+            "digital_release_date": "2026-12-21"
           }
         }
       ]
