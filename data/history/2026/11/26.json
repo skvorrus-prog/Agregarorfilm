@@ -162,14 +162,14 @@
       "tmdb_id": 1690098,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.583,
-      "tmdb_vote_count": 6,
-      "popularity": 8.1635,
+      "tmdb_rating": 6.1,
+      "tmdb_vote_count": 8,
+      "popularity": 6.7133,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-26",
       "digital_release_date": "2026-11-26",
       "first_detected_at": "2026-12-02T02:59:37.948723+00:00",
-      "last_updated_at": "2026-12-08T04:28:15.950982+00:00",
+      "last_updated_at": "2026-12-21T00:29:17.545427+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "unknown",
@@ -245,6 +245,41 @@
             "tmdb_vote_count": 7,
             "theatrical_release_date": "2026-11-26",
             "digital_release_date": "2026-12-21"
+          }
+        },
+        {
+          "id": "f04472430769e83d",
+          "movie_id": "tt42576213",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-26",
+          "detected_at": "2026-12-21T00:29:10.499468+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Sidelined 3: End Game",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/aFJ06nRgATIASqUQQU8NROJy7ll.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+            "genres": [
+              "драма",
+              "мелодрама"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 94,
+            "popularity": 6.7133,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.1,
+            "tmdb_vote_count": 8,
+            "theatrical_release_date": "2026-11-26",
+            "digital_release_date": "2026-12-26"
           }
         }
       ]

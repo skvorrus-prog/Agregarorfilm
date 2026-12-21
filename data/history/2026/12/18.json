@@ -1,7 +1,79 @@
 {
   "date": "2026-12-18",
-  "count": 12,
+  "count": 13,
   "movies": [
+    {
+      "id": "tt37543981",
+      "title": "Il ministero dell’amore",
+      "original_title": "Il ministero dell’amore",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "genres": [
+        "комедия",
+        "мелодрама"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "runtime": 106,
+      "imdb_id": "tt37543981",
+      "tmdb_id": 1092934,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.571,
+      "tmdb_vote_count": 7,
+      "popularity": 3.3585,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-18",
+      "digital_release_date": "2026-12-18",
+      "first_detected_at": "2026-12-21T00:29:10.499468+00:00",
+      "last_updated_at": "2026-12-21T00:29:17.528062+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "848cce97ce5e5d5f",
+          "movie_id": "tt37543981",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-18",
+          "detected_at": "2026-12-21T00:29:10.499468+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Il ministero dell’amore",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+            "genres": [
+              "комедия",
+              "мелодрама"
+            ],
+            "countries": [
+              "Italy"
+            ],
+            "runtime": 106,
+            "popularity": 3.3585,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.571,
+            "tmdb_vote_count": 7,
+            "theatrical_release_date": "2026-12-18",
+            "digital_release_date": "2026-12-18"
+          }
+        }
+      ]
+    },
     {
       "id": "tt39379537",
       "title": "Felicidades",
@@ -246,8 +318,8 @@
       "tmdb_id": 1213643,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 4.4,
-      "tmdb_vote_count": 11,
+      "tmdb_rating": 5.0,
+      "tmdb_vote_count": 13,
       "popularity": 15.8928,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-11",
