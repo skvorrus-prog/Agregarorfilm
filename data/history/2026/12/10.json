@@ -11,8 +11,8 @@
       "poster": "https://images.metahub.space/poster/small/tt13445688/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
       "genres": [
-        "Drama",
-        "Action"
+        "Драма",
+        "Боевик"
       ],
       "countries": [
         "United States"
@@ -107,7 +107,7 @@
       "poster": "https://images.metahub.space/poster/small/tt34767962/img",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "Italy"
@@ -191,9 +191,9 @@
       "poster": "https://images.metahub.space/poster/small/tt21151212/img",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Crime",
-        "Drama"
+        "Приключения",
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "United States, United Kingdom"

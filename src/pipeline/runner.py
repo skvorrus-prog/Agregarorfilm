@@ -12,6 +12,7 @@ from src.matching.movie_matcher import MovieMatcher
 from src.models.enums import PipelineStatus, EventType, QualityType, Resolution
 from src.models.movie import Movie
 from src.models.release_event import ReleaseEvent
+from src.normalizers.genre_normalizer import normalize_genres
 from src.normalizers.release_parser import ReleaseParser
 from src.normalizers.synopsis_translator import ensure_russian_synopsis
 from src.pipeline.telegram import TelegramNotifier
@@ -133,13 +134,63 @@ class PipelineRunner:
                 tmdb_id=raw.tmdb_id,
             )
 
+            # Enrich missing IMDb ID / poster before creating a new movie or registering IDs
+            enrich: Optional[Dict[str, Any]] = None
+            needs_enrich = (not match and (not raw.imdb_id or not raw.metadata.get("poster"))) or (
+                match and (not match.poster or not match.imdb_id)
+            )
+            if needs_enrich:
+                cinemeta_src = next((s for s in self.sources if isinstance(s, CinemetaSource)), None)
+                if cinemeta_src:
+                    query_name = orig_title or title
+                    if match:
+                        query_name = match.original_title or orig_title or match.title or title
+                    if query_name and "/" in query_name:
+                        # Take the English title component
+                        query_name = [p.strip() for p in query_name.split("/") if p.strip()][-1]
+                    enrich = cinemeta_src.search_movie(query_name, year=year or (match.year if match else None))
+
+            # If enrichment revealed an IMDb ID already in the catalog, re-match to that movie
+            enriched_imdb = (enrich or {}).get("imdb_id")
+            if enriched_imdb:
+                enriched_imdb = enriched_imdb.strip()
+                existing_by_imdb = matcher.by_imdb.get(enriched_imdb)
+                if existing_by_imdb:
+                    if match is None:
+                        match = existing_by_imdb
+                    elif match.id != existing_by_imdb.id:
+                        logger.info(
+                            f"Enrichment resolved {match.id} ({match.title}) to existing IMDb {enriched_imdb} ({existing_by_imdb.id}); merging metadata."
+                        )
+                        if not existing_by_imdb.tmdb_id and match.tmdb_id:
+                            existing_by_imdb.tmdb_id = match.tmdb_id
+                        if not existing_by_imdb.poster and match.poster:
+                            existing_by_imdb.poster = match.poster
+                        if not existing_by_imdb.backdrop and match.backdrop:
+                            existing_by_imdb.backdrop = match.backdrop
+                        if not existing_by_imdb.overview and match.overview:
+                            existing_by_imdb.overview = match.overview
+                        if not existing_by_imdb.genres and match.genres:
+                            existing_by_imdb.genres = match.genres
+                        if not existing_by_imdb.countries and match.countries:
+                            existing_by_imdb.countries = match.countries
+                        if not existing_by_imdb.runtime and match.runtime:
+                            existing_by_imdb.runtime = match.runtime
+                        if not existing_by_imdb.digital_release_date and match.digital_release_date:
+                            existing_by_imdb.digital_release_date = match.digital_release_date
+                        match = existing_by_imdb
+
+            resolved_imdb_id = (raw.imdb_id or enriched_imdb or "").strip() or None
+            resolved_tmdb_id = raw.tmdb_id
+            is_new_movie = False
+
             if match:
                 movie = match
-                # Update movie fields if new richer data is provided
-                if not movie.imdb_id and raw.imdb_id:
-                    movie.imdb_id = raw.imdb_id
-                if not movie.tmdb_id and raw.tmdb_id:
-                    movie.tmdb_id = raw.tmdb_id
+                # Update movie fields if new richer data is provided (avoid unique index collisions)
+                if not movie.imdb_id and resolved_imdb_id and resolved_imdb_id not in matcher.by_imdb:
+                    movie.imdb_id = resolved_imdb_id
+                if not movie.tmdb_id and resolved_tmdb_id is not None and resolved_tmdb_id not in matcher.by_tmdb:
+                    movie.tmdb_id = resolved_tmdb_id
                 if not movie.original_title and orig_title:
                     movie.original_title = orig_title
                 if not movie.year and year:
@@ -173,12 +224,11 @@ class PipelineRunner:
                 # Digital release date
                 if not movie.digital_release_date and raw.official_digital_date:
                     movie.digital_release_date = raw.official_digital_date
-
             else:
-                # Create brand new movie
+                # Create brand new movie using enriched IDs when available
                 movie_id = Movie.generate_id(
-                    imdb_id=raw.imdb_id,
-                    tmdb_id=raw.tmdb_id,
+                    imdb_id=resolved_imdb_id,
+                    tmdb_id=resolved_tmdb_id,
                     title=title,
                     year=year,
                 )
@@ -193,8 +243,8 @@ class PipelineRunner:
                     genres=raw.metadata.get("genres") or [],
                     countries=raw.metadata.get("countries") or [],
                     runtime=raw.metadata.get("runtime"),
-                    imdb_id=raw.imdb_id,
-                    tmdb_id=raw.tmdb_id,
+                    imdb_id=resolved_imdb_id,
+                    tmdb_id=resolved_tmdb_id,
                     imdb_rating=raw.metadata.get("imdb_rating"),
                     imdb_vote_count=raw.metadata.get("imdb_vote_count"),
                     tmdb_rating=raw.metadata.get("tmdb_rating"),
@@ -206,31 +256,31 @@ class PipelineRunner:
                     first_detected_at=start_time.isoformat(),
                     last_updated_at=start_time.isoformat(),
                 )
-                matcher.register(movie)
-                new_movies.append(movie)
+                is_new_movie = True
 
-            # Auto-enrich movie with poster and IMDb metadata if missing
-            if not movie.poster or not movie.imdb_id:
-                cinemeta_src = next((s for s in self.sources if isinstance(s, CinemetaSource)), None)
-                if cinemeta_src:
-                    query_name = orig_title or title
-                    if query_name and "/" in query_name:
-                        # Take the English title component
-                        query_name = [p.strip() for p in query_name.split("/") if p.strip()][-1]
-                    enrich = cinemeta_src.search_movie(query_name, year=year)
-                    if enrich:
-                        if not movie.poster and enrich.get("poster"):
-                            movie.poster = enrich["poster"]
-                        if not movie.imdb_id and enrich.get("imdb_id"):
-                            movie.imdb_id = enrich["imdb_id"]
-                        if movie.imdb_rating is None and enrich.get("imdb_rating") is not None:
-                            movie.imdb_rating = enrich["imdb_rating"]
-                        if not movie.overview and enrich.get("overview"):
-                            movie.overview = enrich["overview"]
-                        if not movie.genres and enrich.get("genres"):
-                            movie.genres = enrich["genres"]
-                        if not movie.countries and enrich.get("countries"):
-                            movie.countries = enrich["countries"]
+            # Apply remaining Cinemeta enrichment fields
+            if enrich:
+                if not movie.poster and enrich.get("poster"):
+                    movie.poster = enrich["poster"]
+                if not movie.imdb_id and enriched_imdb and enriched_imdb not in matcher.by_imdb:
+                    movie.imdb_id = enriched_imdb
+                if movie.imdb_rating is None and enrich.get("imdb_rating") is not None:
+                    movie.imdb_rating = enrich["imdb_rating"]
+                if not movie.overview and enrich.get("overview"):
+                    movie.overview = enrich["overview"]
+                if not movie.genres and enrich.get("genres"):
+                    movie.genres = enrich["genres"]
+                if not movie.countries and enrich.get("countries"):
+                    movie.countries = enrich["countries"]
+
+            # Normalize genres to canonical Russian labels
+            if movie.genres:
+                movie.genres = normalize_genres(movie.genres)
+
+            # Keep matcher indexes in sync with finalized imdb_id/tmdb_id
+            matcher.register(movie)
+            if is_new_movie:
+                new_movies.append(movie)
 
             # Ensure synopsis is in Russian if possible
             if movie.overview:

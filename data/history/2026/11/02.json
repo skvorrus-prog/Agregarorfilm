@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/imbX2GqQgeX1mAKI297qHdxRlMa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/oQyFYI8HdaKkB1gNaehbs8D0dIP.jpg",
       "genres": [
-        "мелодрама"
+        "Мелодрама"
       ],
       "countries": [],
       "runtime": 86,
@@ -77,8 +77,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODQ3ODM4YzAtMzg3Yi00YWE3LWEwYTktNDJiMDk0YTU3MTk2XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/bL2mZNrVdeNNOICyuFfPJq7YA4s.jpg",
       "genres": [
-        "Action",
-        "Horror"
+        "Боевик",
+        "Ужасы"
       ],
       "countries": [
         "Australia"
@@ -174,9 +174,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOGZjZWI1NTItOGUwZC00YWZkLWIxZWEtNzE2ZTIxODdjNmZmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Horror",
-        "Sci-Fi"
+        "Боевик",
+        "Ужасы",
+        "Фантастика"
       ],
       "countries": [
         "Germany, United States"
@@ -723,7 +723,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYzQ0MTI0MmEtZTVmOS00NzBmLTlkNjEtNWRmOGQzZjE2ZGVhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "United States, Italy"

@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/icc9FNUr4jSv80QpoxGLQhxGu0q.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b4WXm5ahmtubYXy3wqHUG2nUKoM.jpg",
       "genres": [
-        "боевик",
-        "триллер"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -83,9 +83,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/vGZQCEnZpf0dLDW0Ok39uYl1aKG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8oBOvMTnzsKlalLzOq02qlASGe8.jpg",
       "genres": [
-        "комедия",
-        "ужасы",
-        "триллер"
+        "Комедия",
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "Australia"
@@ -157,9 +157,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/a25CyXmPJx6SrVFA9yirJTL9iAH.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/4pXBWLKMew7Xmtq3OgMQxTHp060.jpg",
       "genres": [
-        "драма",
-        "криминал",
-        "история"
+        "Драма",
+        "Криминал",
+        "История"
       ],
       "countries": [
         "Argentina"
@@ -231,8 +231,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/8JDJWhPU2rfTal8xkESkxnZb5q0.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/1lN0J2L4j0U2gtwZtfjET5tYbtc.jpg",
       "genres": [
-        "драма",
-        "мелодрама"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "Turkey"
@@ -303,7 +303,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNjFmZjE5ZDAtOTYxYi00M2U2LWI2YWEtZjM5NTQyMDA2ZjNmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5JfVDRXXWw9iF1UERjd4QTdlCow.jpg",
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "United Kingdom"

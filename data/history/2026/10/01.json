@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/cfHUMXmEDHmY7NYEUVsfvcqBVrD.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/i39M5xz57fEkPLtuiAXqWwMNMyN.jpg",
       "genres": [
-        "боевик",
-        "триллер"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -83,8 +83,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/4nQD7STEWNYW2cKldZQZRrYri90.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/e20V500lJHkQbf1iGet34Jc5h8r.jpg",
       "genres": [
-        "комедия",
-        "драма"
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "Saudi Arabia"
@@ -155,9 +155,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/jPKQThX15zNRaYdbEhmnJEjGjWT.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uwCrmXg12dZ39lsgAzp1kU6oji9.jpg",
       "genres": [
-        "комедия",
-        "приключения",
-        "семейный"
+        "Комедия",
+        "Приключения",
+        "Семейный"
       ],
       "countries": [
         "Russia"
@@ -229,9 +229,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/uaSZiH6yoGaVJcqzKtrfSkqDuHX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/zii3j8dk78586q5yb9Ga9Lls0Tq.jpg",
       "genres": [
-        "мелодрама",
-        "комедия",
-        "драма"
+        "Мелодрама",
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -303,9 +303,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/3fdv5xqNjUrhtv4nKRaHTE5dXJK.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8Tw90S4hVrvUoqmQWDoO6U4toZT.jpg",
       "genres": [
-        "боевик",
-        "криминал",
-        "триллер"
+        "Боевик",
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "United States of America"
@@ -377,10 +377,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/cpgLuRAT8SW7YiZaBYUGZ43GiLL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rJT7ARv4G2sr1uTZnBEUSigg1hf.jpg",
       "genres": [
-        "мультфильм",
-        "боевик",
-        "приключения",
-        "фэнтези"
+        "Мультфильм",
+        "Боевик",
+        "Приключения",
+        "Фэнтези"
       ],
       "countries": [
         "China"
@@ -489,9 +489,9 @@
       "poster": "https://images.metahub.space/poster/small/tt31195136/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
+        "Боевик",
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "Canada, United States"
@@ -551,8 +551,8 @@
       "poster": "https://images.metahub.space/poster/small/tt21191806/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Comedy"
+        "Боевик",
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -660,9 +660,9 @@
       "poster": "https://images.metahub.space/poster/small/tt6019206/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
+        "Боевик",
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -722,8 +722,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYTc4NGFlYjMtOWZmZC00NzJiLTk2NDUtNWJmMjgyNDIwMWYwXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Thriller"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom"
@@ -783,9 +783,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMzk2YzRjYmItNTA5Mi00ODczLTljYzUtOWE1ZDFkODhlZWJlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
+        "Ужасы",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States, Canada"
@@ -845,7 +845,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDhjZjYyZGEtZjczYy00MGYyLWExNjYtMTU1NjkzNmRkZjcwXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "War"
+        "Военный"
       ],
       "countries": [
         "United Kingdom"
@@ -1121,8 +1121,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BN2MzZDk2Y2ItYzNiZS00Y2Y3LTg2NzYtMmI3NmI4NGFhYzBmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Romance"
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "United Kingdom, United States"

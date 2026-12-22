@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/2bKGy1SoXZEUa69HRSy51rVM5KF.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/eJ4vMJJlnxnKqdJCBDXvNmE0LVp.jpg",
       "genres": [
-        "ужасы",
-        "комедия"
+        "Ужасы",
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -117,7 +117,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/r7rSQjPEodbeebUkFtMjcH6yGG8.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aLBjCSSbdzPPhwTp0SksKuevSlQ.jpg",
       "genres": [
-        "боевик"
+        "Боевик"
       ],
       "countries": [
         "United States of America"
@@ -220,7 +220,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/kejOti7YfpTr88Y4fWnd3UVDr8e.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America"
@@ -323,10 +323,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/pT9RIHf4K9OyOB3eqYj97E5h0YA.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/v0T74v8LPZBSL247oGeTOp06tnm.jpg",
       "genres": [
-        "мультфильм",
-        "боевик",
-        "детектив",
-        "криминал"
+        "Мультфильм",
+        "Боевик",
+        "Детектив",
+        "Криминал"
       ],
       "countries": [
         "Japan"
@@ -435,9 +435,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOTZiZTUyMTYtYWZmMS00MDgzLWJjMGItYTNkNGY3OTYzOTJlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Sci-Fi",
-        "Thriller"
+        "Боевик",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -521,9 +521,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOTU2OGFhYjktNDJhMC00NmU5LWE1OWItNzg5ODU1MzdmNTZkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
+        "Боевик",
+        "Приключения",
+        "Фантастика"
       ],
       "countries": [
         "United States, Hungary, Spain, China"
@@ -583,9 +583,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYTg0MWVmMTAtZWZkNS00ZjM3LTkxODgtMDQzZjJiYWNjZDUzXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "History",
-        "Mystery"
+        "Драма",
+        "История",
+        "Детектив"
       ],
       "countries": [
         "Japan"
@@ -645,8 +645,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNTVhYjgzNTMtOTJhZC00NzY1LWI3MDgtMDQ2N2UzMTdjMDZkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Fantasy",
-        "Drama"
+        "Фэнтези",
+        "Драма"
       ],
       "countries": [
         "South Korea"
@@ -778,9 +778,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTgwNTI3OTczOV5BMl5BanBnXkFtZTcwMTM3MTUyMw@@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Mystery",
-        "Romance"
+        "Драма",
+        "Детектив",
+        "Мелодрама"
       ],
       "countries": [
         "Argentina, Spain"

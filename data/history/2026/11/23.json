@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "Italy"
@@ -81,8 +81,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
       "genres": [
-        "мелодрама",
-        "комедия"
+        "Мелодрама",
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -225,8 +225,8 @@
       "poster": "https://images.metahub.space/poster/small/tt43669175/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Comedy"
+        "Боевик",
+        "Комедия"
       ],
       "countries": [
         "South Korea"

@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/rAHQviBq8Fxi20hNtHPGLnr4L0f.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5P6jYac8MjxyIh0m9JO4K7MUeUc.jpg",
       "genres": [
-        "боевик",
-        "драма",
-        "мелодрама"
+        "Боевик",
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "India"
@@ -85,9 +85,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/8gfs5OsGINENFAl0h1XZPNup9lI.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jLncLuPE5kOascGrvN39jgQHVJT.jpg",
       "genres": [
-        "мелодрама",
-        "комедия",
-        "драма"
+        "Мелодрама",
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -159,9 +159,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/o31KZEt6ubk1RaaipRGKvCnLdVT.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/1RhfevWmWCVHtEqxWBEjPOC5KG1.jpg",
       "genres": [
-        "ужасы",
-        "фантастика",
-        "триллер"
+        "Ужасы",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United States of America"
@@ -257,8 +257,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/5ae4v1W4hyAclTJw97aIAmr6OAE.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8fN4YSYUOAlYmUcqzGCuztaXms6.jpg",
       "genres": [
-        "комедия",
-        "мелодрама"
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "Mexico"

@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/lGR08nCKFPzaugkTmPI2CswgA3O.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
       "genres": [
-        "драма",
-        "семейный"
+        "Драма",
+        "Семейный"
       ],
       "countries": [
         "United States"
@@ -354,9 +354,9 @@
       "poster": "https://images.metahub.space/poster/small/tt36413910/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg",
       "genres": [
-        "History",
-        "Drama",
-        "War"
+        "История",
+        "Драма",
+        "Военный"
       ],
       "countries": [
         "United States"
@@ -578,9 +578,9 @@
       "poster": "https://images.metahub.space/poster/small/tt1674782/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Family"
+        "Боевик",
+        "Драма",
+        "Семейный"
       ],
       "countries": [
         "United States, Canada"
@@ -640,8 +640,8 @@
       "poster": "https://images.metahub.space/poster/small/tt11057302/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Thriller"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "United States, Mexico, Canada"
@@ -725,8 +725,8 @@
       "poster": "https://images.metahub.space/poster/small/tt37510326/img",
       "backdrop": null,
       "genres": [
-        "Biography",
-        "Drama"
+        "Биография",
+        "Драма"
       ],
       "countries": [
         "United States"

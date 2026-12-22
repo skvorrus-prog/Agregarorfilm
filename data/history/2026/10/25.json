@@ -11,9 +11,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMWUyY2UyNjgtYTg5MC00MDZmLWE1MzEtZmU2YWE2ZTMzMjUwXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
+        "Комедия",
+        "Драма",
+        "Фэнтези"
       ],
       "countries": [
         "United States"
@@ -728,7 +728,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BM2I0NmI3MWEtZWQzYy00MTZlLWI0YmItODVhYTgxZTI0OTdkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Thriller"
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -812,9 +812,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMGIzOGQ1YzctMTEzOC00Nzg0LWFkYWUtYzUwZDIzZmYyMjM0XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "War",
-        "Fantasy",
-        "Action"
+        "Военный",
+        "Фэнтези",
+        "Боевик"
       ],
       "countries": [
         "Canada"

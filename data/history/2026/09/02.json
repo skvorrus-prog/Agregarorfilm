@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/3pnlJjsGtrUp3cPEOLzkR0sPQAK.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/iBik58vWTbO3s9GgUW86v7fYqfZ.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America",
@@ -83,11 +83,11 @@
       "poster": "https://image.tmdb.org/t/p/w500/mCMr05iE51FGjecrJTyJeI74nT2.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
       "genres": [
-        "мультфильм",
-        "фантастика",
-        "приключения",
-        "семейный",
-        "боевик"
+        "Мультфильм",
+        "Фантастика",
+        "Приключения",
+        "Семейный",
+        "Боевик"
       ],
       "countries": [
         "United States of America"
@@ -161,9 +161,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYzgzYzVhY2QtNjIzNi00Zjk5LWE1ZmQtYmJkNGY3YmExNDdlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jzBWExXacS33rMQ2zLBrqIVweyG.jpg",
       "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
+        "Боевик",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom"

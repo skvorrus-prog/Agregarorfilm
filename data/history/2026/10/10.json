@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/cdfBGRBphX73nvY7xiWO24nUYou.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/y7MAACYHqkrYROAz0sRD3AIYs74.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [],
       "runtime": 0,
@@ -77,7 +77,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYWQ5ZDQ5YWQtMThiMS00MGM4LTk2NjktYTllYzg2NTRiNTMxXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States, Canada"
@@ -137,9 +137,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNGIyYjQyYzYtZDA0Ni00ZWJiLTk0YzQtNTQ5MzVjZWQyZGJhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
+        "Комедия",
+        "Драма",
+        "Семейный"
       ],
       "countries": [
         "United States"
@@ -271,9 +271,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BN2MzMDg4MmUtMzAyZS00YTU2LWE2OTgtYjhhNmJhZGExNzYxXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Family",
-        "Fantasy"
+        "Приключения",
+        "Семейный",
+        "Фэнтези"
       ],
       "countries": [
         "United States, Finland, United Kingdom"
@@ -333,9 +333,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMDNlNzQ5NDAtYTdlZC00YTRiLTg0ZWUtMmY5NWYyNzdiYTYyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Drama",
-        "History"
+        "Приключения",
+        "Драма",
+        "История"
       ],
       "countries": [
         "Italy, Greece, United Kingdom, France"
@@ -395,9 +395,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BN2ZhMGU1MTItMzBkMi00MjZmLWI2MDQtMWE1ODNjMWFhZjY4XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Crime",
-        "Drama"
+        "Боевик",
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "Hong Kong, China"
@@ -505,7 +505,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTg1NzkyOGUtYjJhYS00MzBkLTgwZGQtYWRhN2RjNTJmNTdkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States, Canada, United Kingdom, Argentina"
@@ -613,7 +613,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNDVhZDcwMDgtMTU3Yi00MjI2LTkzNTUtZDY4ZDJiNjYwYWFhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "Thailand"

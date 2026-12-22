@@ -11,9 +11,9 @@
       "poster": "https://images.metahub.space/poster/small/tt30825738/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Family"
+        "Боевик",
+        "Приключения",
+        "Семейный"
       ],
       "countries": [
         "United States"
@@ -80,9 +80,9 @@
       "poster": "https://images.metahub.space/poster/small/tt37287335/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Romance",
-        "Thriller"
+        "Ужасы",
+        "Мелодрама",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -173,9 +173,9 @@
       "poster": "https://images.metahub.space/poster/small/tt34895535/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nwkfCcHIqzo5H4rsG4ug5AVdGZM.jpg",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
+        "Комедия",
+        "Драма",
+        "Музыка"
       ],
       "countries": [
         "США"
@@ -246,8 +246,8 @@
       "poster": "https://images.metahub.space/poster/small/tt35672862/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "США"

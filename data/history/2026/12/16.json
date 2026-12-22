@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United Kingdom"
@@ -81,7 +81,7 @@
       "poster": "https://images.metahub.space/poster/small/tt38884617/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -300,7 +300,7 @@
       "poster": "https://images.metahub.space/poster/small/tt45862036/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "South Africa"
@@ -394,8 +394,8 @@
       "poster": "https://images.metahub.space/poster/small/tt34374553/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom, Ireland, United States"
@@ -605,7 +605,7 @@
       "poster": "https://images.metahub.space/poster/small/tt49692210/img",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "United States"
@@ -721,8 +721,8 @@
       "poster": "https://images.metahub.space/poster/small/tt11995650/img",
       "backdrop": null,
       "genres": [
-        "Biography",
-        "Drama"
+        "Биография",
+        "Драма"
       ],
       "countries": [
         "United States"

@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/z9z9e5HgOTPuFVIVhxnHnbk89U2.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/n6TYhOl8NYSoIl8q6dI16IZiodB.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United Kingdom"
@@ -81,7 +81,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/7MCnV8wb1tODOrM8NmWAuPWm40Y.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6QdbhPXNVFJ3cVCCFscOulC3Bpa.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "Spain"
@@ -151,8 +151,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/u5d1XekcchKfxx3RAQVzkEkFMng.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ouEdGbvYnhAnHJYLYDkISs3X9yJ.jpg",
       "genres": [
-        "фантастика",
-        "триллер"
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "Canada"

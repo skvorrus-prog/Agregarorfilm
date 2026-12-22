@@ -11,9 +11,9 @@
       "poster": "https://images.metahub.space/poster/small/tt32565993/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Family",
-        "Mystery"
+        "Комедия",
+        "Семейный",
+        "Детектив"
       ],
       "countries": [
         "United Kingdom, United States"
@@ -80,9 +80,9 @@
       "poster": "https://images.metahub.space/poster/small/tt35298123/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
       "genres": [
-        "Comedy",
-        "Horror",
-        "Romance"
+        "Комедия",
+        "Ужасы",
+        "Мелодрама"
       ],
       "countries": [
         "Canada, United Kingdom, United States"
@@ -186,9 +186,9 @@
       "poster": "https://images.metahub.space/poster/small/tt8036976/img",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Horror",
-        "Thriller"
+        "Приключения",
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "США"

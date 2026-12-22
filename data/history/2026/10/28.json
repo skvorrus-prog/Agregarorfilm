@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/duZIrDULyk3PBIxoUmKXm3uqlBv.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/q90G7OV76xR7NOHu8m19iaudHO1.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United Kingdom",
@@ -85,7 +85,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/hJcGJLi34zE4RhzsiDR6f7pw50K.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United Kingdom"
@@ -328,7 +328,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNzhkYjNjNjQtZmRmYy00MWM5LWIwMDMtYWE2NzFkYjI3MDJiXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "Japan"
@@ -441,9 +441,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTA0OTQwMTIxNzheQTJeQWpwZ15BbWU4MDQ1MzI3OTMy._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Sci-Fi",
-        "Thriller"
+        "Боевик",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United States, Hong Kong, United Arab Emirates, United Kingdom"
@@ -503,7 +503,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMzNkOTQzZTUtOWFhOS00NmYxLWI3NWEtNDFmYmE0YmE4NWFjXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Romance"
+        "Мелодрама"
       ],
       "countries": [],
       "runtime": null,
@@ -561,8 +561,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMzA0MzRiZDgtODZkMy00MDZiLWE4MDMtZjRkMTgwOTU3MjIxXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Mystery"
+        "Комедия",
+        "Детектив"
       ],
       "countries": [
         "Italy"
@@ -646,7 +646,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjkxZjA5NTgtY2Y0NC00ZWExLTk4ODctNWJjNDczZTlhZGYzXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "United States"

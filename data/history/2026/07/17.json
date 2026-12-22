@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/6K6AOzltCpLPj5P2JjWWbfw2gvO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/q5L3aXchoCgwbZbwWl5FjhGmuYs.jpg",
       "genres": [
-        "драма"
+        "Драма"
       ],
       "countries": [
         "Germany"
@@ -81,8 +81,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/1BcChw4KSnOhrQRvoRdIaEnW3kz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wG6yUcgv4xaj64KX7SSPEwBGXW0.jpg",
       "genres": [
-        "мелодрама",
-        "драма"
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "United Kingdom"
@@ -153,10 +153,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/mLooJ8vkOKzKiLhHQ6foYzedZtg.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
       "genres": [
-        "фэнтези",
-        "телевизионный фильм",
-        "семейный",
-        "приключения"
+        "Фэнтези",
+        "ТВ-фильм",
+        "Семейный",
+        "Приключения"
       ],
       "countries": [
         "United States of America"
@@ -229,8 +229,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/A1dZIibysmc8fi5W4q18oJ2aSo4.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/zMlGEj11wRFdvu5riJJ5nekPo94.jpg",
       "genres": [
-        "ужасы",
-        "триллер"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [],
       "runtime": 82,
@@ -297,7 +297,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/sAA2mjpYJFAKydtzG4P4aHC4mZk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wPSOPYy2fV62GjeXpVdKyweZGZu.jpg",
       "genres": [
-        "триллер"
+        "Триллер"
       ],
       "countries": [
         "United States of America",

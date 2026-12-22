@@ -11,8 +11,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZGQ2ODE0M2QtODUzMS00OGIyLTlmZWItZGMwM2E2MDg5YWUxXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Sci-Fi"
+        "Драма",
+        "Фантастика"
       ],
       "countries": [
         "China, France, United States"
@@ -96,9 +96,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOGYyZGExZTMtNjBmNC00Y2E2LThlYmUtZTkyNDVjZjFmODljXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Crime",
-        "Drama"
+        "Боевик",
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -230,9 +230,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOThjZGM1Y2QtYTZmOS00NGE3LTk0MjEtMWM2Y2QyM2VkMmE3XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Боевик",
+        "Приключения",
+        "Драма"
       ],
       "countries": [
         "United Kingdom, United States"
@@ -755,9 +755,9 @@
       "poster": "https://images.metahub.space/poster/small/tt35892608/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
+        "Ужасы",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "Canada"
@@ -841,8 +841,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMzZhYjA3M2MtZWJiMC00NDJlLWIxN2YtMmMwZDc3Y2ZiYjQxXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Thriller"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom"
@@ -902,7 +902,7 @@
       "poster": "https://live.metahub.space/poster/small/tt49058294/img",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [],
       "runtime": null,

@@ -11,10 +11,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/n1TVnpjkThUC8lXCT2j1jTGFYV4.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/79XkQmZWbMvPNLZfRcwwssXGwRj.jpg",
       "genres": [
-        "приключения",
-        "боевик",
-        "драма",
-        "фантастика"
+        "Приключения",
+        "Боевик",
+        "Драма",
+        "Фантастика"
       ],
       "countries": [
         "United Kingdom"
@@ -87,9 +87,9 @@
       "poster": "https://images.metahub.space/poster/small/tt34798706/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
+        "Комедия",
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "United Kingdom"
@@ -149,9 +149,9 @@
       "poster": "https://images.metahub.space/poster/small/tt9219630/img",
       "backdrop": null,
       "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
+        "Криминал",
+        "Триллер",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -259,9 +259,9 @@
       "poster": "https://images.metahub.space/poster/small/tt27775403/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
+        "Боевик",
+        "Комедия",
+        "Криминал"
       ],
       "countries": [
         "United States, United Kingdom"

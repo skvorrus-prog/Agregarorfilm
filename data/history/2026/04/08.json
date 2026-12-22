@@ -1,36 +1,36 @@
 {
   "date": "2026-04-08",
-  "count": 5,
+  "count": 4,
   "movies": [
     {
-      "id": "m_2001f6fc1470",
+      "id": "tt6933238",
       "title": "Унабомбер",
-      "original_title": "Unabomber",
+      "original_title": "Unabom",
       "year": 2026,
-      "overview": "Теодо́р Джон (Тед) Качи́нский — американский математик, социальный критик, философ и террорист, известный своей кампанией по рассылке бомб почтой.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMDE2ODhlNTUtYjdiOS00OTlmLTg5OGMtMGNjZWZmNWE4MGJiXkEyXkFqcGc@._V1_SX250.jpg",
-      "backdrop": null,
+      "overview": "Студент Гарварда становится Унабомбером после психологических экспериментов. Годы спустя преследование агента ФБР показывает, как его прошлое сформировало его смертельную кампанию, которая убила 3 и ранила 23 человека в 1978-1995 годах.",
+      "poster": "https://images.metahub.space/poster/small/tt6933238/img",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
       "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Криминал",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "United States"
       ],
-      "runtime": null,
+      "runtime": 101,
       "imdb_id": "tt6933238",
-      "tmdb_id": null,
-      "imdb_rating": null,
+      "tmdb_id": 1492640,
+      "imdb_rating": 6.2,
       "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
+      "tmdb_rating": 6.6,
+      "tmdb_vote_count": 393,
+      "popularity": 70.6957,
+      "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-04-08",
       "first_detected_at": "2026-09-28T19:43:56.728164+00:00",
-      "last_updated_at": "2026-09-30T22:03:09.176200+00:00",
+      "last_updated_at": "2026-10-02T09:43:18.085190+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -39,8 +39,44 @@
       "has_ru_audio": true,
       "events": [
         {
-          "id": "17ffb47ec20275db",
-          "movie_id": "m_2001f6fc1470",
+          "id": "d89d991d17c4c3b0",
+          "movie_id": "tt6933238",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-09-25",
+          "detected_at": "2026-10-02T09:42:14.013589+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Унабомбер",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Драма на основе реальных событий о том, как Тед Качинский превращается из гарвадского вундеркинда и предмета исследований в Унабомбера, разыскиваемого ФБР.",
+            "poster": "https://image.tmdb.org/t/p/w500/2cG4kY2k5AWC7y2i3IMb6LsBpat.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
+            "genres": [
+              "триллер",
+              "драма",
+              "криминал"
+            ],
+            "countries": [
+              "United States of America"
+            ],
+            "runtime": 101,
+            "popularity": 164.998,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.71,
+            "tmdb_vote_count": 255,
+            "theatrical_release_date": "2026-09-25",
+            "digital_release_date": "2026-09-25"
+          }
+        },
+        {
+          "id": "5d7f10bdcdc0871d",
+          "movie_id": "tt6933238",
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-09-28T17:30:00+00:00",
@@ -63,8 +99,39 @@
           }
         },
         {
-          "id": "091b6367d89b56c6",
-          "movie_id": "m_2001f6fc1470",
+          "id": "5bdfdd767f89643c",
+          "movie_id": "tt6933238",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-09-28T19:43:56.728164+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Unabom (2026)",
+          "details": {
+            "title": "Unabom",
+            "year": 2026,
+            "overview": "A Harvard student becomes the Unabomber after psychological experiments. Years later, an FBI agent's pursuit reveals how his past shaped his deadly campaign that killed 3 and injured 23 from 1978-1995.",
+            "poster": "https://images.metahub.space/poster/small/tt6933238/img",
+            "genres": [
+              "Crime",
+              "Drama",
+              "Thriller"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": null,
+            "runtime": null
+          }
+        },
+        {
+          "id": "c8e70d861c93aa25",
+          "movie_id": "tt6933238",
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-09-29T05:21:48+00:00",
@@ -87,8 +154,8 @@
           }
         },
         {
-          "id": "a2313863c7c945c0",
-          "movie_id": "m_2001f6fc1470",
+          "id": "fdc50e087964f93b",
+          "movie_id": "tt6933238",
           "event_type": "UHD_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-09-30T13:22:59+00:00",
@@ -111,8 +178,8 @@
           }
         },
         {
-          "id": "eae67a32f31e0ca6",
-          "movie_id": "m_2001f6fc1470",
+          "id": "0c780ed0d91f42e5",
+          "movie_id": "tt6933238",
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-09-30T16:59:46+00:00",
@@ -145,8 +212,8 @@
       "poster": "https://images.metahub.space/poster/small/tt33100314/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Drama"
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -212,9 +279,9 @@
       "poster": "https://images.metahub.space/poster/small/tt27681354/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
+        "Боевик",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom, United States"
@@ -273,111 +340,6 @@
       ]
     },
     {
-      "id": "tt6933238",
-      "title": "Unabom",
-      "original_title": "Unabom",
-      "year": 2026,
-      "overview": "Студент Гарварда становится Унабомбером после психологических экспериментов. Годы спустя преследование агента ФБР показывает, как его прошлое сформировало его смертельную кампанию, которая убила 3 и ранила 23 человека в 1978-1995 годах.",
-      "poster": "https://images.metahub.space/poster/small/tt6933238/img",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "runtime": 101,
-      "imdb_id": "tt6933238",
-      "tmdb_id": 1492640,
-      "imdb_rating": 6.2,
-      "imdb_vote_count": null,
-      "tmdb_rating": 6.6,
-      "tmdb_vote_count": 393,
-      "popularity": 70.6957,
-      "popularity_source": "TMDB",
-      "theatrical_release_date": null,
-      "digital_release_date": "2026-04-08",
-      "first_detected_at": "2026-09-28T19:43:56.728164+00:00",
-      "last_updated_at": "2026-10-02T09:43:18.085190+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "d89d991d17c4c3b0",
-          "movie_id": "tt6933238",
-          "event_type": "DIGITAL_PREMIERE",
-          "source_name": "TMDB",
-          "source_release_date": "2026-09-25",
-          "detected_at": "2026-10-02T09:42:14.013589+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "Унабомбер",
-          "details": {
-            "quality": "WEB-DL",
-            "overview": "Драма на основе реальных событий о том, как Тед Качинский превращается из гарвадского вундеркинда и предмета исследований в Унабомбера, разыскиваемого ФБР.",
-            "poster": "https://image.tmdb.org/t/p/w500/2cG4kY2k5AWC7y2i3IMb6LsBpat.jpg",
-            "backdrop": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
-            "genres": [
-              "триллер",
-              "драма",
-              "криминал"
-            ],
-            "countries": [
-              "United States of America"
-            ],
-            "runtime": 101,
-            "popularity": 164.998,
-            "popularity_source": "TMDB",
-            "tmdb_rating": 6.71,
-            "tmdb_vote_count": 255,
-            "theatrical_release_date": "2026-09-25",
-            "digital_release_date": "2026-09-25"
-          }
-        },
-        {
-          "id": "5bdfdd767f89643c",
-          "movie_id": "tt6933238",
-          "event_type": "RELEASE_DETECTED",
-          "source_name": "Cinemeta",
-          "source_release_date": null,
-          "detected_at": "2026-09-28T19:43:56.728164+00:00",
-          "quality": "unknown",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "Unabom (2026)",
-          "details": {
-            "title": "Unabom",
-            "year": 2026,
-            "overview": "A Harvard student becomes the Unabomber after psychological experiments. Years later, an FBI agent's pursuit reveals how his past shaped his deadly campaign that killed 3 and injured 23 from 1978-1995.",
-            "poster": "https://images.metahub.space/poster/small/tt6933238/img",
-            "genres": [
-              "Crime",
-              "Drama",
-              "Thriller"
-            ],
-            "countries": [
-              "United States"
-            ],
-            "imdb_rating": null,
-            "runtime": null
-          }
-        }
-      ]
-    },
-    {
       "id": "tt33612209",
       "title": "The Devil Wears Prada 2",
       "original_title": "The Devil Wears Prada 2",
@@ -386,8 +348,8 @@
       "poster": "https://images.metahub.space/poster/small/tt33612209/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Drama"
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "США"

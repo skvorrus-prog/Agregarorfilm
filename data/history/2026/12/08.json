@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United Kingdom"
@@ -81,9 +81,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
       "genres": [
-        "военный",
-        "мелодрама",
-        "музыка"
+        "Военный",
+        "Мелодрама",
+        "Музыка"
       ],
       "countries": [
         "United States"
@@ -306,9 +306,9 @@
       "poster": "https://images.metahub.space/poster/small/tt35866986/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
+        "Боевик",
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -579,8 +579,8 @@
       "poster": "https://images.metahub.space/poster/small/tt11344566/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Mystery"
+        "Ужасы",
+        "Детектив"
       ],
       "countries": [
         "Mexico, United States"
@@ -664,8 +664,8 @@
       "poster": "https://images.metahub.space/poster/small/tt32792934/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Thriller"
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "United States, Romania, Australia, United Arab Emirates"
@@ -749,9 +749,9 @@
       "poster": "https://images.metahub.space/poster/small/tt2056785/img",
       "backdrop": null,
       "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
+        "Мультфильм",
+        "Приключения",
+        "Фэнтези"
       ],
       "countries": [
         "United States, United Kingdom, Canada"
@@ -818,8 +818,8 @@
       "poster": "https://images.metahub.space/poster/small/tt36749000/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Romance"
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "France"
@@ -927,8 +927,8 @@
       "poster": "https://images.metahub.space/poster/small/tt14371256/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Sci-Fi"
+        "Драма",
+        "Фантастика"
       ],
       "countries": [
         "United States, United Kingdom"
@@ -1114,9 +1114,9 @@
       "poster": "https://images.metahub.space/poster/small/tt14948432/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
+        "Боевик",
+        "Приключения",
+        "Комедия"
       ],
       "countries": [
         "Canada, United States"
@@ -1183,9 +1183,9 @@
       "poster": "https://images.metahub.space/poster/small/tt35511966/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "History",
-        "Musical"
+        "Драма",
+        "История",
+        "Мюзикл"
       ],
       "countries": [
         "Spain, France"

@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tEYYUC45t7nWITVt2PUZjh9foPE.jpg",
       "genres": [
-        "ужасы",
-        "триллер"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [],
       "runtime": 90,
@@ -79,8 +79,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
       "genres": [
-        "музыка",
-        "телевизионный фильм"
+        "Музыка",
+        "ТВ-фильм"
       ],
       "countries": [
         "United States"
@@ -151,8 +151,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/kAATwaStExqqeAWTEuC5xzdEGx4.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
       "genres": [
-        "драма",
-        "мелодрама"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "United States"
@@ -293,8 +293,8 @@
       "poster": "https://images.metahub.space/poster/small/tt38672581/img",
       "backdrop": null,
       "genres": [
-        "Thriller",
-        "Drama"
+        "Триллер",
+        "Драма"
       ],
       "countries": [
         "Sweden"
@@ -426,8 +426,8 @@
       "poster": "https://images.metahub.space/poster/small/tt32643830/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "Indonesia"
@@ -511,7 +511,7 @@
       "poster": "https://images.metahub.space/poster/small/tt34113961/img",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "Netherlands"
@@ -619,9 +619,9 @@
       "poster": "https://images.metahub.space/poster/small/tt33029380/img",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Comedy",
-        "Family"
+        "Приключения",
+        "Комедия",
+        "Семейный"
       ],
       "countries": [
         "France, Belgium"
@@ -777,8 +777,8 @@
       "poster": "https://images.metahub.space/poster/small/tt37522836/img",
       "backdrop": null,
       "genres": [
-        "TV Movie",
-        "Thriller"
+        "ТВ-фильм",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -838,10 +838,10 @@
       "poster": "https://images.metahub.space/poster/small/tt34375721/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "History",
-        "Drama",
-        "War"
+        "Боевик",
+        "История",
+        "Драма",
+        "Военный"
       ],
       "countries": [
         "Hungary"

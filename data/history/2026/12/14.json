@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
       "genres": [
-        "документальный",
-        "музыка"
+        "Документальный",
+        "Музыка"
       ],
       "countries": [
         "United States"
@@ -83,7 +83,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
       "genres": [
-        "музыка"
+        "Музыка"
       ],
       "countries": [
         "United Kingdom"
@@ -153,9 +153,9 @@
       "poster": "https://images.metahub.space/poster/small/tt13186604/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Боевик",
+        "Приключения",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -215,8 +215,8 @@
       "poster": "https://images.metahub.space/poster/small/tt34794183/img",
       "backdrop": null,
       "genres": [
-        "Crime",
-        "Drama"
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "France"
@@ -276,9 +276,9 @@
       "poster": "https://images.metahub.space/poster/small/tt34888646/img",
       "backdrop": null,
       "genres": [
-        "Biography",
-        "Drama",
-        "Music"
+        "Биография",
+        "Драма",
+        "Музыка"
       ],
       "countries": [
         "United States"
@@ -386,9 +386,9 @@
       "poster": "https://images.metahub.space/poster/small/tt5040012/img",
       "backdrop": null,
       "genres": [
-        "Fantasy",
-        "Horror",
-        "Mystery"
+        "Фэнтези",
+        "Ужасы",
+        "Детектив"
       ],
       "countries": [
         "United States"

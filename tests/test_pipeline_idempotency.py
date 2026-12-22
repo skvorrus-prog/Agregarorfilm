@@ -66,3 +66,79 @@ def test_pipeline_multi_run_idempotency():
             assert snap_data["movies"][0]["title"] == "Дэдпул и Росомаха"
 
         repo.close()
+
+
+def test_pipeline_enrichment_deduplicates_by_imdb_id():
+    """Two releases with different titles that enrich to the same IMDb ID must merge into one movie."""
+    from src.collectors.base import BaseSource, RawRelease, SourceResult
+    from src.collectors.cinemeta import CinemetaSource
+    from src.models.enums import PipelineStatus
+
+    class StubRSS(BaseSource):
+        def __init__(self):
+            super().__init__(name="ReleaseRSS")
+
+        def fetch_releases(self, date_from=None, date_to=None):
+            return SourceResult(
+                source_name=self.name,
+                status=PipelineStatus.SUCCESS,
+                items_count=2,
+                releases=[
+                    RawRelease(
+                        raw_title="Блеф / The Bluff (2026) WEB-DL",
+                        source_name="ReleaseRSS",
+                        parsed_title="Блеф",
+                        parsed_original_title="The Bluff",
+                        parsed_year=2026,
+                        metadata={"quality": "WEB-DL", "resolution": "1080p"},
+                    ),
+                    RawRelease(
+                        raw_title="Утёс / Cliff (2026) WEB-DL 2160p",
+                        source_name="ReleaseRSS",
+                        parsed_title="Утёс",
+                        parsed_original_title="Cliff",
+                        parsed_year=2026,
+                        metadata={"quality": "WEB-DL", "resolution": "2160p"},
+                    ),
+                ],
+            )
+
+    class StubCinemeta(CinemetaSource):
+        def fetch_releases(self, date_from=None, date_to=None):
+            return SourceResult(source_name=self.name, status=PipelineStatus.SUCCESS, items_count=0, releases=[])
+
+        def search_movie(self, title, year=None):
+            return {
+                "imdb_id": "tt14181714",
+                "poster": "https://example.com/poster.jpg",
+                "imdb_rating": 5.8,
+            }
+
+    with tempfile.TemporaryDirectory() as tmp_dir:
+        tmp = Path(tmp_dir)
+        settings = Settings(
+            base_dir=tmp,
+            data_dir=tmp / "data",
+            history_dir=tmp / "data" / "history",
+            website_dir=tmp / "website",
+            website_data_dir=tmp / "website" / "data",
+            database_path=tmp / "data" / "releases.db",
+            logs_dir=tmp / "logs",
+        )
+        repo = MovieRepository(settings.database_path)
+        runner = PipelineRunner(repository=repo, sources=[StubCinemeta(), StubRSS()], settings=settings)
+
+        res = runner.run()
+        assert res["status"] == "SUCCESS"
+        assert res["total_movies"] == 1
+        assert res["new_movies_count"] == 1
+
+        movies = repo.get_all_movies(load_events=True)
+        assert len(movies) == 1
+        assert movies[0].id == "tt14181714"
+        assert movies[0].imdb_id == "tt14181714"
+        assert movies[0].best_resolution == "2160p"
+        assert len(movies[0].events) == 2
+
+        repo.close()
+

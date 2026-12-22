@@ -51,3 +51,30 @@ def test_repository_save_and_retrieve():
         assert reloaded.first_detected_at == "2024-09-28T10:00:00Z"  # preserved!
 
         repo.close()
+
+
+def test_unique_imdb_and_tmdb_constraints():
+    import pytest
+    import sqlite3
+
+    with tempfile.TemporaryDirectory() as tmp_dir:
+        db_path = Path(tmp_dir) / "test.db"
+        repo = MovieRepository(db_path)
+
+        m1 = Movie(id="m_1", title="First", year=2026, imdb_id="tt9999999", tmdb_id=123456)
+        m2 = Movie(id="m_2", title="Second", year=2026, imdb_id="tt9999999")
+        m3 = Movie(id="m_3", title="Third", year=2026, tmdb_id=123456)
+        m4 = Movie(id="m_4", title="No IDs A", year=2026)
+        m5 = Movie(id="m_5", title="No IDs B", year=2026)
+
+        repo.save_movie(m1)
+        repo.save_movie(m4)
+        repo.save_movie(m5)  # multiple NULLs must be allowed
+
+        with pytest.raises(sqlite3.IntegrityError):
+            repo.save_movie(m2)
+        with pytest.raises(sqlite3.IntegrityError):
+            repo.save_movie(m3)
+
+        repo.close()
+

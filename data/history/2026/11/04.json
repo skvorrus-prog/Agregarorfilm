@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/zstBJatewUcaNVPICaIvLIel10X.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vwGjInWZImDB2AQnnrIt9775q6L.jpg",
       "genres": [
-        "документальный",
-        "музыка"
+        "Документальный",
+        "Музыка"
       ],
       "countries": [
         "France"
@@ -83,9 +83,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMmQ1ZDNiYWQtZWE2OS00YjllLThhYjUtOGI5YjFjMGZhMzk0XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
       "genres": [
-        "Family",
-        "Comedy",
-        "Drama"
+        "Семейный",
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "Canada"
@@ -257,8 +257,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/awpG3pnvPuOcfce76mSpS69NQ3E.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/iRIhPqqoUHiFBxn8oYf3gCQnaKk.jpg",
       "genres": [
-        "боевик",
-        "триллер"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "Australia"
@@ -425,7 +425,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNTIxY2M1YjMtNGQ5My00NTZiLTlhOGItNWIxNWY3YmQxNDhmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United Kingdom, United States"

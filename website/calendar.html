@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>📅 Календарь цифровых релизов — DIGITAL RELEASES</title>
   <meta name="description" content="Календарь выхода фильмов в цифровом качестве по дням и месяцам.">
+  <meta name="data-version" content="2dc2c55d5c23">
   <link rel="stylesheet" href="css/style.css?v=20261004-3">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" href="favicon.ico">
@@ -68,9 +69,11 @@
 
     async function init() {
       try {
+        const dataVersion = document.querySelector('meta[name="data-version"]')?.content || '';
+        const versionQuery = dataVersion ? `?v=${encodeURIComponent(dataVersion)}` : '';
         const [calResp, catResp] = await Promise.all([
-          fetch(`data/calendar.json?v=${Date.now()}`),
-          fetch(`data/catalog.json?v=${Date.now()}`)
+          fetch(`data/calendar.json${versionQuery}`),
+          fetch(`data/catalog.json${versionQuery}`)
         ]);
         const counts = await calResp.json();
         allMovies = await catResp.json();

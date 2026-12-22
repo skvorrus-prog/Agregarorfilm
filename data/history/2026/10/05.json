@@ -11,11 +11,11 @@
       "poster": "https://image.tmdb.org/t/p/w500/eRAMlD2MqqbilyMCpr2SCbgR4HH.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
       "genres": [
-        "мультфильм",
-        "приключения",
-        "семейный",
-        "фэнтези",
-        "комедия"
+        "Мультфильм",
+        "Приключения",
+        "Семейный",
+        "Фэнтези",
+        "Комедия"
       ],
       "countries": [
         "Canada",
@@ -91,9 +91,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMzJiN2UyZjgtMjQ3MS00MDhhLTg5ZDItZmVjMTU3MTcwNzE4XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Crime",
-        "Horror",
-        "Mystery"
+        "Криминал",
+        "Ужасы",
+        "Детектив"
       ],
       "countries": [
         "United States, Canada, United Kingdom, Yemen"
@@ -153,9 +153,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTY4YjM1OGItMDlmMi00OTU1LWEzM2MtZGMyZTQ1NzhiM2VhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
+        "Ужасы",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "Australia, United States"
@@ -558,9 +558,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
+        "Боевик",
+        "Приключения",
+        "Фантастика"
       ],
       "countries": [
         "United States, Canada, United Kingdom, Germany"
@@ -1563,8 +1563,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYTYzNzAxOWItYTYwMi00YWYwLWE2YTAtNjU4ZTJkZDcyN2ViXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Romance"
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "Italy"

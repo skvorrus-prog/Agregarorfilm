@@ -23,6 +23,11 @@ class Settings(BaseModel):
 
     app_timezone: str = Field(default_factory=lambda: os.getenv("APP_TIMEZONE", "UTC").strip())
     log_level: str = Field(default_factory=lambda: os.getenv("LOG_LEVEL", "INFO").strip())
+    site_base_url: str = Field(
+        default_factory=lambda: os.getenv(
+            "SITE_BASE_URL", "https://skvorrus-prog.github.io/Agregarorfilm"
+        ).strip().rstrip("/")
+    )
 
     def ensure_directories(self) -> None:
         """Creates necessary directory trees if they don't exist."""

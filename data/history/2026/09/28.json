@@ -11,9 +11,9 @@
       "poster": "https://images.metahub.space/poster/small/tt8816708/img",
       "backdrop": null,
       "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
+        "Мультфильм",
+        "Приключения",
+        "Семейный"
       ],
       "countries": [
         "Argentina, Germany, Spain, United Kingdom"
@@ -73,10 +73,10 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjA3OGRjMTgtYjVhNC00NzljLWFkNGMtMzk4NDQxMmI0NDMyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Adventure",
-        "Thriller"
+        "Боевик",
+        "Драма",
+        "Приключения",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -136,7 +136,7 @@
       "poster": "https://images.metahub.space/poster/small/tt32634330/img",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "China"
@@ -196,7 +196,7 @@
       "poster": "https://images.metahub.space/poster/small/tt23743490/img",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -280,9 +280,9 @@
       "poster": "https://images.metahub.space/poster/small/tt31193180/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Horror"
+        "Боевик",
+        "Драма",
+        "Ужасы"
       ],
       "countries": [
         "United States, Australia, Canada"
@@ -397,9 +397,9 @@
       "poster": "https://images.metahub.space/poster/small/tt5950044/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
+        "Боевик",
+        "Приключения",
+        "Фантастика"
       ],
       "countries": [
         "United States"
@@ -490,9 +490,9 @@
       "poster": "https://images.metahub.space/poster/small/tt27543632/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
+        "Драма",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -559,8 +559,8 @@
       "poster": "https://images.metahub.space/poster/small/tt26581740/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Mystery"
+        "Ужасы",
+        "Детектив"
       ],
       "countries": [
         "United States"
@@ -626,9 +626,9 @@
       "poster": "https://images.metahub.space/poster/small/tt5177120/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "War"
+        "Боевик",
+        "Комедия",
+        "Военный"
       ],
       "countries": [
         "United States, United Kingdom, Turkey"

@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nJjd0EHP5VPWTdGsere75SaSY4j.jpg",
       "genres": [
-        "ужасы",
-        "триллер"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -83,7 +83,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/ilFRKYUhsYyW0mpSifpFZmpR9yo.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/gwrGO8A61CtuxxurWjo3OAl1wcO.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America"
@@ -153,7 +153,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/v6JBUlm6nIYx3ixF38I5ZVpQZgq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
       "genres": [
-        "драма"
+        "Драма"
       ],
       "countries": [
         "Brazil"
@@ -223,9 +223,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/34eWzsWpZa17DqT8KeL5InlvRK7.jpg",
       "genres": [
-        "боевик",
-        "триллер",
-        "криминал"
+        "Боевик",
+        "Триллер",
+        "Криминал"
       ],
       "countries": [
         "United States of America"
@@ -441,9 +441,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/OiXyM1w9NxdV450GpV92B0YPMj.jpg",
       "genres": [
-        "драма",
-        "мелодрама",
-        "триллер"
+        "Драма",
+        "Мелодрама",
+        "Триллер"
       ],
       "countries": [
         "Spain",
@@ -517,11 +517,11 @@
       "poster": "https://image.tmdb.org/t/p/w500/2hXK5NBEWWfb06RWDI5Lv52gHZQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "genres": [
-        "мультфильм",
-        "фэнтези",
-        "комедия",
-        "семейный",
-        "приключения"
+        "Мультфильм",
+        "Фэнтези",
+        "Комедия",
+        "Семейный",
+        "Приключения"
       ],
       "countries": [
         "United States of America",
@@ -628,9 +628,9 @@
       "poster": "https://images.metahub.space/poster/small/tt20112746/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Horror",
-        "Sci-Fi"
+        "Комедия",
+        "Ужасы",
+        "Фантастика"
       ],
       "countries": [
         "Australia, United States"
@@ -690,8 +690,8 @@
       "poster": "https://images.metahub.space/poster/small/tt29870331/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -775,10 +775,10 @@
       "poster": "https://images.metahub.space/poster/small/tt30850718/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Thriller",
-        "Science Fiction",
-        "Drama"
+        "Боевик",
+        "Триллер",
+        "Фантастика",
+        "Драма"
       ],
       "countries": [],
       "runtime": null,
@@ -884,7 +884,7 @@
       "poster": "https://images.metahub.space/poster/small/tt33184695/img",
       "backdrop": null,
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -1016,8 +1016,8 @@
       "poster": "https://images.metahub.space/poster/small/tt8760666/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Romance"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "Netherlands, Belgium, France"

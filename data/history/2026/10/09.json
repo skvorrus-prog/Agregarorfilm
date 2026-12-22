@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/4liM7YBglVRk2UVuKsN7YQDmMpr.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/osHkvmg97Trv1QHVW1WIObbN1pu.jpg",
       "genres": [
-        "фэнтези",
-        "ужасы"
+        "Фэнтези",
+        "Ужасы"
       ],
       "countries": [
         "Canada"
@@ -83,8 +83,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/72ETmrsQGk8guVo1GV8Sf7EygOe.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/faJB8DXU0LXwq5ebMLj5drz8S4N.jpg",
       "genres": [
-        "криминал",
-        "триллер"
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -155,9 +155,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/uS8yoiA6NfsuYeOTbVfpem8Ib9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mpB4pgtUcc7rCLxvlknzCbAQQEE.jpg",
       "genres": [
-        "ужасы",
-        "музыка",
-        "триллер"
+        "Ужасы",
+        "Музыка",
+        "Триллер"
       ],
       "countries": [
         "United States of America",
@@ -231,7 +231,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMzFjYmM0NTQtM2ZkNS00ODUwLWI2Y2UtNTJkYThjM2RmODQ2XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
       "genres": [
-        "Action"
+        "Боевик"
       ],
       "countries": [
         "United States"
@@ -615,8 +615,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZmY3MmZiZjctOTgyYy00OGIxLTkwMDUtNDU3MGNkMGI3YWJlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tzoarEu7TsG959upiELyYPm5kO9.jpg",
       "genres": [
-        "Crime",
-        "Thriller"
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -831,8 +831,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
       "genres": [
-        "документальный",
-        "музыка"
+        "Документальный",
+        "Музыка"
       ],
       "countries": [
         "United Kingdom",
@@ -905,8 +905,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTg5M2ZjNjItZThiZi00NDFiLTg3NmYtMmFhZTkxZWQ2OWVmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "Australia, United States, Canada"
@@ -966,8 +966,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNDc5YjQwNTgtYzg4Yi00ZDRiLWE1YWItZTZhY2FhYjYwYjNiXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [],
       "runtime": null,
@@ -1025,7 +1025,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BM2VlZDk4Y2MtYzVlNC00NTY5LWI4YWEtOTBiMDZmYTQwZDRjXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States, France"
@@ -1205,9 +1205,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZWI5ZjM5ZjEtYWM4Yi00OTkyLThjMWEtYjgzNTczNjA3YTU1XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Криминал",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -1267,8 +1267,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOTk4MTVjZjctOTk1Zi00NGMzLThhM2YtNWRhMTgzMjgxYTNhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [],
       "runtime": null,
@@ -1374,9 +1374,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjY2M2ZlNmEtMzQzNS00ZjQ2LWFkMmYtOWMxZDAxZDFjYTNkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Comedy",
-        "Romance"
+        "Драма",
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "Argentina"
@@ -1436,8 +1436,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOGI5MzY4YjAtZjQ5NS00ZGI0LThkMzMtNjY1YzJjNDlhNmVmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Romance",
-        "Comedy"
+        "Мелодрама",
+        "Комедия"
       ],
       "countries": [
         "Australia"

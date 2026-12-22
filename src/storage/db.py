@@ -35,8 +35,8 @@ CREATE TABLE IF NOT EXISTS movies (
     has_ru_audio INTEGER NOT NULL DEFAULT 0
 );
 
-CREATE INDEX IF NOT EXISTS idx_movies_imdb_id ON movies (imdb_id);
-CREATE INDEX IF NOT EXISTS idx_movies_tmdb_id ON movies (tmdb_id);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_movies_imdb_id ON movies (imdb_id) WHERE imdb_id IS NOT NULL AND imdb_id != '';
+CREATE UNIQUE INDEX IF NOT EXISTS idx_movies_tmdb_id ON movies (tmdb_id) WHERE tmdb_id IS NOT NULL;
 CREATE INDEX IF NOT EXISTS idx_movies_digital_date ON movies (digital_release_date);
 CREATE INDEX IF NOT EXISTS idx_movies_detected_at ON movies (first_detected_at);
 CREATE INDEX IF NOT EXISTS idx_movies_status ON movies (status);
@@ -84,7 +84,7 @@ def init_db(db_path: Union[str, Path]) -> sqlite3.Connection:
     path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(str(path))
     conn.execute("PRAGMA foreign_keys = ON;")
-    conn.execute("PRAGMA journal_mode = WAL;")
+    conn.execute("PRAGMA journal_mode = DELETE;")
     with conn:
         conn.executescript(SCHEMA)
     return conn

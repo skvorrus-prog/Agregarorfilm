@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/oBmi0TlLUzNAg77rJj0x4lWbgWk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/gQsjbxdjJUam7buy4U2TpVTiGSO.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -129,8 +129,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/iVJMqw9BobE9ojSWt5hELk6E6uA.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/E812GNXYQqjJwN0cVPY3icHpaj.jpg",
       "genres": [
-        "драма",
-        "история"
+        "Драма",
+        "История"
       ],
       "countries": [
         "United States of America"
@@ -225,9 +225,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/iEJshwO6g4WKTP4HJgCHRTJMWEd.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/opubkXrPWbXKXIv8hBsiamTmKoM.jpg",
       "genres": [
-        "комедия",
-        "криминал",
-        "фантастика"
+        "Комедия",
+        "Криминал",
+        "Фантастика"
       ],
       "countries": [
         "United States of America"
@@ -299,9 +299,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/qKDDXjFlWbSJIjSmSH6EzNENSy7.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5zGpKdXLGFYFqX0we1blyFiH3J1.jpg",
       "genres": [
-        "ужасы",
-        "триллер",
-        "детектив"
+        "Ужасы",
+        "Триллер",
+        "Детектив"
       ],
       "countries": [
         "Australia"

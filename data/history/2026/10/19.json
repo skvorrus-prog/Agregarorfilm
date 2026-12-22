@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/zk2saSFclmoJDxBovrOTp8W6NSz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8eGdhSaOiGYpybNsGHuJXqNK5JY.jpg",
       "genres": [
-        "криминал",
-        "триллер"
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "United States of America"
@@ -83,9 +83,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNTcwYWE1NTYtOWNiYy00NzY3LWIwY2MtNjJmZDkxNDNmOWE1XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
+        "Боевик",
+        "Приключения",
+        "Фантастика"
       ],
       "countries": [
         "Australia, United States"
@@ -169,8 +169,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMGMxYzM1MGYtZTVjZS00ZmFiLThkMmUtNGZmNDFhZTllOGI1XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Romance"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "United States"
@@ -230,9 +230,9 @@
       "poster": "https://images.metahub.space/poster/small/tt31434030/img",
       "backdrop": null,
       "genres": [
-        "Fantasy",
-        "Horror",
-        "Romance"
+        "Фэнтези",
+        "Ужасы",
+        "Мелодрама"
       ],
       "countries": [
         "France"
@@ -299,9 +299,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYzYzNDYxMTQtMTU4OS00MTdlLThhMTQtZjI4NGJmMTZmNmRiXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
+        "Драма",
+        "Фэнтези",
+        "Ужасы"
       ],
       "countries": [
         "Mexico, United States, Canada"
@@ -608,7 +608,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMDdmMGU5MDYtZjk1OS00M2I1LWIzNmItMTQyMjc5NmM1MjVlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "Spain"
@@ -692,9 +692,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BM2VmMDVlNzgtNThhZC00ZGMwLTg4MmEtZTUzNmRiYTkxYzUyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Horror",
-        "Romance"
+        "Драма",
+        "Ужасы",
+        "Мелодрама"
       ],
       "countries": [
         "France, United States"

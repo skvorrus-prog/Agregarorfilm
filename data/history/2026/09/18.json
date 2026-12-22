@@ -1,45 +1,45 @@
 {
   "date": "2026-09-18",
-  "count": 9,
+  "count": 8,
   "movies": [
     {
-      "id": "m_65d4c2694b34",
-      "title": "Трансформация",
+      "id": "tt9601292",
+      "title": "Операция «Возмездие»",
       "original_title": "The Fix",
-      "year": 2024,
+      "year": 2026,
       "overview": "Трансформа́ция.Трансформация в генетике — процесс поглощения клеткой организма свободной молекулы ДНК из среды и встраивания её в геном, что приводит к появлению у неё новых наследуемых признаков, характерных для организма-донора ДНК.\nТрансформация в лингвистике — правило, по которому из так называемых ядерных предложений языка получаются производные.\nТрансформация в праве — один из способов правовой имплементации.\n«Трансформация» — американский научно-фантастический триллер 2016 года, снятый Стивеном Шейнбергом; главную роль исполнила Нуми Рапас.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BYjhiYzQ5YjQtZTlhZS00YTQ0LTk5YzMtNmRjY2EwYmFhYmIzXkEyXkFqcGc@._V1_SX250.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1LPzBhF0J0ObYxvMRxyo223UMXO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
       "genres": [
-        "Action",
-        "Thriller"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
-        "United States"
+        "United States of America"
       ],
       "runtime": 144,
       "imdb_id": "tt9601292",
       "tmdb_id": 1228834,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.5,
-      "tmdb_vote_count": 73,
-      "popularity": 170.3138,
+      "tmdb_rating": 6.3,
+      "tmdb_vote_count": 76,
+      "popularity": 170.6717,
       "popularity_source": "TMDB",
-      "theatrical_release_date": null,
+      "theatrical_release_date": "2026-09-10",
       "digital_release_date": "2026-09-18",
-      "first_detected_at": "2026-10-22T12:03:47.100506+00:00",
-      "last_updated_at": "2026-10-24T04:46:35.362309+00:00",
+      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
+      "last_updated_at": "2026-12-03T02:37:40.531608+00:00",
       "status": "BLURAY_RELEASE",
       "best_quality": "BluRay",
-      "best_resolution": "720p",
+      "best_resolution": "1080p",
       "has_4k": false,
       "has_hdr": false,
       "has_ru_audio": true,
       "events": [
         {
-          "id": "8f8a0da0705d7385",
-          "movie_id": "m_65d4c2694b34",
+          "id": "8a50602836b50041",
+          "movie_id": "tt9601292",
           "event_type": "DIGITAL_PREMIERE",
           "source_name": "TMDB",
           "source_release_date": "2026-09-18",
@@ -68,392 +68,6 @@
             "popularity_source": "TMDB",
             "tmdb_rating": 6.5,
             "tmdb_vote_count": 73,
-            "theatrical_release_date": "2026-09-10",
-            "digital_release_date": "2026-09-18"
-          }
-        },
-        {
-          "id": "e5f51797c00f25ff",
-          "movie_id": "m_65d4c2694b34",
-          "event_type": "RU_AUDIO_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-10-22T11:54:29+00:00",
-          "detected_at": "2026-10-22T12:03:47.100506+00:00",
-          "quality": "BluRay",
-          "resolution": "720p",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": "Zone Vision",
-          "raw_title": "Трансформация / The Fix (2024) BDRip 720p от DoMiNo & селезень | D | Zone Vision",
-          "details": {
-            "quality": "BluRay",
-            "resolution": "720p",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": "Zone Vision",
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "tt38035813",
-      "title": "年会不能停！2",
-      "original_title": "年会不能停！2",
-      "year": 2026,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/pD4ItmNxCXcXjAX4KNQLQCMHDjb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/x8FmUv8INF7E5fkP2Jm9KLfk87Q.jpg",
-      "genres": [
-        "комедия",
-        "драма"
-      ],
-      "countries": [
-        "China"
-      ],
-      "runtime": 126,
-      "imdb_id": "tt38035813",
-      "tmdb_id": 1541125,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": 6.0,
-      "tmdb_vote_count": 8,
-      "popularity": 6.781,
-      "popularity_source": "TMDB",
-      "theatrical_release_date": "2026-07-24",
-      "digital_release_date": "2026-09-18",
-      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-10-02T09:43:31.375566+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "9ba207f87f0cd42f",
-          "movie_id": "tt38035813",
-          "event_type": "DIGITAL_PREMIERE",
-          "source_name": "TMDB",
-          "source_release_date": "2026-09-18",
-          "detected_at": "2026-10-02T09:42:14.013589+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "年会不能停！2",
-          "details": {
-            "quality": "WEB-DL",
-            "overview": "",
-            "poster": "https://image.tmdb.org/t/p/w500/pD4ItmNxCXcXjAX4KNQLQCMHDjb.jpg",
-            "backdrop": "https://image.tmdb.org/t/p/w1280/x8FmUv8INF7E5fkP2Jm9KLfk87Q.jpg",
-            "genres": [
-              "комедия",
-              "драма"
-            ],
-            "countries": [
-              "China"
-            ],
-            "runtime": 126,
-            "popularity": 6.781,
-            "popularity_source": "TMDB",
-            "tmdb_rating": 6.0,
-            "tmdb_vote_count": 8,
-            "theatrical_release_date": "2026-07-24",
-            "digital_release_date": "2026-09-18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "tt37510017",
-      "title": "തുടക്കം",
-      "original_title": "തുടക്കം",
-      "year": 2026,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/A8Y0QLNqaFvsergQe80tC6Nfa2k.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/xcvPY9Wk2TzZWQRynWSwHEhnK2j.jpg",
-      "genres": [
-        "боевик",
-        "драма"
-      ],
-      "countries": [
-        "India"
-      ],
-      "runtime": 137,
-      "imdb_id": "tt37510017",
-      "tmdb_id": 1506736,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": 5.6,
-      "tmdb_vote_count": 5,
-      "popularity": 3.788,
-      "popularity_source": "TMDB",
-      "theatrical_release_date": "2026-08-07",
-      "digital_release_date": "2026-09-18",
-      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-10-02T09:43:25.257715+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "4cacd487a74575e8",
-          "movie_id": "tt37510017",
-          "event_type": "DIGITAL_PREMIERE",
-          "source_name": "TMDB",
-          "source_release_date": "2026-09-18",
-          "detected_at": "2026-10-02T09:42:14.013589+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "തുടക്കം",
-          "details": {
-            "quality": "WEB-DL",
-            "overview": "",
-            "poster": "https://image.tmdb.org/t/p/w500/A8Y0QLNqaFvsergQe80tC6Nfa2k.jpg",
-            "backdrop": "https://image.tmdb.org/t/p/w1280/xcvPY9Wk2TzZWQRynWSwHEhnK2j.jpg",
-            "genres": [
-              "боевик",
-              "драма"
-            ],
-            "countries": [
-              "India"
-            ],
-            "runtime": 137,
-            "popularity": 3.788,
-            "popularity_source": "TMDB",
-            "tmdb_rating": 5.6,
-            "tmdb_vote_count": 5,
-            "theatrical_release_date": "2026-08-07",
-            "digital_release_date": "2026-09-18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "tt39108319",
-      "title": "ఇరుముడి",
-      "original_title": "ఇరుముడి",
-      "year": 2026,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/578jrGVEN4a5rxJGtkt9sMI2w6c.jpg",
-      "genres": [
-        "драма",
-        "семейный",
-        "боевик"
-      ],
-      "countries": [
-        "India"
-      ],
-      "runtime": 152,
-      "imdb_id": "tt39108319",
-      "tmdb_id": 1441228,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": 6.583,
-      "tmdb_vote_count": 24,
-      "popularity": 9.8463,
-      "popularity_source": "TMDB",
-      "theatrical_release_date": "2026-08-20",
-      "digital_release_date": "2026-09-18",
-      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-10-02T09:43:24.710007+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "05ea124fc7f62cf8",
-          "movie_id": "tt39108319",
-          "event_type": "DIGITAL_PREMIERE",
-          "source_name": "TMDB",
-          "source_release_date": "2026-09-18",
-          "detected_at": "2026-10-02T09:42:14.013589+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "ఇరుముడి",
-          "details": {
-            "quality": "WEB-DL",
-            "overview": "",
-            "poster": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
-            "backdrop": "https://image.tmdb.org/t/p/w1280/578jrGVEN4a5rxJGtkt9sMI2w6c.jpg",
-            "genres": [
-              "драма",
-              "семейный",
-              "боевик"
-            ],
-            "countries": [
-              "India"
-            ],
-            "runtime": 152,
-            "popularity": 9.8463,
-            "popularity_source": "TMDB",
-            "tmdb_rating": 6.583,
-            "tmdb_vote_count": 24,
-            "theatrical_release_date": "2026-08-20",
-            "digital_release_date": "2026-09-18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "tt42262473",
-      "title": "மொத ராத்திரி",
-      "original_title": "மொத ராத்திரி",
-      "year": 2026,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/8Lq3f68f4WZpQrihDooNink8xJ7.jpg",
-      "genres": [
-        "мелодрама",
-        "комедия"
-      ],
-      "countries": [
-        "India"
-      ],
-      "runtime": 141,
-      "imdb_id": "tt42262473",
-      "tmdb_id": 1685882,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": 8.0,
-      "tmdb_vote_count": 10,
-      "popularity": 23.4836,
-      "popularity_source": "TMDB",
-      "theatrical_release_date": "2026-08-21",
-      "digital_release_date": "2026-09-18",
-      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-10-02T09:43:24.450441+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "b5d2e18803319432",
-          "movie_id": "tt42262473",
-          "event_type": "DIGITAL_PREMIERE",
-          "source_name": "TMDB",
-          "source_release_date": "2026-09-18",
-          "detected_at": "2026-10-02T09:42:14.013589+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "மொத ராத்திரி",
-          "details": {
-            "quality": "WEB-DL",
-            "overview": "",
-            "poster": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
-            "backdrop": "https://image.tmdb.org/t/p/w1280/8Lq3f68f4WZpQrihDooNink8xJ7.jpg",
-            "genres": [
-              "мелодрама",
-              "комедия"
-            ],
-            "countries": [
-              "India"
-            ],
-            "runtime": 141,
-            "popularity": 23.4836,
-            "popularity_source": "TMDB",
-            "tmdb_rating": 8.0,
-            "tmdb_vote_count": 10,
-            "theatrical_release_date": "2026-08-21",
-            "digital_release_date": "2026-09-18"
-          }
-        }
-      ]
-    },
-    {
-      "id": "tt9601292",
-      "title": "Операция «Возмездие»",
-      "original_title": "The Fix",
-      "year": 2026,
-      "overview": "Разочарованные окончанием войны в Афганистане, группа опальных, потрёпанных войной бывших оперативников ЦРУ направляется в Тегеран, чтобы сорвать большой куш, который навсегда изменит их жизнь.",
-      "poster": "https://image.tmdb.org/t/p/w500/1LPzBhF0J0ObYxvMRxyo223UMXO.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
-      "genres": [
-        "боевик",
-        "триллер"
-      ],
-      "countries": [
-        "United States of America"
-      ],
-      "runtime": 144,
-      "imdb_id": "tt9601292",
-      "tmdb_id": 1228834,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": 6.3,
-      "tmdb_vote_count": 76,
-      "popularity": 170.6717,
-      "popularity_source": "TMDB",
-      "theatrical_release_date": "2026-09-10",
-      "digital_release_date": "2026-09-18",
-      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-12-03T02:37:40.531608+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "1080p",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": true,
-      "events": [
-        {
-          "id": "8a50602836b50041",
-          "movie_id": "tt9601292",
-          "event_type": "DIGITAL_PREMIERE",
-          "source_name": "TMDB",
-          "source_release_date": "2026-09-18",
-          "detected_at": "2026-10-02T09:42:14.013589+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "Операция «Возмездие»",
-          "details": {
-            "quality": "WEB-DL",
-            "overview": "Разочарованные окончанием войны в Афганистане, группа опальных, потрёпанных войной бывших оперативников ЦРУ направляется в Тегеран, чтобы сорвать большой куш, который навсегда изменит их жизнь.",
-            "poster": "https://image.tmdb.org/t/p/w500/1LPzBhF0J0ObYxvMRxyo223UMXO.jpg",
-            "backdrop": "https://image.tmdb.org/t/p/w1280/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
-            "genres": [
-              "боевик",
-              "триллер"
-            ],
-            "countries": [
-              "United States of America"
-            ],
-            "runtime": 144,
-            "popularity": 260.4762,
-            "popularity_source": "TMDB",
-            "tmdb_rating": 7.179,
-            "tmdb_vote_count": 42,
             "theatrical_release_date": "2026-09-10",
             "digital_release_date": "2026-09-18"
           }
@@ -531,6 +145,30 @@
           }
         },
         {
+          "id": "4bf8e039033bebd8",
+          "movie_id": "tt9601292",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-22T11:54:29+00:00",
+          "detected_at": "2026-10-22T12:03:47.100506+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Zone Vision",
+          "raw_title": "Трансформация / The Fix (2024) BDRip 720p от DoMiNo & селезень | D | Zone Vision",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Zone Vision",
+            "is_secondary_signal": true
+          }
+        },
+        {
           "id": "7b19a85be75707bd",
           "movie_id": "tt9601292",
           "event_type": "RU_AUDIO_DETECTED",
@@ -581,6 +219,296 @@
       ]
     },
     {
+      "id": "tt38035813",
+      "title": "年会不能停！2",
+      "original_title": "年会不能停！2",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/pD4ItmNxCXcXjAX4KNQLQCMHDjb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/x8FmUv8INF7E5fkP2Jm9KLfk87Q.jpg",
+      "genres": [
+        "Комедия",
+        "Драма"
+      ],
+      "countries": [
+        "China"
+      ],
+      "runtime": 126,
+      "imdb_id": "tt38035813",
+      "tmdb_id": 1541125,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.0,
+      "tmdb_vote_count": 8,
+      "popularity": 6.781,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-07-24",
+      "digital_release_date": "2026-09-18",
+      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
+      "last_updated_at": "2026-10-02T09:43:31.375566+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "9ba207f87f0cd42f",
+          "movie_id": "tt38035813",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-09-18",
+          "detected_at": "2026-10-02T09:42:14.013589+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "年会不能停！2",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/pD4ItmNxCXcXjAX4KNQLQCMHDjb.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/x8FmUv8INF7E5fkP2Jm9KLfk87Q.jpg",
+            "genres": [
+              "комедия",
+              "драма"
+            ],
+            "countries": [
+              "China"
+            ],
+            "runtime": 126,
+            "popularity": 6.781,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.0,
+            "tmdb_vote_count": 8,
+            "theatrical_release_date": "2026-07-24",
+            "digital_release_date": "2026-09-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt37510017",
+      "title": "തുടക്കം",
+      "original_title": "തുടക്കം",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/A8Y0QLNqaFvsergQe80tC6Nfa2k.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xcvPY9Wk2TzZWQRynWSwHEhnK2j.jpg",
+      "genres": [
+        "Боевик",
+        "Драма"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 137,
+      "imdb_id": "tt37510017",
+      "tmdb_id": 1506736,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 5.6,
+      "tmdb_vote_count": 5,
+      "popularity": 3.788,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-08-07",
+      "digital_release_date": "2026-09-18",
+      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
+      "last_updated_at": "2026-10-02T09:43:25.257715+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "4cacd487a74575e8",
+          "movie_id": "tt37510017",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-09-18",
+          "detected_at": "2026-10-02T09:42:14.013589+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "തുടക്കം",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/A8Y0QLNqaFvsergQe80tC6Nfa2k.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/xcvPY9Wk2TzZWQRynWSwHEhnK2j.jpg",
+            "genres": [
+              "боевик",
+              "драма"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 137,
+            "popularity": 3.788,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 5.6,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-08-07",
+            "digital_release_date": "2026-09-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt39108319",
+      "title": "ఇరుముడి",
+      "original_title": "ఇరుముడి",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/578jrGVEN4a5rxJGtkt9sMI2w6c.jpg",
+      "genres": [
+        "Драма",
+        "Семейный",
+        "Боевик"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 152,
+      "imdb_id": "tt39108319",
+      "tmdb_id": 1441228,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.583,
+      "tmdb_vote_count": 24,
+      "popularity": 9.8463,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-08-20",
+      "digital_release_date": "2026-09-18",
+      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
+      "last_updated_at": "2026-10-02T09:43:24.710007+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "05ea124fc7f62cf8",
+          "movie_id": "tt39108319",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-09-18",
+          "detected_at": "2026-10-02T09:42:14.013589+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "ఇరుముడి",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/578jrGVEN4a5rxJGtkt9sMI2w6c.jpg",
+            "genres": [
+              "драма",
+              "семейный",
+              "боевик"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 152,
+            "popularity": 9.8463,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.583,
+            "tmdb_vote_count": 24,
+            "theatrical_release_date": "2026-08-20",
+            "digital_release_date": "2026-09-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt42262473",
+      "title": "மொத ராத்திரி",
+      "original_title": "மொத ராத்திரி",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8Lq3f68f4WZpQrihDooNink8xJ7.jpg",
+      "genres": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 141,
+      "imdb_id": "tt42262473",
+      "tmdb_id": 1685882,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.0,
+      "tmdb_vote_count": 10,
+      "popularity": 23.4836,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-08-21",
+      "digital_release_date": "2026-09-18",
+      "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
+      "last_updated_at": "2026-10-02T09:43:24.450441+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "b5d2e18803319432",
+          "movie_id": "tt42262473",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-09-18",
+          "detected_at": "2026-10-02T09:42:14.013589+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "மொத ராத்திரி",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/8Lq3f68f4WZpQrihDooNink8xJ7.jpg",
+            "genres": [
+              "мелодрама",
+              "комедия"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 141,
+            "popularity": 23.4836,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.0,
+            "tmdb_vote_count": 10,
+            "theatrical_release_date": "2026-08-21",
+            "digital_release_date": "2026-09-18"
+          }
+        }
+      ]
+    },
+    {
       "id": "tt39667834",
       "title": "लस्ट स्टोरीज़ ३",
       "original_title": "लस्ट स्टोरीज़ ३",
@@ -589,8 +517,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/1rYl0kaBlxsDNJtkn4msRIidBvM.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jRtR4aTq4vmxRg9ah60R5i1kkQ7.jpg",
       "genres": [
-        "мелодрама",
-        "драма"
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -661,7 +589,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/9soOjsZ91vtMzypK2F3MC378JI5.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5m1j7Wibh3HnZq5QHm97v8dI3GH.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -731,8 +659,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/1nZgTdXgoqt1BVWgBkot0uhwB1f.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nkEhDomjmPHJSA4Tx8pxv0NlKEy.jpg",
       "genres": [
-        "мелодрама",
-        "драма"
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "France",

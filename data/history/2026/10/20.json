@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/paoRPVNta4eYyPO1vsdHTK8dUYa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/475EwwQP3Lg0kqhSC0xnZC4XBBd.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -81,9 +81,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/e2wSpe5SwtsCeyuUSgwXivt84MS.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/zLeq2fbHU6UdA7mhsYnIULORTgq.jpg",
       "genres": [
-        "драма",
-        "триллер",
-        "криминал"
+        "Драма",
+        "Триллер",
+        "Криминал"
       ],
       "countries": [
         "United States of America",
@@ -455,8 +455,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNTJjMDk1NzAtMGVmNS00NTFmLWFlOTQtZDk5M2I2NjZiZDdlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Horror"
+        "Комедия",
+        "Ужасы"
       ],
       "countries": [
         "United States"

@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/pZ15WSO7UzzJ297SLBMvxHNQDC1.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/51M331d6lEMidnZlAEbTKox5ih4.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United Kingdom"
@@ -81,7 +81,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDc4Y2VmZGItOGE5Yi00MTY4LTkzZmYtNWVlMzFlMmQzYmM3XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "Philippines"
@@ -141,8 +141,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDNmODFjNzUtZGQ5Ny00YzM2LWJkYTAtNWE1NTgxNTI1MDU0XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Romance",
-        "Comedy"
+        "Мелодрама",
+        "Комедия"
       ],
       "countries": [
         "Netherlands"
@@ -226,8 +226,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYmIyNDdkMWUtNmU3MC00MzAyLWIxZTMtNDk5MjgwMTRjNzcyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -287,7 +287,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODgyOTQ4ZGUtZWZlNC00MmZiLTk4NGQtMmI1NjVjMTU0ZGJiXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "United States, Sweden"

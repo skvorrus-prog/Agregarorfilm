@@ -11,7 +11,7 @@
       "poster": "https://images.metahub.space/poster/small/tt1404016/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
       "genres": [
-        "Documentary"
+        "Документальный"
       ],
       "countries": [
         "Mexico"
@@ -105,8 +105,8 @@
       "poster": "https://images.metahub.space/poster/small/tt34691287/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
       "genres": [
-        "Comedy",
-        "Romance"
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "United States"
@@ -226,10 +226,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/itRKWhsGUHtzqZYBN0Jsz764vo0.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "genres": [
-        "семейный",
-        "комедия",
-        "боевик",
-        "фэнтези"
+        "Семейный",
+        "Комедия",
+        "Боевик",
+        "Фэнтези"
       ],
       "countries": [
         "United States"
@@ -590,9 +590,9 @@
       "poster": "https://images.metahub.space/poster/small/tt28535715/img",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Drama",
-        "Horror"
+        "Приключения",
+        "Драма",
+        "Ужасы"
       ],
       "countries": [
         "United States"
@@ -851,9 +851,9 @@
       "poster": "https://images.metahub.space/poster/small/tt29929565/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Music",
-        "Thriller"
+        "Драма",
+        "Музыка",
+        "Триллер"
       ],
       "countries": [
         "United States"

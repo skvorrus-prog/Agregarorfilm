@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/rwaxLuOkJ5mMvJU5juNaPcKADOW.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/lJYniNRM2i9wXnfWVHOB4PxygFZ.jpg",
       "genres": [
-        "комедия",
-        "мелодрама",
-        "драма"
+        "Комедия",
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "United States of America"
@@ -85,8 +85,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/kBbKY8vI3FNETcwNC70I2KGXogg.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/i65y7cMae36K0giN0GRaMjAHUru.jpg",
       "genres": [
-        "мелодрама",
-        "триллер"
+        "Мелодрама",
+        "Триллер"
       ],
       "countries": [
         "Spain"

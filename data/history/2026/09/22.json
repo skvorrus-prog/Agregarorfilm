@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/43DuDvgZO1e34sylK8SRtMJ3tWw.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/hjF1rzTDR7YvnJUcH2SfP48w492.jpg",
       "genres": [
-        "комедия",
-        "ужасы",
-        "триллер"
+        "Комедия",
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United States of America",
@@ -211,9 +211,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/a5Rt5BMtGTFStdhxWutdjrHEgnU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mqO2Q8BeCuESJUVZgwyWRDa9Ux9.jpg",
       "genres": [
-        "комедия",
-        "криминал",
-        "детектив"
+        "Комедия",
+        "Криминал",
+        "Детектив"
       ],
       "countries": [
         "United States of America"
@@ -285,7 +285,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/pGyuM0qntTdW5g9bRwqH4h7gkms.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8NGPUlR4xKQfgLaWCeXALGF3i27.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -547,8 +547,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/tnIOv603JpFB0b0MkWQSBfJFNlY.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg",
       "genres": [
-        "боевик",
-        "фэнтези"
+        "Боевик",
+        "Фэнтези"
       ],
       "countries": [
         "United States of America"
@@ -619,8 +619,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/pvZ1RcajNBWFlCj0pWHrRqyMJU8.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8giIQcHpxgsPVP6c7aQtHl3txuh.jpg",
       "genres": [
-        "боевик",
-        "триллер"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom",

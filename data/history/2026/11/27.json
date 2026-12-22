@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "count": 9,
+  "count": 8,
   "movies": [
     {
       "id": "tt50307351",
@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
       "genres": [
-        "документальный",
-        "драма"
+        "Документальный",
+        "Драма"
       ],
       "countries": [
         "United Kingdom"
@@ -83,9 +83,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
       "genres": [
-        "семейный",
-        "комедия",
-        "боевик"
+        "Семейный",
+        "Комедия",
+        "Боевик"
       ],
       "countries": [
         "India"
@@ -157,9 +157,9 @@
       "poster": "https://images.metahub.space/poster/small/tt0456396/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
       "genres": [
-        "Crime",
-        "Drama",
-        "Romance"
+        "Криминал",
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "Belgium, France"
@@ -277,8 +277,8 @@
       "poster": "https://images.metahub.space/poster/small/tt37267166/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/fILFJb7okqkNdzAataH4CxywwZX.jpg",
       "genres": [
-        "Drama",
-        "Romance"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "France"
@@ -546,9 +546,9 @@
       "poster": "https://images.metahub.space/poster/small/tt29714073/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Mystery",
-        "Thriller"
+        "Комедия",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom"
@@ -608,9 +608,9 @@
       "poster": "https://images.metahub.space/poster/small/tt31579651/img",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Drama",
-        "Family"
+        "Приключения",
+        "Драма",
+        "Семейный"
       ],
       "countries": [
         "Sweden"
@@ -694,8 +694,8 @@
       "poster": "https://images.metahub.space/poster/small/tt36363971/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama"
+        "Боевик",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -795,92 +795,6 @@
       ]
     },
     {
-      "id": "m_1543e9345a11",
-      "title": "Тюремщик 2",
-      "original_title": "Jailer 2",
-      "year": 2026,
-      "overview": "Мирная жизнь отставного офицера оказывается под угрозой, когда опасная преступная организация начинает угрожать его семье. Ему приходится в последний раз применить свои навыки, чтобы защитить близких и сохранить свое наследие.",
-      "poster": "https://images.metahub.space/poster/small/tt33318732/img",
-      "backdrop": null,
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "countries": [
-        "India"
-      ],
-      "runtime": null,
-      "imdb_id": "tt33318732",
-      "tmdb_id": null,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-11-27T01:47:03.815451+00:00",
-      "last_updated_at": "2026-11-28T17:38:54.376859+00:00",
-      "status": "UHD_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "2160p",
-      "has_4k": true,
-      "has_hdr": true,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "86efe9f75da5e757",
-          "movie_id": "m_1543e9345a11",
-          "event_type": "UHD_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-26T17:42:33+00:00",
-          "detected_at": "2026-11-27T01:47:03.815451+00:00",
-          "quality": "WEB-DL",
-          "resolution": "2160p",
-          "hdr": "HDR",
-          "audio": null,
-          "language": null,
-          "release_group": "Sub",
-          "raw_title": "Тюремщик 2 / Jailer 2 (2026) WEB-DL-HEVC 2160p | 4K | HDR | Sub",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "2160p",
-            "hdr": "HDR",
-            "audio": null,
-            "language": null,
-            "release_group": "Sub",
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "5c63398426129975",
-          "movie_id": "m_1543e9345a11",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-28T12:52:02+00:00",
-          "detected_at": "2026-11-28T17:38:35.424291+00:00",
-          "quality": "WEBRip",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "Sub",
-          "raw_title": "Тюремщик 2 / Jailer 2 (2026) WEBRip 1080p | Sub",
-          "details": {
-            "quality": "WEBRip",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "Sub",
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
-    {
       "id": "m_6ece652102d1",
       "title": "Турбулентность",
       "original_title": "Turbulence",
@@ -889,9 +803,9 @@
       "poster": "https://images.metahub.space/poster/small/tt33009027/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Боевик",
+        "Приключения",
+        "Драма"
       ],
       "countries": [
         "United Kingdom, United States"

@@ -11,9 +11,9 @@
       "poster": "https://images.metahub.space/poster/small/tt33095251/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
       "genres": [
-        "Biography",
-        "Comedy",
-        "Drama"
+        "Биография",
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "United States, Canada"
@@ -212,9 +212,9 @@
       "poster": "https://images.metahub.space/poster/small/tt27165187/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b9q9VmbXDvJmTziRqkwdEmFdwhr.jpg",
       "genres": [
-        "Action",
-        "Adventure",
-        "Mystery"
+        "Боевик",
+        "Приключения",
+        "Детектив"
       ],
       "countries": [
         "United States, Canada, Australia"
@@ -557,9 +557,9 @@
       "poster": "https://images.metahub.space/poster/small/tt18259538/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
       "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
+        "Мультфильм",
+        "Боевик",
+        "Приключения"
       ],
       "countries": [
         "США"
@@ -634,9 +634,9 @@
       "poster": "https://images.metahub.space/poster/small/tt31189814/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Crime",
-        "Drama"
+        "Боевик",
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "США"

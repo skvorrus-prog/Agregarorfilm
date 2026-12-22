@@ -1,6 +1,6 @@
 {
   "date": "2026-11-15",
-  "count": 4,
+  "count": 3,
   "movies": [
     {
       "id": "m_44e3b6bf49f5",
@@ -11,7 +11,7 @@
       "poster": "https://images.metahub.space/poster/small/tt42721267/img",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "Thailand"
@@ -119,236 +119,6 @@
       ]
     },
     {
-      "id": "m_b82d5df1d7f0",
-      "title": "Любыми средствами",
-      "original_title": "Любой ценой / By Any Means",
-      "year": 2026,
-      "overview": "Известный мафиозный киллер и молодой чернокожий агент ФБР объединяются, чтобы расследовать убийства лидеров движения за гражданские права в Миссисипи 1966 года.",
-      "poster": "https://images.metahub.space/poster/small/tt34379051/img",
-      "backdrop": null,
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "runtime": null,
-      "imdb_id": "tt34379051",
-      "tmdb_id": null,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-11-15T16:26:27.373352+00:00",
-      "last_updated_at": "2026-12-04T22:35:56.499193+00:00",
-      "status": "UHD_RELEASE",
-      "best_quality": "BluRay",
-      "best_resolution": "2160p",
-      "has_4k": true,
-      "has_hdr": true,
-      "has_ru_audio": true,
-      "events": [
-        {
-          "id": "e734e5ef7b32d25d",
-          "movie_id": "m_b82d5df1d7f0",
-          "event_type": "RU_AUDIO_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-15T10:49:40+00:00",
-          "detected_at": "2026-11-15T16:26:27.373352+00:00",
-          "quality": "BluRay",
-          "resolution": "720p",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Любыми средствами / Любой ценой / By Any Means (2026) BDRip 720p от DoMiNo & селезень | D, P | TVShows, HDRezka Studio",
-          "details": {
-            "quality": "BluRay",
-            "resolution": "720p",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "512b568590635c31",
-          "movie_id": "m_b82d5df1d7f0",
-          "event_type": "RU_AUDIO_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-20T21:07:56+00:00",
-          "detected_at": "2026-11-21T02:27:17.744105+00:00",
-          "quality": "BluRay",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Любыми средствами / By Any Means (2026) BDRip 1080p от New-Team | D, P | TVShows, HDRezka Studio",
-          "details": {
-            "quality": "BluRay",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "22c77fde57a232a3",
-          "movie_id": "m_b82d5df1d7f0",
-          "event_type": "RU_AUDIO_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-22T14:12:09+00:00",
-          "detected_at": "2026-11-23T01:48:48.474580+00:00",
-          "quality": "unknown",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Любыми средствами / By Any Means (2026) BDRemux 1080p | D, P | TVShows, HDRezka Studio",
-          "details": {
-            "quality": "unknown",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "4ff113d44209734b",
-          "movie_id": "m_b82d5df1d7f0",
-          "event_type": "RU_AUDIO_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-25T21:39:50+00:00",
-          "detected_at": "2026-11-26T03:38:24.999808+00:00",
-          "quality": "BluRay",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Любыми средствами / By Any Means (2026) BDRip-AVC | D, P | TVShows, HDRezka Studio",
-          "details": {
-            "quality": "BluRay",
-            "resolution": "unknown",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "bce21e5473f18db5",
-          "movie_id": "m_b82d5df1d7f0",
-          "event_type": "UHD_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-04T12:35:27+00:00",
-          "detected_at": "2026-12-04T22:35:45.852487+00:00",
-          "quality": "WEB-DL",
-          "resolution": "2160p",
-          "hdr": "Dolby Vision / HDR10",
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Любыми средствами / By Any Means (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, Р, L",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "2160p",
-            "hdr": "Dolby Vision / HDR10",
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "3af51fdfc404332b",
-          "movie_id": "m_b82d5df1d7f0",
-          "event_type": "UHD_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-04T12:40:42+00:00",
-          "detected_at": "2026-12-04T22:35:45.852487+00:00",
-          "quality": "WEB-DL",
-          "resolution": "2160p",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Любыми средствами / By Any Means (2026) UHD WEB-DL 2160p | 4K | SDR | D, Р, L",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "2160p",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "55968c4115a45ded",
-          "movie_id": "m_b82d5df1d7f0",
-          "event_type": "UHD_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-04T12:56:42+00:00",
-          "detected_at": "2026-12-04T22:35:45.852487+00:00",
-          "quality": "WEB-DL",
-          "resolution": "2160p",
-          "hdr": "Dolby Vision",
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Любыми средствами / By Any Means (2026) UHD WEB-DL 2160p | 4K | Dolby Vision TV | D, Р",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "2160p",
-            "hdr": "Dolby Vision",
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "fbb7e26408f6224d",
-          "movie_id": "m_b82d5df1d7f0",
-          "event_type": "RU_AUDIO_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-04T13:21:51+00:00",
-          "detected_at": "2026-12-04T15:01:37.019289+00:00",
-          "quality": "BluRay",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Любыми средствами / By Any Means (2026) BDRip 1080p от New-Team | D, P | RSound,  TVShows, HDRezka Studio",
-          "details": {
-            "quality": "BluRay",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
-    {
       "id": "m_bfdd8458df25",
       "title": "Ангел и негодяй",
       "original_title": "Angel and the Badman",
@@ -357,7 +127,7 @@
       "poster": "https://images.metahub.space/poster/small/tt39850240/img",
       "backdrop": null,
       "genres": [
-        "Western"
+        "Вестерн"
       ],
       "countries": [
         "United States"

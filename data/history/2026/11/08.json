@@ -11,8 +11,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMmU2MzBjYjgtZWY3OC00Y2MxLWFhM2YtMzhhZjNlMzk5OWRmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Science Fiction"
+        "Ужасы",
+        "Фантастика"
       ],
       "countries": [
         "United States"
@@ -72,8 +72,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZWJmZjYxNDktMWE5YS00ZDlhLTg5NTgtNjA1MjMwYzBkMjZmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Mystery",
-        "Thriller"
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States, United Kingdom"
@@ -173,7 +173,7 @@
       ]
     },
     {
-      "id": "m_5d45661b810e",
+      "id": "tt37803364",
       "title": "Возможная любовь",
       "original_title": "Ganeunghan sarangt",
       "year": 2026,
@@ -181,8 +181,8 @@
       "poster": "https://images.metahub.space/poster/small/tt37803364/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Romance"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "South Korea, United States"
@@ -190,7 +190,7 @@
       "runtime": null,
       "imdb_id": "tt37803364",
       "tmdb_id": null,
-      "imdb_rating": 7.6,
+      "imdb_rating": 7.7,
       "imdb_vote_count": null,
       "tmdb_rating": null,
       "tmdb_vote_count": null,
@@ -208,8 +208,8 @@
       "has_ru_audio": true,
       "events": [
         {
-          "id": "9ad83ecba98fb40b",
-          "movie_id": "m_5d45661b810e",
+          "id": "13b6f78a48621e20",
+          "movie_id": "tt37803364",
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-11-08T02:53:35+00:00",
@@ -232,36 +232,12 @@
           }
         },
         {
-          "id": "be828a0bfd5027f0",
-          "movie_id": "m_5d45661b810e",
-          "event_type": "RU_AUDIO_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-16T19:50:15+00:00",
-          "detected_at": "2026-11-17T03:58:51.143932+00:00",
-          "quality": "WEB-DL",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": "HDRezka Studio",
-          "raw_title": "Возможная любовь / Ganeunghan sarang / Possible Love (2026) WEB-DL 1080p от New-Team | D, P | HDRezka Studio",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": "HDRezka Studio",
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "6184fc5c7c0dc7bc",
-          "movie_id": "m_5d45661b810e",
+          "id": "237b41a780c1ac4a",
+          "movie_id": "tt37803364",
           "event_type": "RELEASE_DETECTED",
           "source_name": "Cinemeta",
           "source_release_date": null,
-          "detected_at": "2026-11-17T16:13:04.928269+00:00",
+          "detected_at": "2026-11-10T07:28:33.749122+00:00",
           "quality": "unknown",
           "resolution": "unknown",
           "hdr": null,
@@ -281,8 +257,32 @@
             "countries": [
               "South Korea, United States"
             ],
-            "imdb_rating": 7.7,
+            "imdb_rating": 8.0,
             "runtime": null
+          }
+        },
+        {
+          "id": "fb440ca4298174ac",
+          "movie_id": "tt37803364",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-11-16T19:50:15+00:00",
+          "detected_at": "2026-11-17T03:58:51.143932+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDRezka Studio",
+          "raw_title": "Возможная любовь / Ganeunghan sarang / Possible Love (2026) WEB-DL 1080p от New-Team | D, P | HDRezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDRezka Studio",
+            "is_secondary_signal": true
           }
         }
       ]

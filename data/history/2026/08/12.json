@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/6MTuekODKx62kzvBHxVnhv4ntJK.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg",
       "genres": [
-        "боевик",
-        "комедия",
-        "документальный"
+        "Боевик",
+        "Комедия",
+        "Документальный"
       ],
       "countries": [
         "United States of America"
@@ -109,9 +109,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/dwnqhUeXO1vRgXH9zgyeeihpxqo.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/pWvYluV8GNWQJRC4IdrZuJPLwzO.jpg",
       "genres": [
-        "криминал",
-        "триллер",
-        "драма"
+        "Криминал",
+        "Триллер",
+        "Драма"
       ],
       "countries": [
         "Brazil"

@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
       "genres": [
-        "криминал",
-        "триллер",
-        "драма"
+        "Криминал",
+        "Триллер",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -85,8 +85,8 @@
       "poster": "https://images.metahub.space/poster/small/tt38354266/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
       "genres": [
-        "Action",
-        "Thriller"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -181,9 +181,9 @@
       "poster": "https://images.metahub.space/poster/small/tt18312380/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Horror"
+        "Боевик",
+        "Приключения",
+        "Ужасы"
       ],
       "countries": [
         "Australia"
@@ -243,8 +243,8 @@
       "poster": "https://images.metahub.space/poster/small/tt31456607/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Comedy"
+        "Драма",
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -304,7 +304,7 @@
       "poster": "https://images.metahub.space/poster/small/tt6906106/img",
       "backdrop": null,
       "genres": [
-        "Thriller"
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -412,9 +412,9 @@
       "poster": "https://images.metahub.space/poster/small/tt8790086/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Thriller"
+        "Боевик",
+        "Приключения",
+        "Триллер"
       ],
       "countries": [
         "United States, United Kingdom, Canada, Iceland"

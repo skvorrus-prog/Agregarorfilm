@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/81FLOOicWMgiT67RiqP42pRcTaw.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/yBDxqDB29kpH9VojTytjGWBgmdJ.jpg",
       "genres": [
-        "триллер"
+        "Триллер"
       ],
       "countries": [
         "United Kingdom",
@@ -587,9 +587,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/fPNLwXvZvBR0gPailvasgqNRVEh.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
       "genres": [
-        "боевик",
-        "триллер",
-        "ужасы"
+        "Боевик",
+        "Триллер",
+        "Ужасы"
       ],
       "countries": [
         "United States of America"
@@ -1213,8 +1213,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMWE5ZjlmOGMtNzg2NC00MGI3LWFhYTktYjk2OTJiYmY0M2E2XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Western",
-        "Drama"
+        "Вестерн",
+        "Драма"
       ],
       "countries": [
         "United States, Spain"
@@ -1298,9 +1298,9 @@
       "poster": "https://images.metahub.space/poster/small/tt30144839/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Crime",
-        "Drama"
+        "Боевик",
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "United States"

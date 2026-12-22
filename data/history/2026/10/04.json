@@ -11,9 +11,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOGUwNzQwMzYtZTkyYi00OTM3LWJiOGEtNzVkN2UxOGZlMmE3XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
+        "Ужасы",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States, Luxembourg, United Kingdom, Canada"
@@ -73,9 +73,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOWUyOTNlMjItNWUyZC00ZGJiLTg3MDMtODJmMGQyMGY3NzU3XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
+        "Драма",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States, Ireland"
@@ -159,9 +159,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYWI3NGZlNDQtMTAwMC00MGVmLTkyMzgtNjNmYjFhY2VhNDUyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
+        "Комедия",
+        "Драма",
+        "Музыка"
       ],
       "countries": [
         "Ireland, United States"
@@ -365,7 +365,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNmViOWUwOWMtMTNhNS00ZWRiLTk0ZWEtODBiMzY4OTNkMDhiXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United Kingdom, Ireland, Cyprus"

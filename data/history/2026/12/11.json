@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg",
       "genres": [
-        "боевик",
-        "детектив",
-        "триллер"
+        "Боевик",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -85,7 +85,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "Turkey"
@@ -155,7 +155,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/kWZaUs1doSiMBhrMT3UGIx2RNkR.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -369,9 +369,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/lDijgw5qbXeNFC7uCuzTPmwSeNF.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "genres": [
-        "драма",
-        "триллер",
-        "детектив"
+        "Драма",
+        "Триллер",
+        "Детектив"
       ],
       "countries": [
         "Spain"
@@ -616,8 +616,8 @@
       "poster": "https://images.metahub.space/poster/small/tt9150192/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Thriller"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom, United States"

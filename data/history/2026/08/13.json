@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/dGcmv363NfonrRGSh2Lx5VB50nH.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/kMrkqfjuPR4FlfaScrNNYuOEGHa.jpg",
       "genres": [
-        "боевик",
-        "триллер",
-        "военный"
+        "Боевик",
+        "Триллер",
+        "Военный"
       ],
       "countries": [
         "United States of America"
@@ -85,7 +85,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/AqFRon8p9ffsxD55tp6gKi24cMc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "Chile",
@@ -157,8 +157,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/q2ODg5xKPxhiFG8Ix3IYaQrqyrX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6yLIoPWFKwXO2ChTTk6NyNT7Lk2.jpg",
       "genres": [
-        "драма",
-        "семейный"
+        "Драма",
+        "Семейный"
       ],
       "countries": [
         "Philippines"

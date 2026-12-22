@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/zIzru6pQiHi9FNWZ4W3Gx2a9uor.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qGdeXBDEMCT6MWtM60VqeHmhhx4.jpg",
       "genres": [
-        "боевик",
-        "история"
+        "Боевик",
+        "История"
       ],
       "countries": [
         "China"
@@ -83,8 +83,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/ahSqZAAHU4PgNdbKdGPj332O7As.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/u2Fiz8KC804t9Go2jG2KRxiGzRZ.jpg",
       "genres": [
-        "драма",
-        "комедия"
+        "Драма",
+        "Комедия"
       ],
       "countries": [
         "Italy"
@@ -155,9 +155,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/xrAtBSFEYzcRRB5kOvtICSuOrok.jpg",
       "genres": [
-        "драма",
-        "комедия",
-        "боевик"
+        "Драма",
+        "Комедия",
+        "Боевик"
       ],
       "countries": [
         "India"
@@ -229,7 +229,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOTQ3Zjk0ZjItMzgyMy00ODU1LWIwYjItMTE2ZGJhZDJkNzBiXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -289,7 +289,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMWUyNzMxNDYtODkwMi00NDZkLWJlNTMtYWJhMDQ5NzRlYWJkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "United Kingdom"

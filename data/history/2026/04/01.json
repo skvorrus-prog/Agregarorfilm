@@ -11,7 +11,7 @@
       "poster": "https://images.metahub.space/poster/small/tt31170389/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "New Zealand, United States"
@@ -182,9 +182,9 @@
       "poster": "https://images.metahub.space/poster/small/tt15047880/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Mystery"
+        "Боевик",
+        "Драма",
+        "Детектив"
       ],
       "countries": [
         "United States, Canada, New Zealand, Japan"
@@ -299,9 +299,9 @@
       "poster": "https://images.metahub.space/poster/small/tt29355505/img",
       "backdrop": null,
       "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
+        "Мультфильм",
+        "Приключения",
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -368,9 +368,9 @@
       "poster": "https://images.metahub.space/poster/small/tt15940132/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Sci-Fi",
-        "Thriller"
+        "Боевик",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "США"

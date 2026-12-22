@@ -37,3 +37,27 @@ def test_no_false_positive_for_different_movies():
 
     matched = matcher.find_match(title="Dune: Part Two", year=2024)
     assert matched is None
+
+
+def test_match_slash_separated_original_title():
+    m1 = Movie(id="m_1", title="Колония", original_title="Gunche / Colony", year=2026)
+    matcher = MovieMatcher([m1])
+
+    matched = matcher.find_match(title="Colony", year=2026)
+    assert matched is not None
+    assert matched.id == "m_1"
+
+
+def test_update_indexes_and_no_duplicate_registration():
+    m1 = Movie(id="m_1", title="Блеф", year=2026)
+    matcher = MovieMatcher([m1])
+    assert matcher.find_match(title="Утёс", imdb_id="tt14181714") is None
+
+    m1.imdb_id = "tt14181714"
+    m1.tmdb_id = 999111
+    matcher.register(m1)
+
+    assert len(matcher.movies_list) == 1
+    assert matcher.find_match(title="Утёс", imdb_id="tt14181714") is m1
+    assert matcher.find_match(title="Other", tmdb_id=999111) is m1
+

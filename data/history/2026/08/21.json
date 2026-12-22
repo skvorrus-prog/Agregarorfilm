@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/AqWZpqMeCytddxiRCvGRYnfdFNw.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/96chPcURxg5thGyLqxO6otyxHFR.jpg",
       "genres": [
-        "боевик",
-        "комедия",
-        "приключения"
+        "Боевик",
+        "Комедия",
+        "Приключения"
       ],
       "countries": [
         "India"
@@ -85,8 +85,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/yTjxfu1xrRoz5cTbxNcx7X6BA8.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
       "genres": [
-        "боевик",
-        "драма"
+        "Боевик",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -157,8 +157,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/hACM25xigqIYeRgylB0epf34hmk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/bccUtSQMXlZ5Cy2pYGuxg4bwHAr.jpg",
       "genres": [
-        "мелодрама",
-        "драма"
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -229,9 +229,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/2T0j25ofU6aUei6J6ek2hlTL1wc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wJaqJIBZB8D5rPTwQDnGyhTX6RB.jpg",
       "genres": [
-        "мелодрама",
-        "комедия",
-        "музыка"
+        "Мелодрама",
+        "Комедия",
+        "Музыка"
       ],
       "countries": [
         "Germany",
@@ -305,9 +305,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/AjaNAeMXOrK9n0YqGqX0Lz5qxYu.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jgsptBYJbuO7omWLOj1HNsqvgLM.jpg",
       "genres": [
-        "мелодрама",
-        "комедия",
-        "драма"
+        "Мелодрама",
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -379,9 +379,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/cd6wq3ctMo3eKnZvKeYwoasBhJL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
       "genres": [
-        "криминал",
-        "боевик",
-        "триллер"
+        "Криминал",
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "Mexico"

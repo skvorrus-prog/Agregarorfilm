@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/aUAHtBalyuiMMu8dz2iJN90kYm6.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uhPybdQtmsHmzU7Fc3R8zaW1jZF.jpg",
       "genres": [
-        "драма",
-        "триллер"
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "Israel"
@@ -83,9 +83,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/bA9gZIKZURHgOnQnE3UNVgv8JkR.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5pMZA0EdgE66jcSCkfDCAtWiizk.jpg",
       "genres": [
-        "боевик",
-        "приключения",
-        "комедия"
+        "Боевик",
+        "Приключения",
+        "Комедия"
       ],
       "countries": [
         "Thailand"
@@ -157,8 +157,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
       "genres": [
-        "комедия",
-        "мелодрама"
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "United States of America"
@@ -229,8 +229,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
       "genres": [
-        "мелодрама",
-        "драма"
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "Japan"
@@ -301,9 +301,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/ik9hlrX7FZbUUoJBtXzxki3nicB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uRIItK2ahR1ewVSBICiBFQrAVB2.jpg",
       "genres": [
-        "криминал",
-        "ужасы",
-        "триллер"
+        "Криминал",
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United States of America",
@@ -600,8 +600,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZTgyMjFkMmYtYzNmZS00NTMyLWE2NDktNmRjYmRhNDIxZDExXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Romance",
-        "Drama"
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -821,7 +821,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYTAyODNhY2EtNGMwZi00OGZiLWE5YWEtOTUzOGYzYTlkMDQyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Thriller"
+        "Триллер"
       ],
       "countries": [],
       "runtime": null,
@@ -879,7 +879,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjkwYWYwMTctM2MyZi00MzM1LWFmNjktNDQxZGU4MzU0NDYwXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States"

@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
       "genres": [
-        "детектив",
-        "триллер"
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -83,9 +83,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
       "genres": [
-        "драма",
-        "триллер",
-        "детектив"
+        "Драма",
+        "Триллер",
+        "Детектив"
       ],
       "countries": [
         "United Kingdom"
@@ -157,8 +157,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
       "genres": [
-        "комедия",
-        "мелодрама"
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "Italy"
@@ -229,7 +229,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "Argentina",
@@ -301,9 +301,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ohyzHC7naW2Cnq4rNYjYTy2FVcb.jpg",
       "genres": [
-        "криминал",
-        "боевик",
-        "триллер"
+        "Криминал",
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -375,10 +375,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/5xZWG7HdgxI8EAABKQHZtGeG7Ea.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
       "genres": [
-        "мультфильм",
-        "фантастика",
-        "криминал",
-        "детектив"
+        "Мультфильм",
+        "Фантастика",
+        "Криминал",
+        "Детектив"
       ],
       "countries": [
         "United States",
@@ -484,8 +484,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg",
       "genres": [
-        "драма",
-        "история"
+        "Драма",
+        "История"
       ],
       "countries": [
         "United States"
@@ -735,9 +735,9 @@
       "poster": "https://images.metahub.space/poster/small/tt42697813/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
+        "Ужасы",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "Indonesia, India"
@@ -853,10 +853,10 @@
       "poster": "https://images.metahub.space/poster/small/tt35669487/img",
       "backdrop": null,
       "genres": [
-        "Romance",
-        "Drama",
-        "Horror",
-        "Fantasy"
+        "Мелодрама",
+        "Драма",
+        "Ужасы",
+        "Фэнтези"
       ],
       "countries": [],
       "runtime": null,
@@ -914,9 +914,9 @@
       "poster": "https://images.metahub.space/poster/small/tt39556297/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Crime",
-        "Action"
+        "Комедия",
+        "Криминал",
+        "Боевик"
       ],
       "countries": [
         "South Korea"
@@ -1000,9 +1000,9 @@
       "poster": "https://images.metahub.space/poster/small/tt6300910/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Crime"
+        "Боевик",
+        "Приключения",
+        "Криминал"
       ],
       "countries": [
         "United States"
@@ -1134,9 +1134,9 @@
       "poster": "https://images.metahub.space/poster/small/tt27897176/img",
       "backdrop": null,
       "genres": [
-        "Family",
-        "Fantasy",
-        "Drama"
+        "Семейный",
+        "Фэнтези",
+        "Драма"
       ],
       "countries": [
         "Canada, New Zealand"
@@ -1300,7 +1300,7 @@
       "poster": "https://images.metahub.space/poster/small/tt32582520/img",
       "backdrop": null,
       "genres": [
-        "Fantasy"
+        "Фэнтези"
       ],
       "countries": [],
       "runtime": null,

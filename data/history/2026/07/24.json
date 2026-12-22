@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/pJ4UwvLpek1jK8d540Ho8xI08iL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jzDjIHDknKz9jhTvBF9aSeoax1V.jpg",
       "genres": [
-        "комедия",
-        "криминал",
-        "драма"
+        "Комедия",
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -85,7 +85,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/qzro574xelekqSTESEL09qpO2qh.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/z1Z1vW3bu27UUXD70vyqAcCeXU1.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -155,9 +155,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/pUvs1iFFMDy3sNp5dNmkRak1oxD.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/2kQ71k6dq7DVNYuYY9ylNvRFKTv.jpg",
       "genres": [
-        "триллер",
-        "драма",
-        "детектив"
+        "Триллер",
+        "Драма",
+        "Детектив"
       ],
       "countries": [
         "Spain"

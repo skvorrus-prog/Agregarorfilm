@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/fSPbxVI1q5sCS4fegzoFByzE749.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/z2Uf0yntMjY0XG87YfoqeHjIUGD.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America"
@@ -81,10 +81,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/16oqRrWVzQm6qdGfBxvziZ2UiMT.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/hDwl0YMxwGhNe7u8wgHHk2Hyw3W.jpg",
       "genres": [
-        "телевизионный фильм",
-        "семейный",
-        "боевик",
-        "фантастика"
+        "ТВ-фильм",
+        "Семейный",
+        "Боевик",
+        "Фантастика"
       ],
       "countries": [
         "Canada",
@@ -159,8 +159,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/vG6rXAyLSu5MqIZG5jTjP6tpdbl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tThekN7w7Kyo41FGrrKYfC0ViVE.jpg",
       "genres": [
-        "документальный",
-        "музыка"
+        "Документальный",
+        "Музыка"
       ],
       "countries": [
         "Argentina"

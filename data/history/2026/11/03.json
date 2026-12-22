@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/909iKtZQg7PWjBxNuFkTCd1LrGW.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5MBdRdiGv3AKzZDGbni88xc6JFi.jpg",
       "genres": [
-        "криминал",
-        "фантастика",
-        "триллер"
+        "Криминал",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United States of America",
@@ -87,10 +87,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/4KaPZSKnInnArErTTgy9Oy14leR.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jiFLiatBtBALlAzV5R72gzspBad.jpg",
       "genres": [
-        "боевик",
-        "криминал",
-        "драма",
-        "триллер"
+        "Боевик",
+        "Криминал",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "United States of America",
@@ -292,8 +292,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/uW5YMPxJUzT9bkafrCKHXjPTCoQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
       "genres": [
-        "ужасы",
-        "триллер"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United States of America",
@@ -536,9 +536,9 @@
       "poster": "https://images.metahub.space/poster/small/tt34206385/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Biography",
-        "Crime"
+        "Боевик",
+        "Биография",
+        "Криминал"
       ],
       "countries": [
         "United States"

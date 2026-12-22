@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/eTjUnXaWpkQbuDcBQV8oI1IeC9r.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jLuGZc84MvPYCQomQg9DI72mstt.jpg",
       "genres": [
-        "приключения",
-        "криминал",
-        "детектив"
+        "Приключения",
+        "Криминал",
+        "Детектив"
       ],
       "countries": [
         "United States of America"
@@ -109,7 +109,7 @@
       "poster": "https://images.metahub.space/poster/small/tt37275992/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ziOpmyZufqM7IusfThzBr1E9wqa.jpg",
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "Denmark"
@@ -210,9 +210,9 @@
       "poster": "https://images.metahub.space/poster/small/tt37853455/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mfgNUnFB25BNIwe9iPJ17cUN64S.jpg",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
+        "Комедия",
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "United States"
@@ -506,9 +506,9 @@
       "poster": "https://images.metahub.space/poster/small/tt28014327/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
+        "Боевик",
+        "Приключения",
+        "Комедия"
       ],
       "countries": [
         "United States"

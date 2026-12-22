@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/612ZyfilK8CVEEFphgPb3GOw0NF.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/z8mTDyKdAWjKsD0vwa7e9LTSY1j.jpg",
       "genres": [
-        "триллер",
-        "криминал",
-        "драма"
+        "Триллер",
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "Brazil"
@@ -85,7 +85,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/c3hLMqh2QqJd7m1ar6rxw9eio35.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United Kingdom"
@@ -155,7 +155,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/mIIcUNjuMvF3TLqb5JPSPKwYPcA.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vFLe1fespB5YMi9ZYg1XHxerWpW.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America"
@@ -225,9 +225,9 @@
       "poster": "https://images.metahub.space/poster/small/tt0427340/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
+        "Боевик",
+        "Приключения",
+        "Фэнтези"
       ],
       "countries": [
         "United States, Australia, Canada, Iceland, United Kingdom"
@@ -486,9 +486,9 @@
       "poster": "https://images.metahub.space/poster/small/tt12042730/img",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Comedy",
-        "Drama"
+        "Приключения",
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -603,9 +603,9 @@
       "poster": "https://images.metahub.space/poster/small/tt10375624/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
+        "Комедия",
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "США"

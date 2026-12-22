@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/201CEvG6ayNj71iSLxxEk7pUv0N.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/l4xqxKS7nlOni6bnTHWi3USyp4o.jpg",
       "genres": [
-        "комедия",
-        "драма"
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -83,7 +83,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/6cMncNaBZK53DjEJqdX1Pow0fVY.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/4ZeaWA6DzFVOjWTi70b9ZAaQktf.jpg",
       "genres": [
-        "ужасы"
+        "Ужасы"
       ],
       "countries": [
         "United Kingdom",
@@ -157,10 +157,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/gtOZxylm1iZdLiTvSQfbUMCRHEt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg",
       "genres": [
-        "музыка",
-        "комедия",
-        "драма",
-        "телевизионный фильм"
+        "Музыка",
+        "Комедия",
+        "Драма",
+        "ТВ-фильм"
       ],
       "countries": [
         "United States of America",
@@ -235,9 +235,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/vydMBwJfkpfbVbD9muq906tJ7Hw.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/yzdMGn8IRHSGuV8AIzw19wkRU2W.jpg",
       "genres": [
-        "комедия",
-        "музыка",
-        "драма"
+        "Комедия",
+        "Музыка",
+        "Драма"
       ],
       "countries": [
         "United States of America"
@@ -309,9 +309,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/uwoTTTDXSTXzEpSlIVARkBql6cp.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg",
       "genres": [
-        "комедия",
-        "криминал",
-        "триллер"
+        "Комедия",
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "Canada",
@@ -385,7 +385,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/8T6VtOIDNA09Ochdql05bBsMHc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/oAFBdUTyyJZ7EMImZAdMGuPvt6V.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "Germany"

@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -81,8 +81,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
       "genres": [
-        "мелодрама",
-        "комедия"
+        "Мелодрама",
+        "Комедия"
       ],
       "countries": [
         "Japan"
@@ -153,8 +153,8 @@
       "poster": "https://images.metahub.space/poster/small/tt31024997/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
       "genres": [
-        "Mystery",
-        "Thriller"
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom"
@@ -249,9 +249,9 @@
       "poster": "https://images.metahub.space/poster/small/tt12908150/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Sci-Fi"
+        "Драма",
+        "Фэнтези",
+        "Фантастика"
       ],
       "countries": [
         "United States"
@@ -335,9 +335,9 @@
       "poster": "https://images.metahub.space/poster/small/tt22478818/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Biography",
-        "Drama"
+        "Боевик",
+        "Биография",
+        "Драма"
       ],
       "countries": [
         "United Kingdom, Italy, United States, Switzerland, Germany, South Georgia and the South Sandwich Islands, Swaziland"

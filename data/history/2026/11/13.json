@@ -1,6 +1,6 @@
 {
   "date": "2026-11-13",
-  "count": 11,
+  "count": 10,
   "movies": [
     {
       "id": "tt32324552",
@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/7nSzaAYx3CyqU7TtA2X91AGXTvB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
       "genres": [
-        "история",
-        "боевик",
-        "драма"
+        "История",
+        "Боевик",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -85,8 +85,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sdYU5S9SMWk9Wr3IMP0538k341l.jpg",
       "genres": [
-        "документальный",
-        "криминал"
+        "Документальный",
+        "Криминал"
       ],
       "countries": [
         "United Kingdom"
@@ -149,207 +149,7 @@
       ]
     },
     {
-      "id": "m_e427b6ab6229",
-      "title": "Быть человеком: История Джуди Хьюман",
-      "original_title": "Быть Хьюмен / Being Heumann",
-      "year": 2026,
-      "overview": "В 1977 году активистка по защите прав людей с инвалидностью Джуди Хьюман возглавила историческую 28-дневную оккупацию Федерального здания в Сан-Франциско, объединив протестующих в борьбе за законы о доступной среде и равные права.",
-      "poster": "https://images.metahub.space/poster/small/tt15095848/img",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "runtime": 127,
-      "imdb_id": "tt15095848",
-      "tmdb_id": 1050981,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": 7.019,
-      "tmdb_vote_count": 27,
-      "popularity": 31.6965,
-      "popularity_source": "TMDB",
-      "theatrical_release_date": null,
-      "digital_release_date": "2026-11-13",
-      "first_detected_at": "2026-11-17T16:13:04.928269+00:00",
-      "last_updated_at": "2026-11-18T20:40:31.100699+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "1080p",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "be0d1c0c875377d1",
-          "movie_id": "m_e427b6ab6229",
-          "event_type": "DIGITAL_PREMIERE",
-          "source_name": "TMDB",
-          "source_release_date": "2026-11-13",
-          "detected_at": "2026-11-18T01:00:29.240591+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "Быть человеком: История Джуди Хьюман",
-          "details": {
-            "quality": "WEB-DL",
-            "overview": "Дерзкая, непокорная и уставшая от пренебрежительного отношения, Джуди Хьюман обращает свое негодование в революцию. В 1977 году она и более 100 борцов за права людей с инвалидностью громко заявили: «Сломана система, не мы».",
-            "poster": "https://image.tmdb.org/t/p/w500/qvxIrRZUsPBTtnwHZg08JpPTJ3N.jpg",
-            "backdrop": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-            "genres": [
-              "драма",
-              "история"
-            ],
-            "countries": [
-              "United States of America"
-            ],
-            "runtime": 127,
-            "popularity": 31.6965,
-            "popularity_source": "TMDB",
-            "tmdb_rating": 7.019,
-            "tmdb_vote_count": 27,
-            "theatrical_release_date": "2026-11-06",
-            "digital_release_date": "2026-11-13"
-          }
-        },
-        {
-          "id": "fea35685e3ecf145",
-          "movie_id": "m_e427b6ab6229",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-17T10:26:12+00:00",
-          "detected_at": "2026-11-17T16:13:04.928269+00:00",
-          "quality": "WEB-DL",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "WinMedia",
-          "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DL 1080p от New-Team | P | WinMedia",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "WinMedia",
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "19cea518befd1b71",
-          "movie_id": "m_e427b6ab6229",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-17T10:36:13+00:00",
-          "detected_at": "2026-11-17T16:13:04.928269+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "WinMedia",
-          "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DLRip-AVC от New-Team | P | WinMedia",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "unknown",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "WinMedia",
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "ecf67965e1884f28",
-          "movie_id": "m_e427b6ab6229",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-17T11:35:43+00:00",
-          "detected_at": "2026-11-17T16:13:04.928269+00:00",
-          "quality": "WEB-DL",
-          "resolution": "720p",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "WinMedia",
-          "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DL 720p от New-Team | P | WinMedia",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "720p",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "WinMedia",
-            "is_secondary_signal": true
-          }
-        },
-        {
-          "id": "998e815ef06107c9",
-          "movie_id": "m_e427b6ab6229",
-          "event_type": "RELEASE_DETECTED",
-          "source_name": "Cinemeta",
-          "source_release_date": null,
-          "detected_at": "2026-11-18T01:00:29.240591+00:00",
-          "quality": "unknown",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "Being Heumann (2026)",
-          "details": {
-            "title": "Being Heumann",
-            "year": 2026,
-            "overview": "In 1977, disability rights activist Judy Heumann leads a historic 28-day occupation of San Francisco's Federal Building, uniting protesters in a fight for accessibility laws and equal rights.",
-            "poster": "https://images.metahub.space/poster/small/tt15095848/img",
-            "genres": [
-              "Biography",
-              "Drama",
-              "History"
-            ],
-            "countries": [
-              "United States"
-            ],
-            "imdb_rating": null,
-            "runtime": null
-          }
-        },
-        {
-          "id": "9b98f7b93ef31b67",
-          "movie_id": "m_e427b6ab6229",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-11-18T17:17:06+00:00",
-          "detected_at": "2026-11-18T20:40:20.204549+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "WinMedia",
-          "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DLRip | P | WinMedia",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "unknown",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "WinMedia",
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "m_1c347b8457a8",
+      "id": "tt15095848",
       "title": "Быть Хьюмен",
       "original_title": "Being Heumann",
       "year": 2026,
@@ -357,8 +157,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYTgyNTZmNTItZjYxOS00Nzk0LWE4MGMtZWE1M2ZkZTk0MmU2XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
       "genres": [
-        "Drama",
-        "History"
+        "Драма",
+        "История"
       ],
       "countries": [
         "United States"
@@ -375,17 +175,17 @@
       "theatrical_release_date": null,
       "digital_release_date": "2026-11-13",
       "first_detected_at": "2026-11-13T11:12:26.849277+00:00",
-      "last_updated_at": "2026-11-16T19:41:44.793008+00:00",
+      "last_updated_at": "2026-11-18T20:40:31.100699+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
+      "best_resolution": "1080p",
       "has_4k": false,
       "has_hdr": false,
       "has_ru_audio": false,
       "events": [
         {
-          "id": "0be9b78cd8e3c689",
-          "movie_id": "m_1c347b8457a8",
+          "id": "60d4a32bfee2e976",
+          "movie_id": "tt15095848",
           "event_type": "DIGITAL_PREMIERE",
           "source_name": "TMDB",
           "source_release_date": "2026-11-13",
@@ -419,8 +219,8 @@
           }
         },
         {
-          "id": "4d4758a58e36b1ea",
-          "movie_id": "m_1c347b8457a8",
+          "id": "016dec54cb9ebab2",
+          "movie_id": "tt15095848",
           "event_type": "WEB_DL_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-11-13T07:38:53+00:00",
@@ -443,8 +243,8 @@
           }
         },
         {
-          "id": "a57058a4c5268eb3",
-          "movie_id": "m_1c347b8457a8",
+          "id": "7fbde4f8ce11d5d0",
+          "movie_id": "tt15095848",
           "event_type": "RELEASE_DETECTED",
           "source_name": "Cinemeta",
           "source_release_date": null,
@@ -472,6 +272,102 @@
             "imdb_rating": null,
             "runtime": null
           }
+        },
+        {
+          "id": "ec2be47f8a253af8",
+          "movie_id": "tt15095848",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-11-17T10:26:12+00:00",
+          "detected_at": "2026-11-17T16:13:04.928269+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "WinMedia",
+          "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DL 1080p от New-Team | P | WinMedia",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "WinMedia",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "a18afbe73497a5a6",
+          "movie_id": "tt15095848",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-11-17T10:36:13+00:00",
+          "detected_at": "2026-11-17T16:13:04.928269+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "WinMedia",
+          "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DLRip-AVC от New-Team | P | WinMedia",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "WinMedia",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "124693c601d6dfd1",
+          "movie_id": "tt15095848",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-11-17T11:35:43+00:00",
+          "detected_at": "2026-11-17T16:13:04.928269+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "WinMedia",
+          "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DL 720p от New-Team | P | WinMedia",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "WinMedia",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "987451ccd7221ab6",
+          "movie_id": "tt15095848",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-11-18T17:17:06+00:00",
+          "detected_at": "2026-11-18T20:40:20.204549+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "WinMedia",
+          "raw_title": "Быть человеком: История Джуди Хьюман / Быть Хьюмен / Being Heumann (2026) WEB-DLRip | P | WinMedia",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "WinMedia",
+            "is_secondary_signal": true
+          }
         }
       ]
     },
@@ -484,8 +380,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYWEzOTg5ZWQtODE1Mi00NzFiLTllYWQtYzk4ZTQ0NjI4YzVjXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
       "genres": [
-        "Mystery",
-        "Thriller"
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -653,9 +549,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNTE4ZTM3ODktZmJmNS00ZGIyLWI4NjgtMGE2NzY4YTVjODMwXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Biography",
-        "Drama",
-        "History"
+        "Биография",
+        "Драма",
+        "История"
       ],
       "countries": [
         "United Kingdom, United States"
@@ -715,7 +611,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNWU0ZjM1YjYtMGZkZi00NTBiLTgxMGItMzVhZDgyZTkyY2ZhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "United States, Italy, Serbia, Canada"
@@ -775,8 +671,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZjc5NGY1NGItNzA1Mi00MGZlLThlNTAtM2E1MGY3ZGU5MTY2XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Romance",
-        "Drama"
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "Hungary, United States"
@@ -964,7 +860,7 @@
       "poster": "https://images.metahub.space/poster/small/tt33451014/img",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "Spain"
@@ -1072,8 +968,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZGQ2NzNlNWEtNmMxZC00NGFlLTgyZGMtNzllZjg0ZWYwNTE5XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "War",
-        "Drama"
+        "Военный",
+        "Драма"
       ],
       "countries": [
         "United States"

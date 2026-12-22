@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ssyMqGKTT6YXEuuuiDOvV2mPiYs.jpg",
       "genres": [
-        "мелодрама",
-        "фэнтези",
-        "телевизионный фильм"
+        "Мелодрама",
+        "Фэнтези",
+        "ТВ-фильм"
       ],
       "countries": [
         "United States"
@@ -85,8 +85,8 @@
       "poster": "https://images.metahub.space/poster/small/tt31183803/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Thriller"
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "Sweden, United Kingdom, Greece, Norway"

@@ -196,8 +196,10 @@ class App {
   }
 
   async loadData() {
+    const dataVersion = document.querySelector('meta[name="data-version"]')?.content || '';
+    const versionQuery = dataVersion ? `?v=${encodeURIComponent(dataVersion)}` : '';
     try {
-      const resp = await fetch(`data/catalog.json?v=${Date.now()}`);
+      const resp = await fetch(`data/catalog.json${versionQuery}`);
       if (!resp.ok) {
         throw new Error(`Catalog load failed: ${resp.status}`);
       }
@@ -207,7 +209,7 @@ class App {
 
       // Attempt to load on_this_day.json
       try {
-        const otdResp = await fetch(`data/on_this_day.json?v=${Date.now()}`);
+        const otdResp = await fetch(`data/on_this_day.json${versionQuery}`);
         if (otdResp.ok) {
           this.onThisDayData = await otdResp.json();
         }
@@ -239,7 +241,7 @@ class App {
     });
 
     if (this.genreFilter) {
-      const sortedGenres = Array.from(genres).sort();
+      const sortedGenres = Array.from(genres).sort((a, b) => a.localeCompare(b, 'ru'));
       sortedGenres.forEach(g => {
         const opt = document.createElement('option');
         opt.value = g;
@@ -435,11 +437,11 @@ class App {
             <span class="timeline-date">${dt}</span>
             <div>
               <div style="font-size: 0.85rem; font-weight: 700; color: #fff;">
-                ${eventTitle}
-                <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: normal;">(${ev.source_name})</span>
+                ${this.escapeHtml(eventTitle)}
+                <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: normal;">(${this.escapeHtml(ev.source_name)})</span>
               </div>
-              <div style="font-size: 0.78rem; color: var(--text-secondary); margin-top: 0.2rem;">${tagsStr}</div>
-              ${ev.release_group ? `<div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem;">Релиз-группа: ${ev.release_group}</div>` : ''}
+              <div style="font-size: 0.78rem; color: var(--text-secondary); margin-top: 0.2rem;">${this.escapeHtml(tagsStr)}</div>
+              ${ev.release_group ? `<div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem;">Релиз-группа: ${this.escapeHtml(ev.release_group)}</div>` : ''}
             </div>
           </div>
         `;

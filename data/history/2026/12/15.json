@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/4eihjyhuUCB1TVNuMuQpmzULu6O.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
       "genres": [
-        "драма",
-        "история",
-        "мелодрама"
+        "Драма",
+        "История",
+        "Мелодрама"
       ],
       "countries": [
         "United States"
@@ -133,8 +133,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
       "genres": [
-        "комедия",
-        "драма"
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "Italy"
@@ -205,9 +205,9 @@
       "poster": "https://images.metahub.space/poster/small/tt34385689/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
       "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Криминал",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "France, United States, Poland, Italy"
@@ -436,9 +436,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
       "genres": [
-        "мультфильм",
-        "боевик",
-        "приключения"
+        "Мультфильм",
+        "Боевик",
+        "Приключения"
       ],
       "countries": [
         "United States"
@@ -510,9 +510,9 @@
       "poster": "https://images.metahub.space/poster/small/tt10676052/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
+        "Боевик",
+        "Приключения",
+        "Фантастика"
       ],
       "countries": [
         "United Kingdom, United States, Canada, New Zealand"

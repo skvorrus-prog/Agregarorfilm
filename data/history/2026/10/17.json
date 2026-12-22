@@ -11,9 +11,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMmJkNGNiNjgtMzFlYy00ZDI5LWI2YzktZGVjYjI5MjQyMGU3XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Crime",
-        "Horror",
-        "Mystery"
+        "Криминал",
+        "Ужасы",
+        "Детектив"
       ],
       "countries": [
         "Canada, United States"
@@ -73,9 +73,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BN2I3MjIzYzMtNDkxNS00ZDIzLWEzZjktNDJlZDZlOGZlMTMxXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Fantasy",
-        "Horror",
-        "Mystery"
+        "Фэнтези",
+        "Ужасы",
+        "Детектив"
       ],
       "countries": [
         "United States, Ireland"
@@ -135,8 +135,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDQxMWY4NmUtMDQ2OS00ZDEwLWJiYzQtM2JkNGRjYzMwMGZjXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Family",
-        "Comedy"
+        "Семейный",
+        "Комедия"
       ],
       "countries": [
         "Spain, Portugal"
@@ -268,8 +268,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYTY5N2YyOGEtNjhhNC00MDBjLTlmNTQtYjM4MDkxNDkxNDA0XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Mystery",
-        "Thriller"
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "Spain, Dominican Republic"
@@ -425,9 +425,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMWU2M2YyNTMtZGM4ZC00MDcwLWI3NmItZWM0YjIyOTEyNDZhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Thriller"
+        "Боевик",
+        "Комедия",
+        "Триллер"
       ],
       "countries": [
         "United States, Finland, Norway"
@@ -631,8 +631,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjkyZTA5NzAtYWU3Zi00MWM4LTgxNzAtNDQxY2JmNjMwYjk4XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Sci-Fi",
-        "Thriller"
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -740,8 +740,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNDg4NTdjYmYtN2ZiNi00YWUwLWE4MzItMWU3ZTM3NTNiZTY5XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United States, Canada"
@@ -801,9 +801,9 @@
       "poster": "https://images.metahub.space/poster/small/tt34471850/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Crime",
-        "Drama"
+        "Боевик",
+        "Криминал",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -863,7 +863,7 @@
       "poster": "https://images.metahub.space/poster/small/tt27860118/img",
       "backdrop": null,
       "genres": [
-        "Romance"
+        "Мелодрама"
       ],
       "countries": [
         "Korea"

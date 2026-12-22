@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/7s1bJdyNvJWEj88GlG1ZasvmrqG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vHToMb5AuLQPLCmeonZt1CnkDyO.jpg",
       "genres": [
-        "фантастика",
-        "ужасы"
+        "Фантастика",
+        "Ужасы"
       ],
       "countries": [
         "United States of America"
@@ -83,10 +83,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/dCEvwyR3XlTos78iHZzPa8a3urg.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/gRh0ZzVpjVW03AnOQNsO5aSYN9b.jpg",
       "genres": [
-        "фантастика",
-        "приключения",
-        "триллер",
-        "боевик"
+        "Фантастика",
+        "Приключения",
+        "Триллер",
+        "Боевик"
       ],
       "countries": [
         "Canada"

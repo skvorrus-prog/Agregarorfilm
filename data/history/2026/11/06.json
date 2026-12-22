@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "Italy",
@@ -85,8 +85,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/uvwAKeTTf9s0k69xelRXQbs6Hb7.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5DEE6tP6FOkgfjvoQYvjNjvt3cn.jpg",
       "genres": [
-        "документальный",
-        "криминал"
+        "Документальный",
+        "Криминал"
       ],
       "countries": [
         "Spain"
@@ -157,7 +157,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America"
@@ -256,7 +256,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BM2ZmYjRiNjQtNDA4OS00YjYwLWI2MzgtZmI0MmM4MmFmY2M2XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "USA"

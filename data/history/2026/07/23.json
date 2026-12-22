@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/bsvARJcr8FciwZa2noeiFP90DrL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/dk68ykaNd3HdrDJyPJqEGsgvag7.jpg",
       "genres": [
-        "боевик",
-        "триллер",
-        "криминал"
+        "Боевик",
+        "Триллер",
+        "Криминал"
       ],
       "countries": [
         "Thailand"
@@ -85,8 +85,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/cj3uvHPlfEmdy8veYczXs7ibHah.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/u017fKh6C7nhOyBeYdRPY8EdhMv.jpg",
       "genres": [
-        "мелодрама",
-        "комедия"
+        "Мелодрама",
+        "Комедия"
       ],
       "countries": [
         "Kuwait",

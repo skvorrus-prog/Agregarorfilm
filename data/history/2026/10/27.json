@@ -11,9 +11,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZjdhZGQ2ZGItOTI1MC00YjQ0LTliOTMtNTVlM2ViMzdiOTQ0XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/2ASkOyNYZvDs3M9xzKhckYmcRz4.jpg",
       "genres": [
-        "Horror",
-        "Science Fiction",
-        "Comedy"
+        "Ужасы",
+        "Фантастика",
+        "Комедия"
       ],
       "countries": [
         "New Zealand"
@@ -109,9 +109,9 @@
       "poster": "https://images.metahub.space/poster/small/tt36583977/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
       "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
+        "Мультфильм",
+        "Боевик",
+        "Приключения"
       ],
       "countries": [
         "United States, Japan"
@@ -216,8 +216,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/zJkpdPkIQWsDojHl0hTvhH9H5ya.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
       "genres": [
-        "мелодрама",
-        "триллер"
+        "Мелодрама",
+        "Триллер"
       ],
       "countries": [
         "Germany"
@@ -336,9 +336,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/jFiMdTG8Hw41A3VxrzLEWtMFIYX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mCSWDVb87GpfQKEyvHIlBt6Obht.jpg",
       "genres": [
-        "комедия",
-        "драма",
-        "история"
+        "Комедия",
+        "Драма",
+        "История"
       ],
       "countries": [
         "Canada",
@@ -484,8 +484,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/lkcSRoS5FXzzNi13ug6kenL2vi2.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/9qxyrJfjk577ym5WD6HCDmunoyO.jpg",
       "genres": [
-        "детектив",
-        "триллер"
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States of America"
@@ -1091,9 +1091,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMWM1OTQ3MjAtNDQzZC00ZDE3LWJkYWEtOTQxZTM0ZGM3YWNmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller"
+        "Драма",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States, Hungary"

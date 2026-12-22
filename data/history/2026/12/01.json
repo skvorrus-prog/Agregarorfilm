@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/2rfHv4lMczVOdMj3BXDd2sTmsEe.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sriVc8FOjlZgTE7HRMBoLVFy9AB.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United Kingdom"
@@ -81,9 +81,9 @@
       "poster": "https://images.metahub.space/poster/small/tt32536315/img",
       "backdrop": null,
       "genres": [
-        "Biography",
-        "Comedy",
-        "Drama"
+        "Биография",
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "Ireland, United States"
@@ -223,8 +223,8 @@
       "poster": "https://images.metahub.space/poster/small/tt34386754/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "War"
+        "Драма",
+        "Военный"
       ],
       "countries": [
         "China"
@@ -356,9 +356,9 @@
       "poster": "https://images.metahub.space/poster/small/tt34890576/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
+        "Ужасы",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom, United States"
@@ -953,8 +953,8 @@
       "poster": "https://images.metahub.space/poster/small/tt40311603/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Fantasy"
+        "Комедия",
+        "Фэнтези"
       ],
       "countries": [
         "United Kingdom"

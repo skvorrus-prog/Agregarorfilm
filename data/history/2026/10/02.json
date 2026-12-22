@@ -1,6 +1,6 @@
 {
   "date": "2026-10-02",
-  "count": 18,
+  "count": 17,
   "movies": [
     {
       "id": "tt33038782",
@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/eTWcOmwSqC8Xr5o5VKFj7BFHKSI.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/dBziuJUx0tteX1eSzKj05twjDJi.jpg",
       "genres": [
-        "комедия",
-        "триллер",
-        "криминал"
+        "Комедия",
+        "Триллер",
+        "Криминал"
       ],
       "countries": [
         "United States of America"
@@ -121,8 +121,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTQ2MzlkZWEtNmQ3MC00YWE5LWEwYTctZmU3MzJkYmU2OWQxXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rzxBvCix5Ebl3KYPIXpD8hy64uE.jpg",
       "genres": [
-        "Action",
-        "Thriller"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom, Italy"
@@ -494,7 +494,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/bHiAp8WWHgfUrJmRnoiw4URYGcq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qkxk9URcK33HK54YSXFPQO8aqJH.jpg",
       "genres": [
-        "ужасы"
+        "Ужасы"
       ],
       "countries": [
         "United States of America"
@@ -564,7 +564,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/kAi0sMAximFfLjAG3FdtpXv3J7Y.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qRrOatipy002uFn4pPKGSAFS8SG.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America",
@@ -636,8 +636,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
       "genres": [
-        "драма",
-        "мелодрама"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "United States of America"
@@ -735,8 +735,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/blXiN8wIQ5ObMSCud0pMVbANEjT.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/v65hwf9S6mxFtobq4w6SlLnWgLq.jpg",
       "genres": [
-        "комедия",
-        "криминал"
+        "Комедия",
+        "Криминал"
       ],
       "countries": [
         "United States of America"
@@ -911,9 +911,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNTg2YWNkN2EtMzc1Ny00ZTBhLWFmYTItMmMyNzhjNjhhNmVhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
+        "Боевик",
+        "Приключения",
+        "Фэнтези"
       ],
       "countries": [
         "United States"
@@ -973,9 +973,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZGY2MDU2Y2YtOTkzNC00MTY4LThkODYtNWIxNmRlZmRjZWJlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
+        "Боевик",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -1035,7 +1035,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjllN2MwODMtNjAyYS00NTAxLTkyNDgtZTJhMGUzNGQwYjdkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "United Kingdom"
@@ -1087,68 +1087,6 @@
       ]
     },
     {
-      "id": "m_59d05a32e1d0",
-      "title": "Утёс",
-      "original_title": "Блеф / The Bluff",
-      "year": 2026,
-      "overview": "Карибская женщина раскрывает свое тайное прошлое, когда на ее остров вторгаются злобные пираты.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BZDVlYWM2YjAtZTUxMS00OWEwLWI4YWMtNmFhMjU3MDY4OGJkXkEyXkFqcGc@._V1_SX250.jpg",
-      "backdrop": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "runtime": null,
-      "imdb_id": "tt14181714",
-      "tmdb_id": null,
-      "imdb_rating": 5.8,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-10-02T15:52:32.981894+00:00",
-      "last_updated_at": "2026-10-02T15:52:49.709530+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": true,
-      "events": [
-        {
-          "id": "881000597aef27b0",
-          "movie_id": "m_59d05a32e1d0",
-          "event_type": "RU_AUDIO_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-10-02T11:00:52+00:00",
-          "detected_at": "2026-10-02T15:52:32.981894+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": "RU",
-          "release_group": null,
-          "raw_title": "Утёс / Блеф / The Bluff (2026) WEB-DLRip-AVC от DoMiNo & селезень | D, P | WinMedia, LostFilm, Red Head Sound",
-          "details": {
-            "quality": "WEB-DL",
-            "resolution": "unknown",
-            "hdr": null,
-            "audio": null,
-            "language": "RU",
-            "release_group": null,
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
-    {
       "id": "m_0b453a3d732c",
       "title": "Триумф сердца",
       "original_title": "Triumph of the Heart",
@@ -1157,8 +1095,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNmY5MTc1MDItYzRmZC00MThmLTliZTQtMGM3ZjZlMjEyNWFiXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "History"
+        "Драма",
+        "История"
       ],
       "countries": [],
       "runtime": null,
@@ -1240,8 +1178,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYTVmMWU4NDMtNmI4MS00M2VmLWIzM2UtMTg1ODUzMmE4ZDU1XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Science Fiction",
-        "Thriller"
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -1349,7 +1287,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMzQ5MjUxOTktM2ZkYi00NDBiLWE1ZDctZjU2YjIwZjVlYjA4XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "United States"
@@ -1401,7 +1339,7 @@
       ]
     },
     {
-      "id": "m_aad3f9516323",
+      "id": "tt14181714",
       "title": "Блеф",
       "original_title": "Утёс / The Bluff",
       "year": 2026,
@@ -1409,9 +1347,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDVlYWM2YjAtZTUxMS00OWEwLWI4YWMtNmFhMjU3MDY4OGJkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Боевик",
+        "Приключения",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -1428,7 +1366,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-10-02T08:50:05.334598+00:00",
-      "last_updated_at": "2026-10-02T08:50:21.500972+00:00",
+      "last_updated_at": "2026-10-02T15:52:49.709530+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "unknown",
@@ -1437,8 +1375,8 @@
       "has_ru_audio": true,
       "events": [
         {
-          "id": "eb3c082ac2a53ada",
-          "movie_id": "m_aad3f9516323",
+          "id": "57abc0093a225c51",
+          "movie_id": "tt14181714",
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-10-02T05:57:28+00:00",
@@ -1459,6 +1397,30 @@
             "release_group": "WinMedia",
             "is_secondary_signal": true
           }
+        },
+        {
+          "id": "922f9a2c836d0aa4",
+          "movie_id": "tt14181714",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-02T11:00:52+00:00",
+          "detected_at": "2026-10-02T15:52:32.981894+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Утёс / Блеф / The Bluff (2026) WEB-DLRip-AVC от DoMiNo & селезень | D, P | WinMedia, LostFilm, Red Head Sound",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
         }
       ]
     },
@@ -1471,7 +1433,7 @@
       "poster": "https://images.metahub.space/poster/small/tt25400540/img",
       "backdrop": null,
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "India"
@@ -1531,9 +1493,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMDU0NjcwOGQtNjNjOS00NzQ3LWIwM2YtYWVmODZjMzQzN2ExXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
+        "Ужасы",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom, United States, Hungary, Australia, New Zealand, Canada"
@@ -1617,8 +1579,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDlmZTY4MDMtYmJiYS00MTkxLTk2OWQtOThkN2E2Y2UzYTMzXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Romance"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "China, Canada, United States, Hong Kong"

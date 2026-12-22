@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/hCALD2uCetzUjj40k8TUMnsA397.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/cxAOlicoljfeXzuNKKpElM4Bovc.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United Kingdom"
@@ -81,10 +81,10 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYzBjOTcxMWMtMjkyOS00ZjE4LWEwMjItZmUzMjcxYzIwOWIyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/zQmaXGt8MYNRZaV2YVqkFbCoTWq.jpg",
       "genres": [
-        "Horror",
-        "Science Fiction",
-        "Fantasy",
-        "Drama"
+        "Ужасы",
+        "Фантастика",
+        "Фэнтези",
+        "Драма"
       ],
       "countries": [],
       "runtime": 89,
@@ -211,9 +211,9 @@
       "poster": "https://images.metahub.space/poster/small/tt36983905/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/y0reRTsewsPh0ePtgvDeLIsb5Wk.jpg",
       "genres": [
-        "Action",
-        "Drama",
-        "History"
+        "Боевик",
+        "Драма",
+        "История"
       ],
       "countries": [
         "United Kingdom, Germany, United States"
@@ -893,8 +893,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZTJkM2UzZWUtYTE3ZC00Nzg2LWE4OTYtNGJiNTZjYzc5YzhiXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "TV Movie",
-        "Thriller"
+        "ТВ-фильм",
+        "Триллер"
       ],
       "countries": [
         "France"
@@ -954,8 +954,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMjBjZTA1YTEtZmZlYy00ODk1LWIxMDItMTE3N2FiMWVhODFkXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama"
+        "Боевик",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -1015,8 +1015,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOTdlMWU0NmItMGU2OS00MjZmLWFkNTYtMmIwM2Q0YzgwZThmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama"
+        "Боевик",
+        "Драма"
       ],
       "countries": [
         "Malaysia"

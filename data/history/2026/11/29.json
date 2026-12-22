@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
       "genres": [
-        "мелодрама",
-        "комедия",
-        "телевизионный фильм"
+        "Мелодрама",
+        "Комедия",
+        "ТВ-фильм"
       ],
       "countries": [
         "United States"
@@ -116,8 +116,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
       "genres": [
-        "боевик",
-        "драма"
+        "Боевик",
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -188,8 +188,8 @@
       "poster": "https://images.metahub.space/poster/small/tt36695282/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Romance"
+        "Драма",
+        "Мелодрама"
       ],
       "countries": [
         "Philippines"
@@ -249,7 +249,7 @@
       "poster": "https://images.metahub.space/poster/small/tt20355310/img",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United Kingdom, New Zealand"

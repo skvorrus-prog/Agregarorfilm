@@ -1,18 +1,18 @@
 {
   "date": "2026-11-19",
-  "count": 3,
+  "count": 2,
   "movies": [
     {
-      "id": "m_ccc602c226d3",
+      "id": "tt50016818",
       "title": "Последний ужин",
-      "original_title": "Последняя трапеза / Son Yemek / Last Meal",
+      "original_title": "Son Yemek",
       "year": 2026,
-      "overview": null,
-      "poster": "https://images.metahub.space/poster/small/tt50016818/img",
+      "overview": "Пианистка спасает загадочного мужчину, что становится началом страстного романа. Он исчезает, но спустя годы возвращается, и трагические события навсегда меняют их судьбы и связывающую их любовь.",
+      "poster": "https://image.tmdb.org/t/p/w500/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
       "genres": [
-        "Drama",
-        "Romance"
+        "Мелодрама",
+        "Драма"
       ],
       "countries": [
         "Turkey"
@@ -22,13 +22,13 @@
       "tmdb_id": 1561834,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 8.083,
-      "tmdb_vote_count": 12,
-      "popularity": 36.8787,
+      "tmdb_rating": 8.0,
+      "tmdb_vote_count": 17,
+      "popularity": 15.2375,
       "popularity_source": "TMDB",
-      "theatrical_release_date": null,
+      "theatrical_release_date": "2026-11-18",
       "digital_release_date": "2026-11-19",
-      "first_detected_at": "2026-11-24T13:55:48.802569+00:00",
+      "first_detected_at": "2026-11-21T02:27:17.744105+00:00",
       "last_updated_at": "2026-11-24T23:56:55.427923+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
@@ -38,8 +38,8 @@
       "has_ru_audio": true,
       "events": [
         {
-          "id": "efe0102c829e7480",
-          "movie_id": "m_ccc602c226d3",
+          "id": "36a22136349f2f16",
+          "movie_id": "tt50016818",
           "event_type": "DIGITAL_PREMIERE",
           "source_name": "TMDB",
           "source_release_date": "2026-11-19",
@@ -73,8 +73,8 @@
           }
         },
         {
-          "id": "ecfa0352c8c26d56",
-          "movie_id": "m_ccc602c226d3",
+          "id": "22ea4841c695a20c",
+          "movie_id": "tt50016818",
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-11-24T05:29:48+00:00",
@@ -97,8 +97,8 @@
           }
         },
         {
-          "id": "653e69615cfa6510",
-          "movie_id": "m_ccc602c226d3",
+          "id": "2608a2b3eeb5c06e",
+          "movie_id": "tt50016818",
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-11-24T11:25:43+00:00",
@@ -121,8 +121,8 @@
           }
         },
         {
-          "id": "2365cf137bca44a9",
-          "movie_id": "m_ccc602c226d3",
+          "id": "10bd7b85db8e6d22",
+          "movie_id": "tt50016818",
           "event_type": "WEB_DL_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-11-24T18:12:52+00:00",
@@ -147,78 +147,6 @@
       ]
     },
     {
-      "id": "tt50016818",
-      "title": "Son Yemek",
-      "original_title": "Son Yemek",
-      "year": 2026,
-      "overview": "Пианистка спасает загадочного мужчину, что становится началом страстного романа. Он исчезает, но спустя годы возвращается, и трагические события навсегда меняют их судьбы и связывающую их любовь.",
-      "poster": "https://image.tmdb.org/t/p/w500/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
-      "genres": [
-        "мелодрама",
-        "драма"
-      ],
-      "countries": [
-        "Turkey"
-      ],
-      "runtime": 122,
-      "imdb_id": "tt50016818",
-      "tmdb_id": 1561834,
-      "imdb_rating": null,
-      "imdb_vote_count": null,
-      "tmdb_rating": 8.0,
-      "tmdb_vote_count": 17,
-      "popularity": 15.2375,
-      "popularity_source": "TMDB",
-      "theatrical_release_date": "2026-11-18",
-      "digital_release_date": "2026-11-19",
-      "first_detected_at": "2026-11-21T02:27:17.744105+00:00",
-      "last_updated_at": "2026-11-21T02:27:24.706405+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "36a22136349f2f16",
-          "movie_id": "tt50016818",
-          "event_type": "DIGITAL_PREMIERE",
-          "source_name": "TMDB",
-          "source_release_date": "2026-11-19",
-          "detected_at": "2026-11-21T02:27:17.744105+00:00",
-          "quality": "WEB-DL",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "Son Yemek",
-          "details": {
-            "quality": "WEB-DL",
-            "overview": "",
-            "poster": "https://image.tmdb.org/t/p/w500/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
-            "backdrop": "https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
-            "genres": [
-              "мелодрама",
-              "драма"
-            ],
-            "countries": [
-              "Turkey"
-            ],
-            "runtime": 122,
-            "popularity": 22.2786,
-            "popularity_source": "TMDB",
-            "tmdb_rating": 7.5,
-            "tmdb_vote_count": 5,
-            "theatrical_release_date": "2026-11-18",
-            "digital_release_date": "2026-11-19"
-          }
-        }
-      ]
-    },
-    {
       "id": "m_c24b20a83ccb",
       "title": "Большие гонки. Пегас 3",
       "original_title": "Fei chi ren sheng 3 / Pegasus 3",
@@ -227,8 +155,8 @@
       "poster": "https://images.metahub.space/poster/small/tt38035835/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Sport"
+        "Комедия",
+        "Спорт"
       ],
       "countries": [
         "China"

@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/e4iLDxqe8fcIG42YORNlh3t1ZJb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mbVx1IL2wx66171Kpr7vTmLssx.jpg",
       "genres": [
-        "ужасы",
-        "комедия"
+        "Ужасы",
+        "Комедия"
       ],
       "countries": [
         "New Zealand",
@@ -85,9 +85,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/duzeXiCKKU9bJUcObIf9zNMZIrC.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/kqzTOVIF5ITH7OfSUx0ybEZXd0W.jpg",
       "genres": [
-        "ужасы",
-        "триллер",
-        "боевик"
+        "Ужасы",
+        "Триллер",
+        "Боевик"
       ],
       "countries": [
         "United States of America"
@@ -159,7 +159,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/1DbNbV9zWT29yAUr45qSbCGCtFz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ax5fGBSTqYEeYkgPmvYK47xdKHj.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -229,7 +229,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/ciHBHFWAUn9tXNpm5NfDOkcgcMx.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/A42JE6WJDMsICN3NU6XkUyYEF5F.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [],
       "runtime": 90,
@@ -295,9 +295,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOThmN2YyMzMtN2Y2Zi00MjViLTg2NzQtNGM0ZDU3ZDAyYThhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
       "genres": [
-        "Action",
-        "Comedy",
-        "Thriller"
+        "Боевик",
+        "Комедия",
+        "Триллер"
       ],
       "countries": [
         "Australia, United States, United Kingdom"
@@ -849,6 +849,167 @@
       ]
     },
     {
+      "id": "tt37281055",
+      "title": "Приятель",
+      "original_title": "Buddy",
+      "year": 2026,
+      "overview": "Приятель:Приятель — британский художественный фильм в жанрах комедии и мюзикла редиссёра Кена Рассела, вышедший в 1971 году.\nПриятель — американский художественный фильм в жанре комедии ужасов с элементами триллера режиссёра Каспера Келли, вышедший в 2026 году.",
+      "poster": "https://images.metahub.space/poster/small/tt37281055/img",
+      "backdrop": null,
+      "genres": [
+        "Ужасы"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt37281055",
+      "tmdb_id": null,
+      "imdb_rating": 6.6,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-10-13T22:53:54.819019+00:00",
+      "last_updated_at": "2026-10-17T15:42:28.634571+00:00",
+      "status": "UHD_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "2160p",
+      "has_4k": true,
+      "has_hdr": true,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "e1ec7d867bae9be5",
+          "movie_id": "tt37281055",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-10-13T22:53:54.819019+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Buddy (2026)",
+          "details": {
+            "title": "Buddy",
+            "year": 2026,
+            "overview": "A brave girl and her friends must escape a kids television show.",
+            "poster": "https://images.metahub.space/poster/small/tt37281055/img",
+            "genres": [
+              "Horror"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": 7.1,
+            "runtime": null
+          }
+        },
+        {
+          "id": "7c23cf75101e344f",
+          "movie_id": "tt37281055",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-14T18:50:08+00:00",
+          "detected_at": "2026-10-14T21:47:36.181609+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Приятель / Бадди / Buddy (2026) WEB-DL 1080p | D, Р",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "92dd0a919d5cbba3",
+          "movie_id": "tt37281055",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-15T16:09:40+00:00",
+          "detected_at": "2026-10-15T17:08:57.425549+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Приятель / Бадди / Buddy (2026) WEB-DL 2160p | 4K | SDR | D, Р",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "deca5f392cccb17d",
+          "movie_id": "tt37281055",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-16T17:54:18+00:00",
+          "detected_at": "2026-10-16T21:20:36.598639+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDrezka Studio",
+          "raw_title": "Приятель / Бадди / Buddy (2026) WEB-DLRip-AVC от DoMiNo & селезень | D, Р | HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDrezka Studio",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "5f78cf3a951f2c6d",
+          "movie_id": "tt37281055",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-17T13:45:29+00:00",
+          "detected_at": "2026-10-17T15:42:20.500211+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Приятель / Бадди / Buddy (2026) WEB-DL 720p | D, Р",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
       "id": "m_bb0f7e13992e",
       "title": "Войны ниндзя: Черная лиса против ниндзя",
       "original_title": "Ninja Wars: Blackfox Vs Shogun’s Ninja",
@@ -857,8 +1018,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZTdmNTQ3ZTctMWMwMi00NTRhLTlhNDAtZWNhNzBjMDRlMjg5XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "History"
+        "Боевик",
+        "История"
       ],
       "countries": [
         "Japan"
@@ -910,82 +1071,17 @@
       ]
     },
     {
-      "id": "tt37281055",
-      "title": "Buddy",
-      "original_title": "Buddy",
-      "year": 2026,
-      "overview": "Ба́дди — английское прозвище, изредка может быть личным именем.",
-      "poster": "https://images.metahub.space/poster/small/tt37281055/img",
-      "backdrop": null,
-      "genres": [
-        "Horror"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "runtime": null,
-      "imdb_id": "tt37281055",
-      "tmdb_id": null,
-      "imdb_rating": 6.6,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-10-13T22:53:54.819019+00:00",
-      "last_updated_at": "2026-10-13T22:54:02.255060+00:00",
-      "status": "ANNOUNCED",
-      "best_quality": "unknown",
-      "best_resolution": "unknown",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "e1ec7d867bae9be5",
-          "movie_id": "tt37281055",
-          "event_type": "RELEASE_DETECTED",
-          "source_name": "Cinemeta",
-          "source_release_date": null,
-          "detected_at": "2026-10-13T22:53:54.819019+00:00",
-          "quality": "unknown",
-          "resolution": "unknown",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": null,
-          "raw_title": "Buddy (2026)",
-          "details": {
-            "title": "Buddy",
-            "year": 2026,
-            "overview": "A brave girl and her friends must escape a kids television show.",
-            "poster": "https://images.metahub.space/poster/small/tt37281055/img",
-            "genres": [
-              "Horror"
-            ],
-            "countries": [
-              "United States"
-            ],
-            "imdb_rating": 7.1,
-            "runtime": null
-          }
-        }
-      ]
-    },
-    {
       "id": "tt27369017",
-      "title": "Hope",
+      "title": "Надежда",
       "original_title": "Hope",
       "year": 2026,
       "overview": "Hope :Hope — язык программирования.\nHope Technology — британская компания, крупный производитель велосипедного оборудования.\nHope International — христианская микрофинансовая организация.\nHope — автоматическая межпланетная станция, отправленная ОАЭ в 2020 году к Марсу в рамках программы Emirates Mars Mission.\nHope — студийный альбом финской группы Swallow the Sun (2007).\n«Hope» — песня американского рэпера и певца XXXTentacion (2018).\n«Hope» — песня армяно-эстонского певца Стефана (2022).",
       "poster": "https://images.metahub.space/poster/small/tt27369017/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Horror"
+        "Боевик",
+        "Драма",
+        "Ужасы"
       ],
       "countries": [
         "South Korea"
@@ -1002,11 +1098,11 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-10-13T17:00:10.764973+00:00",
-      "last_updated_at": "2026-10-14T17:19:52.308188+00:00",
-      "status": "WEB_RELEASE",
+      "last_updated_at": "2026-12-05T18:09:40.442463+00:00",
+      "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
-      "best_resolution": "1080p",
-      "has_4k": false,
+      "best_resolution": "2160p",
+      "has_4k": true,
       "has_hdr": true,
       "has_ru_audio": true,
       "events": [
@@ -1066,12 +1162,36 @@
           }
         },
         {
+          "id": "2049af51fa2d21b4",
+          "movie_id": "tt27369017",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-14T16:06:02+00:00",
+          "detected_at": "2026-10-14T17:19:45.012163+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "HDrezka Studio",
+          "raw_title": "Надежда / Hopeu / Hope (2026) WEB-DL 1080p | P | HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "HDrezka Studio",
+            "is_secondary_signal": true
+          }
+        },
+        {
           "id": "657cdedf321415a6",
           "movie_id": "tt27369017",
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-10-14T16:32:50+00:00",
-          "detected_at": "2026-10-14T17:19:45.012163+00:00",
+          "detected_at": "2026-10-14T21:47:36.181609+00:00",
           "quality": "WEB-DL",
           "resolution": "unknown",
           "hdr": null,
@@ -1095,7 +1215,7 @@
           "event_type": "RU_AUDIO_DETECTED",
           "source_name": "ReleaseRSS",
           "source_release_date": "2026-10-14T16:34:02+00:00",
-          "detected_at": "2026-10-14T17:19:45.012163+00:00",
+          "detected_at": "2026-10-14T21:47:36.181609+00:00",
           "quality": "WEB-DL",
           "resolution": "1080p",
           "hdr": null,
@@ -1106,6 +1226,222 @@
           "details": {
             "quality": "WEB-DL",
             "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "dce14d0a6d858818",
+          "movie_id": "tt27369017",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-14T20:00:56+00:00",
+          "detected_at": "2026-10-14T21:47:36.181609+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Надежда / Hope (2026) WEB-DL 720p от NiTrID | D, Р",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "afca21718a361d5f",
+          "movie_id": "tt27369017",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-15T03:48:20+00:00",
+          "detected_at": "2026-10-15T04:50:53.991044+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Надежда / Hope (2026) WEB-DLRip | Р",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "79c7dd5851fd7734",
+          "movie_id": "tt27369017",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-15T15:47:32+00:00",
+          "detected_at": "2026-10-15T17:08:57.425549+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Надежда / Hope (2026) WEBRip-HEVC 1080p | D, Р, L",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "6b153c552d85ccd6",
+          "movie_id": "tt27369017",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-15T16:58:39+00:00",
+          "detected_at": "2026-10-15T21:30:50.340677+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Надежда / Hope (2026) WEB-DLRip от NiTrID | D, Р",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "eded9424eb532a40",
+          "movie_id": "tt27369017",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-16T11:24:23+00:00",
+          "detected_at": "2026-10-16T11:34:55.535444+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Надежда / Hopeu / Hope (2026) WEB-DLRip 720p от New-Team | D, P, L, L2",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "4c436087648635b2",
+          "movie_id": "tt27369017",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-19T15:41:12+00:00",
+          "detected_at": "2026-10-19T20:37:53.081961+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Надежда / Hope (2026) WEB-DL 1080p | D, Р | LostFilm, HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "0c0d62e4a03e5346",
+          "movie_id": "tt27369017",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-10-24T12:25:08+00:00",
+          "detected_at": "2026-10-24T16:03:42.813195+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Надежда / Hope (2026) WEB-DLRip-AVC от ExKinoRay | D, Р | LostFilm, HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "c00c9217705d38b0",
+          "movie_id": "tt27369017",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-11-14T21:28:07+00:00",
+          "detected_at": "2026-11-14T22:35:07.623345+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": "HDR",
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Надежда / Hope (2026) WEB-DL-HEVC 2160p | 4K | HDR | HDR 10+ | D, Р | LostFilm, HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
+            "hdr": "HDR",
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "e6ae6060668dc45d",
+          "movie_id": "tt27369017",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-05T13:07:17+00:00",
+          "detected_at": "2026-12-05T18:09:30.088328+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Надежда / Hope (2026) UHD WEB-DL 2160p | 4K | SDR | D, Р | HDrezka Studio, LostFilm",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
             "hdr": null,
             "audio": null,
             "language": "RU",

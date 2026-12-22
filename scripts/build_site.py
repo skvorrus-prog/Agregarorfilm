@@ -2,6 +2,7 @@
 import html as html_lib
 import json
 import os
+import re
 import sys
 from pathlib import Path
 from datetime import datetime, timezone
@@ -15,23 +16,34 @@ from src.storage.history_exporter import HistoryExporter
 from src.statistics.stats_generator import StatsGenerator
 
 
-def generate_sitemap(movies, website_dir: Path, base_url: str = "https://digitalreleases.github.io") -> None:
+def _safe_media_url(url: str | None, fallback: str = "../images/no-poster.svg") -> str:
+    """Allows only http(s) or safe relative asset URLs."""
+    if not url:
+        return fallback
+    u = url.strip()
+    if u.startswith(("https://", "http://", "../", "/")):
+        return u
+    return fallback
+
+
+def generate_sitemap(movies, website_dir: Path, base_url: str = config.site_base_url) -> None:
     """Generates sitemap.xml for SEO indexing."""
+    clean_base = base_url.rstrip("/")
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
         '  <url>',
-        f'    <loc>{base_url}/</loc>',
+        f'    <loc>{html_lib.escape(clean_base, quote=True)}/</loc>',
         '    <changefreq>daily</changefreq>',
         '    <priority>1.0</priority>',
         '  </url>',
         '  <url>',
-        f'    <loc>{base_url}/calendar.html</loc>',
+        f'    <loc>{html_lib.escape(clean_base, quote=True)}/calendar.html</loc>',
         '    <changefreq>daily</changefreq>',
         '    <priority>0.8</priority>',
         '  </url>',
         '  <url>',
-        f'    <loc>{base_url}/stats.html</loc>',
+        f'    <loc>{html_lib.escape(clean_base, quote=True)}/stats.html</loc>',
         '    <changefreq>daily</changefreq>',
         '    <priority>0.7</priority>',
         '  </url>',
@@ -39,10 +51,11 @@ def generate_sitemap(movies, website_dir: Path, base_url: str = "https://digital
 
     for m in movies:
         lastmod = m.last_updated_at[:10] if m.last_updated_at else datetime.now(timezone.utc).date().isoformat()
+        loc = f"{clean_base}/movie/{m.id}.html"
         lines.extend([
             '  <url>',
-            f'    <loc>{base_url}/movie/{m.id}.html</loc>',
-            f'    <lastmod>{lastmod}</lastmod>',
+            f'    <loc>{html_lib.escape(loc, quote=True)}</loc>',
+            f'    <lastmod>{html_lib.escape(lastmod, quote=True)}</lastmod>',
             '    <changefreq>weekly</changefreq>',
             '    <priority>0.6</priority>',
             '  </url>',
@@ -54,12 +67,13 @@ def generate_sitemap(movies, website_dir: Path, base_url: str = "https://digital
         f.write("\n".join(lines))
 
 
-def generate_robots(website_dir: Path, base_url: str = "https://digitalreleases.github.io") -> None:
+def generate_robots(website_dir: Path, base_url: str = config.site_base_url) -> None:
     """Generates robots.txt."""
+    clean_base = base_url.rstrip("/")
     content = f"""User-agent: *
 Allow: /
 
-Sitemap: {base_url}/sitemap.xml
+Sitemap: {clean_base}/sitemap.xml
 """
     with open(website_dir / "robots.txt", "w", encoding="utf-8") as f:
         f.write(content)
@@ -281,30 +295,44 @@ def generate_individual_movie_pages(movies, website_dir: Path) -> None:
         title_val = m.title or "Без названия"
         orig_title_val = m.original_title or ""
         year_val = str(m.year or "")
-        html = html.replace("{{TITLE}}", title_val)
-        html = html.replace("{{TITLE_ATTR}}", html_lib.escape(title_val, quote=True))
-        html = html.replace("{{ORIGINAL_TITLE}}", orig_title_val)
-        html = html.replace("{{ORIGINAL_TITLE_ATTR}}", html_lib.escape(orig_title_val, quote=True))
-        html = html.replace("{{YEAR}}", year_val)
-        html = html.replace("{{OVERVIEW}}", m.overview or "Описание пока отсутствует.")
-        html = html.replace("{{POSTER}}", m.poster or "../images/no-poster.svg")
-        qual_text = m.best_quality if m.best_quality and m.best_quality != 'unknown' else ('Digital' if m.digital_release_date else '')
-        quality_badge = f'<span class="spec-badge spec-quality">{qual_text}</span>' if qual_text else ''
-        res_badge = f'<span class="spec-badge spec-res">{m.best_resolution}</span>' if m.best_resolution and m.best_resolution != 'unknown' else ''
+        overview_val = m.overview or "Описание пока отсутствует."
+        poster_val = _safe_media_url(m.poster)
 
-        html = html.replace("{{QUALITY}}", qual_text or "Digital")
-        html = html.replace("{{RESOLUTION}}", m.best_resolution if m.best_resolution and m.best_resolution != 'unknown' else "")
+        escaped_title = html_lib.escape(title_val, quote=True)
+        escaped_orig_title = html_lib.escape(orig_title_val, quote=True)
+        escaped_year = html_lib.escape(year_val, quote=True)
+        escaped_overview = html_lib.escape(overview_val, quote=True)
+        escaped_poster = html_lib.escape(poster_val, quote=True)
+
+        html = html.replace("{{TITLE}}", escaped_title)
+        html = html.replace("{{TITLE_ATTR}}", escaped_title)
+        html = html.replace("{{ORIGINAL_TITLE}}", escaped_orig_title)
+        html = html.replace("{{ORIGINAL_TITLE_ATTR}}", escaped_orig_title)
+        html = html.replace("{{YEAR}}", escaped_year)
+        html = html.replace("{{OVERVIEW}}", escaped_overview)
+        html = html.replace("{{POSTER}}", escaped_poster)
+        qual_text = m.best_quality if m.best_quality and m.best_quality != 'unknown' else ('Digital' if m.digital_release_date else '')
+        escaped_qual = html_lib.escape(qual_text, quote=True)
+        res_text = m.best_resolution if m.best_resolution and m.best_resolution != 'unknown' else ""
+        escaped_res = html_lib.escape(res_text, quote=True)
+
+        quality_badge = f'<span class="spec-badge spec-quality">{escaped_qual}</span>' if qual_text else ''
+        res_badge = f'<span class="spec-badge spec-res">{escaped_res}</span>' if res_text else ''
+
+        html = html.replace("{{QUALITY}}", escaped_qual or "Digital")
+        html = html.replace("{{RESOLUTION}}", escaped_res)
         html = html.replace("{{QUALITY_BADGE}}", quality_badge)
         html = html.replace("{{RESOLUTION_BADGE}}", res_badge)
         html = html.replace("{{IMDB_RATING}}", f"{m.imdb_rating}" if m.imdb_rating is not None else "—")
         html = html.replace("{{IMDB_VOTES}}", f"{m.imdb_vote_count:,} голосов" if m.imdb_vote_count else "нет оценок")
 
-        imdb_link = f'<a href="https://www.imdb.com/title/{m.imdb_id}" target="_blank" rel="noopener" class="tab-btn" style="text-align: center; font-size: 0.8rem;">Открыть на IMDb ↗</a>' if m.imdb_id else ''
+        escaped_imdb_id = html_lib.escape(m.imdb_id, quote=True) if m.imdb_id else ""
+        imdb_link = f'<a href="https://www.imdb.com/title/{escaped_imdb_id}" target="_blank" rel="noopener" class="tab-btn" style="text-align: center; font-size: 0.8rem;">Открыть на IMDb ↗</a>' if m.imdb_id else ''
         html = html.replace("{{IMDB_LINK}}", imdb_link)
 
         pop_badge = ""
         if m.popularity:
-            src = m.popularity_source or "TMDB"
+            src = html_lib.escape(m.popularity_source or "TMDB", quote=True)
             pop_badge = f'<span class="bg-red-500/20 text-red-300 border border-red-500/30 px-3 py-1 rounded-lg text-sm font-semibold">🔥 Популярность: {m.popularity:.1f} ({src})</span>'
         html = html.replace("{{POPULARITY_BADGE}}", pop_badge)
 
@@ -313,26 +341,34 @@ def generate_individual_movie_pages(movies, website_dir: Path) -> None:
         html = html.replace("{{HDR_BADGE}}", hdr_badge)
         html = html.replace("{{RU_BADGE}}", ru_badge)
 
-        html = html.replace("{{GENRES}}", ", ".join(m.genres) if m.genres else "—")
-        html = html.replace("{{COUNTRIES}}", ", ".join(m.countries) if m.countries else "—")
+        html = html.replace("{{GENRES}}", html_lib.escape(", ".join(m.genres), quote=True) if m.genres else "—")
+        html = html.replace("{{COUNTRIES}}", html_lib.escape(", ".join(m.countries), quote=True) if m.countries else "—")
         html = html.replace("{{DIGITAL_RELEASE_DATE}}", format_date_ru(m.digital_release_date) if m.digital_release_date else "Не объявлена")
         html = html.replace("{{FIRST_DETECTED}}", format_date_ru(m.first_detected_at) if m.first_detected_at else "—")
 
         timeline_items = []
         if m.events:
             for ev in m.events:
-                date_label = format_date_ru(ev.source_release_date or ev.detected_at)
-                ev_title = EVENT_TYPE_NAMES.get(ev.event_type, ev.event_type.replace('_', ' '))
+                date_label = html_lib.escape(format_date_ru(ev.source_release_date or ev.detected_at), quote=True)
+                ev_title = html_lib.escape(EVENT_TYPE_NAMES.get(ev.event_type, ev.event_type.replace('_', ' ')), quote=True)
+                ev_source = html_lib.escape(ev.source_name, quote=True)
                 tag_parts = [t for t in [ev.quality, ev.resolution, ev.hdr, ev.audio, ev.language] if t and t != 'unknown']
-                tag_line = " • ".join(tag_parts) if tag_parts else ("Цифровой релиз" if ev.source_name == "TMDB" else "Обнаружен релиз")
-                rel_group = f'<div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem;">Релиз-группа: {ev.release_group}</div>' if ev.release_group else ''
+                tag_line = html_lib.escape(
+                    " • ".join(tag_parts) if tag_parts else ("Цифровой релиз" if ev.source_name == "TMDB" else "Обнаружен релиз"),
+                    quote=True,
+                )
+                rel_group = (
+                    f'<div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem;">'
+                    f'Релиз-группа: {html_lib.escape(ev.release_group, quote=True)}</div>'
+                    if ev.release_group else ''
+                )
                 timeline_items.append(f"""
                 <div class="timeline-item">
                   <span class="timeline-date">{date_label}</span>
                   <div>
                     <div style="font-size: 0.85rem; font-weight: 700; color: #fff;">
                       {ev_title}
-                      <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: normal;">({ev.source_name})</span>
+                      <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: normal;">({ev_source})</span>
                     </div>
                     <div style="font-size: 0.78rem; color: var(--text-secondary); margin-top: 0.2rem;">{tag_line}</div>
                     {rel_group}
@@ -347,6 +383,32 @@ def generate_individual_movie_pages(movies, website_dir: Path) -> None:
         with open(out_path, "w", encoding="utf-8") as f:
             f.write(html)
 
+    # Remove stale pages for merged/deleted movies
+    valid_files = {f"{m.id}.html" for m in movies}
+    for existing_file in movie_dir.glob("*.html"):
+        if existing_file.name not in valid_files:
+            existing_file.unlink()
+
+
+def inject_data_version(website_dir: Path, data_version: str) -> None:
+    """Updates <meta name="data-version" content="..."> in top-level HTML pages."""
+    pattern = re.compile(r'(<meta\s+name="data-version"\s+content=")[^"]*(")')
+    for page_name in ("index.html", "calendar.html", "stats.html"):
+        page_path = website_dir / page_name
+        if not page_path.exists():
+            continue
+        content = page_path.read_text(encoding="utf-8")
+        if pattern.search(content):
+            updated = pattern.sub(rf'\g<1>{data_version}\g<2>', content, count=1)
+        else:
+            updated = content.replace(
+                "</head>",
+                f'  <meta name="data-version" content="{data_version}">\n</head>',
+                1,
+            )
+        if updated != content:
+            page_path.write_text(updated, encoding="utf-8")
+
 
 def main():
     print("Building static website assets...")
@@ -356,7 +418,7 @@ def main():
 
     stats = StatsGenerator.generate(movies)
     exporter = HistoryExporter(config)
-    exporter.export_all(movies, stats)
+    data_version = exporter.export_all(movies, stats)
 
     website_dir = config.website_dir
     website_dir.mkdir(parents=True, exist_ok=True)
@@ -364,8 +426,9 @@ def main():
     generate_individual_movie_pages(movies, website_dir)
     generate_sitemap(movies, website_dir)
     generate_robots(website_dir)
+    inject_data_version(website_dir, data_version)
 
-    print("Site build completed successfully!")
+    print(f"Site build completed successfully! (data-version={data_version})")
 
 
 if __name__ == "__main__":

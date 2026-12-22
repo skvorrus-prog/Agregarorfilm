@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/6AHnijQqg3f5KYDkhuSzBdyuExG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/lSd6nEnlaeQkswLLUgHC5gyuXyU.jpg",
       "genres": [
-        "триллер",
-        "криминал"
+        "Триллер",
+        "Криминал"
       ],
       "countries": [
         "United States of America",
@@ -133,9 +133,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/mSJu1sIWduYvD58tTAm7mRPmR2U.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ifAdNCn67jW5y7hcDOUozjRBLU0.jpg",
       "genres": [
-        "ужасы",
-        "детектив",
-        "триллер"
+        "Ужасы",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States of America"
@@ -207,9 +207,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/k22XyPbce7zvzzf5OnT4uaY8ZD1.jpg",
       "genres": [
-        "фантастика",
-        "драма",
-        "триллер"
+        "Фантастика",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "New Zealand"
@@ -281,7 +281,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/ex8xdDlmo0HWv716Ml5DDMwTkAt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ag6J86izoe6b6mGD8HDI0TFK8hj.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -351,9 +351,9 @@
       "poster": "https://images.metahub.space/poster/small/tt27706593/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Криминал",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "United States, United Kingdom"

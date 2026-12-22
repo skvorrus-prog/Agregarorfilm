@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/y07DF84TR67NVAevJR6JMydIL5H.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/cLA7LxfHF75U2m6zx9sEd7yhQBL.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America"
@@ -81,7 +81,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYWQ0NWI1MDktZDIyZi00MmQwLTg2OGYtNzUwZGU4OGFlMzg4XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Romance"
+        "Мелодрама"
       ],
       "countries": [],
       "runtime": null,
@@ -139,9 +139,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODA5Y2M0NjctNWQzMy00ODRhLWE0MzUtYmE1YTAzZjYyYmQyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
+        "Боевик",
+        "Приключения",
+        "Комедия"
       ],
       "countries": [
         "United States, United Kingdom, Ireland, Iceland, Canada"
@@ -201,9 +201,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYzFjMzNjOTktNDBlNy00YWZhLWExYTctZDcxNDA4OWVhOTJjXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
+        "Боевик",
+        "Приключения",
+        "Комедия"
       ],
       "countries": [
         "United States, Sweden, New Zealand, Canada"
@@ -369,9 +369,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOTQ2MTcwODgtOTg3Yi00M2RmLWEyMDQtY2IzZmRlYzM3YzhjXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Sci-Fi"
+        "Драма",
+        "Фэнтези",
+        "Фантастика"
       ],
       "countries": [
         "United States"
@@ -431,8 +431,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODFjYzQzZGUtYWM0ZS00ZTlkLTgzYzYtNzhiNDMwNjc1MzQwXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Comedy"
+        "Драма",
+        "Комедия"
       ],
       "countries": [
         "United Kingdom, Germany"
@@ -492,9 +492,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZGFjNjU1YTMtMjI0Ni00ZTliLWJmNTctN2IyMDkwMGQxYzhhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller",
-        "Mystery"
+        "Ужасы",
+        "Триллер",
+        "Детектив"
       ],
       "countries": [
         "USA"
@@ -554,8 +554,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMWYzZTM5ZGQtOGE5My00NmM2LWFlMDEtMGNjYjdmOWM1MzA1XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Adventure",
-        "Drama"
+        "Приключения",
+        "Драма"
       ],
       "countries": [
         "United Kingdom, United States"
@@ -639,9 +639,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNzdhZmY2OTQtYWI4OC00ZThkLTlhZjAtNzE2YzRjM2Q5YjJlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Crime"
+        "Боевик",
+        "Приключения",
+        "Криминал"
       ],
       "countries": [
         "United States, Hungary"
@@ -701,9 +701,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZTM3N2EyMTEtNDhkMi00ZjNiLWI0MWUtOGViMjExODY3YTJhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Horror",
-        "Thriller"
+        "Комедия",
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United States, Canada"

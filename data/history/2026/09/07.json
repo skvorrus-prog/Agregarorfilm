@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/Ai7VesRDerUCvER1tnsPnfR3iHg.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vgZDb7kmaxP24cFbt1KJdMLlHFZ.jpg",
       "genres": [
-        "ужасы",
-        "фэнтези",
-        "детектив"
+        "Ужасы",
+        "Фэнтези",
+        "Детектив"
       ],
       "countries": [
         "United Kingdom"
@@ -277,8 +277,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
       "genres": [
-        "триллер",
-        "ужасы"
+        "Триллер",
+        "Ужасы"
       ],
       "countries": [
         "United Kingdom"
@@ -349,8 +349,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/vwYCaSIi4D5TGa0bdRhnTBK4sqZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6cb2WyORlZArPGMrObSMUdytC9j.jpg",
       "genres": [
-        "боевик",
-        "драма"
+        "Боевик",
+        "Драма"
       ],
       "countries": [
         "United States of America"

@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/gcAZ5f6Y40koGYcfPUqb2tmnVd.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/heZQmyNvkH236ha2M3JckdUQQqb.jpg",
       "genres": [
-        "боевик",
-        "приключения",
-        "фантастика"
+        "Боевик",
+        "Приключения",
+        "Фантастика"
       ],
       "countries": [
         "United States of America"
@@ -109,8 +109,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/3ETbY1nV0vJIeoxiJslXon0Z9Q9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ajqlk7EGZVjjl4b5VrrQQUc6k7G.jpg",
       "genres": [
-        "комедия",
-        "драма"
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "China"
@@ -181,7 +181,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/5vkyoq7AyNXXUU464Z7VNhymUpB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6HBbzW5D7StUBRi0yO6ZEq9rNB5.jpg",
       "genres": [
-        "боевик"
+        "Боевик"
       ],
       "countries": [
         "China"
@@ -251,8 +251,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/lJUmTDi1ssxcxkHrzVBlwhaB0v8.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/4v8XgcmtUFVXUzGb7noltdjg2Ou.jpg",
       "genres": [
-        "комедия",
-        "драма"
+        "Комедия",
+        "Драма"
       ],
       "countries": [
         "France"
@@ -323,8 +323,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/n29MsV1m2OCbDp6PLeHxziOVOLG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mMLVXM8UOKSxVSxnXcmuBPMiHsC.jpg",
       "genres": [
-        "документальный",
-        "военный"
+        "Документальный",
+        "Военный"
       ],
       "countries": [
         "United States of America"
@@ -395,7 +395,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/ezFIXWTbIXlBuZ4kKgto4N3i3of.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mfevSm3elJX1IqCjBxC7bGl07s2.jpg",
       "genres": [
-        "боевик"
+        "Боевик"
       ],
       "countries": [
         "United States of America",

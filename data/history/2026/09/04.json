@@ -11,9 +11,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/dWtKXfN97AMW5n3S6QoUVUMCU2S.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/kTp2i00tjARpsI6wTkU4Q8ArGaX.jpg",
       "genres": [
-        "драма",
-        "комедия",
-        "фантастика"
+        "Драма",
+        "Комедия",
+        "Фантастика"
       ],
       "countries": [
         "China"
@@ -85,7 +85,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/oVij5aEEE6iI4PxB4i0CgKp8h0m.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/95sjD0dRajtU6SKD6Gq6PtrGoGY.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "India"
@@ -155,8 +155,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/6AIMHBUY6PCHVYASWZ0GcTA9Kph.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/o0Ai0yCq1jyLE3K55Nk3bAl4D9h.jpg",
       "genres": [
-        "детектив",
-        "триллер"
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -227,9 +227,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/grRYMAxmfk9VHXY30gm6vfiwyoN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/9GmAODqkVdRvSgg5C4Vfeomi5Nj.jpg",
       "genres": [
-        "мелодрама",
-        "боевик",
-        "драма"
+        "Мелодрама",
+        "Боевик",
+        "Драма"
       ],
       "countries": [
         "India"
@@ -301,9 +301,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/hCHei97aPYCCsh4vicz9X0wmdFV.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sT5WVT8LzvDwIbfy9BGXK0fvf3s.jpg",
       "genres": [
-        "боевик",
-        "драма",
-        "триллер"
+        "Боевик",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -375,10 +375,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/l9NTjlassidebSv9sAyaBQSSGEa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8DmJ62mXjnlL16Fj9jrKJnqRA2c.jpg",
       "genres": [
-        "криминал",
-        "драма",
-        "детектив",
-        "триллер"
+        "Криминал",
+        "Драма",
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "United States of America"

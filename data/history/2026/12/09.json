@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
       "genres": [
-        "детектив",
-        "триллер"
+        "Детектив",
+        "Триллер"
       ],
       "countries": [
         "India"
@@ -139,7 +139,7 @@
       "poster": "https://images.metahub.space/poster/small/tt44071505/img",
       "backdrop": null,
       "genres": [
-        "Horror"
+        "Ужасы"
       ],
       "countries": [
         "United States"
@@ -199,8 +199,8 @@
       "poster": "https://images.metahub.space/poster/small/tt44766123/img",
       "backdrop": null,
       "genres": [
-        "Documentary",
-        "War"
+        "Документальный",
+        "Военный"
       ],
       "countries": [
         "United Kingdom, United States"

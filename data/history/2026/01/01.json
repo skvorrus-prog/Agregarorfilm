@@ -11,9 +11,9 @@
       "poster": "https://images.metahub.space/poster/small/tt1756855/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/7GOW6jod9lLurW5utokAatxg7ql.jpg",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
+        "Мультфильм",
+        "Приключения",
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -308,9 +308,9 @@
       "poster": "https://images.metahub.space/poster/small/tt11378946/img",
       "backdrop": null,
       "genres": [
-        "Biography",
-        "Drama",
-        "History"
+        "Биография",
+        "Драма",
+        "История"
       ],
       "countries": [
         "United States, Canada, United Kingdom"
@@ -401,9 +401,9 @@
       "poster": "https://images.metahub.space/poster/small/tt32430579/img",
       "backdrop": null,
       "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Криминал",
+        "Драма",
+        "Триллер"
       ],
       "countries": [
         "США"

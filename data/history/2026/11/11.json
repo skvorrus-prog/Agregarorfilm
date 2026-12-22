@@ -11,7 +11,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/ziyEHM0P1TgvhVXIqqguoMAD0TJ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8mdZuwDtyhidCrb7ffsfl0FLeoN.jpg",
       "genres": [
-        "документальный"
+        "Документальный"
       ],
       "countries": [
         "United States of America"
@@ -81,8 +81,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/bjdgmMhTKcxqFO7RdXYhTlGzffB.jpg",
       "genres": [
-        "криминал",
-        "документальный"
+        "Криминал",
+        "Документальный"
       ],
       "countries": [
         "Brazil"
@@ -153,7 +153,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTNlMmJiMWEtZGQ5ZC00YmRlLTliMDEtNjk0MjIzMTA0MDJlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/kLs8iYrujY0IhTSag1wkiiAFpKl.jpg",
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -247,7 +247,7 @@
       "poster": "https://images.metahub.space/poster/small/tt38420997/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States"
@@ -415,7 +415,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjhlN2EyNGUtY2U4YS00ZTQ3LTg0NTgtNGIxZmVhMDlmMjIyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
       "genres": [
-        "Action"
+        "Боевик"
       ],
       "countries": [
         "United States, Japan"

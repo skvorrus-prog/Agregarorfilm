@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg",
       "genres": [
-        "драма",
-        "комедия"
+        "Драма",
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -131,8 +131,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNWQ4N2Y5YjYtNGE1Ni00YWExLWIzNDYtMmM2ZTc0OGJmMDA1XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Comedy"
+        "Боевик",
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -192,7 +192,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNGZiYjA5MmItMjcwMC00Njk4LTlhNjEtODYzMzRkZWY3Yjk1XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [],
       "runtime": null,
@@ -306,7 +306,7 @@
       "poster": "https://live.metahub.space/poster/small/tt12590266/img",
       "backdrop": null,
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "Japan, United States, Poland"
@@ -371,7 +371,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNjVhODFmODItMWRjNi00ZjNjLTg1YmQtMjdlZTZkYWFiNjJlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Thriller"
+        "Триллер"
       ],
       "countries": [
         "France"
@@ -554,9 +554,9 @@
       "poster": "https://images.metahub.space/poster/small/tt31795447/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Horror"
+        "Боевик",
+        "Комедия",
+        "Ужасы"
       ],
       "countries": [
         "United States, United Arab Emirates"

@@ -11,7 +11,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjk2YmRhNTItOGY5Ni00MjgwLTk4ZGMtMzE0MTQzMmMxYWRlXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy"
+        "Комедия"
       ],
       "countries": [
         "United States"
@@ -71,8 +71,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYWRhYzA1NDUtY2ExZC00MTQzLWE4MjYtMGJlODJkNTYwNzI5XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Ужасы",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -132,9 +132,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZjYxZGY1NWItNTYyMS00ZmRiLTg4NTUtZjQzZDk4NGEwOGY4XkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "History"
+        "Комедия",
+        "Драма",
+        "История"
       ],
       "countries": [
         "France, Belgium"
@@ -290,9 +290,9 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODUwOWU3MzEtZjk5MS00YTZkLWE3MjgtZjIzMWFlZTFiMzZmXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
+        "Боевик",
+        "Криминал",
+        "Триллер"
       ],
       "countries": [
         "United States"
@@ -352,7 +352,7 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BYjMxOGU2YjMtMjY3YS00NWJmLWFiNzYtMTFkMDQzOWM0NGZhXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "Spain, Netherlands"
@@ -460,8 +460,8 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMDhhZjVmNzUtMDljZC00YTllLWIzYzAtYTg1YzhhZDYyYmQyXkEyXkFqcGc@._V1_SX250.jpg",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Music"
+        "Драма",
+        "Музыка"
       ],
       "countries": [],
       "runtime": null,
@@ -567,7 +567,7 @@
       "poster": "https://images.metahub.space/poster/small/tt36981462/img",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "United States"

@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/zeZmdpuhXZCzE0pzzK98Dzu1r43.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
       "genres": [
-        "драма",
-        "история"
+        "Драма",
+        "История"
       ],
       "countries": [
         "United States of America"
@@ -275,8 +275,8 @@
       "poster": "https://images.metahub.space/poster/small/tt6611324/img",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
       "genres": [
-        "Comedy",
-        "Romance"
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "United States"
@@ -474,9 +474,9 @@
       "poster": "https://images.metahub.space/poster/small/tt28309594/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
+        "Комедия",
+        "Драма",
+        "Семейный"
       ],
       "countries": [
         "United States"
@@ -536,9 +536,9 @@
       "poster": "https://images.metahub.space/poster/small/tt29452783/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Fantasy",
-        "Comedy"
+        "Боевик",
+        "Фэнтези",
+        "Комедия"
       ],
       "countries": [
         "South Korea"
@@ -598,9 +598,9 @@
       "poster": "https://images.metahub.space/poster/small/tt0079758/img",
       "backdrop": null,
       "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
+        "Ужасы",
+        "Фантастика",
+        "Триллер"
       ],
       "countries": [
         "United States, Canada"
@@ -732,9 +732,9 @@
       "poster": "https://images.metahub.space/poster/small/tt17279496/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Thriller",
-        "War"
+        "Боевик",
+        "Триллер",
+        "Военный"
       ],
       "countries": [
         "United States, United Kingdom, Finland"
@@ -794,9 +794,9 @@
       "poster": "https://images.metahub.space/poster/small/tt29567915/img",
       "backdrop": null,
       "genres": [
-        "Biography",
-        "Drama",
-        "History"
+        "Биография",
+        "Драма",
+        "История"
       ],
       "countries": [
         "United States, Hungary"
@@ -935,9 +935,9 @@
       "poster": "https://images.metahub.space/poster/small/tt36415530/img",
       "backdrop": null,
       "genres": [
-        "Comedy",
-        "Horror",
-        "Science Fiction"
+        "Комедия",
+        "Ужасы",
+        "Фантастика"
       ],
       "countries": [
         "United States"

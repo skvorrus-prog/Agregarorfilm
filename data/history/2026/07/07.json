@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/7BtD77o0O3v2jlIXpGrR4GKGtMk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/izU1W6ljGsjoSpBC1SSyl72112f.jpg",
       "genres": [
-        "комедия",
-        "боевик"
+        "Комедия",
+        "Боевик"
       ],
       "countries": [
         "France",
@@ -85,7 +85,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/pn5pu5LWufLymW6Szq6Nx0Tf93f.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/h1vftUKvYQccqtxSJPv6XXzv9TZ.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America"
@@ -155,9 +155,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/azL8xUAXTnW700ffzchkKmUCvp8.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/9wTQzxrVtiAJh1SMOhtK5A7UExD.jpg",
       "genres": [
-        "семейный",
-        "комедия",
-        "мелодрама"
+        "Семейный",
+        "Комедия",
+        "Мелодрама"
       ],
       "countries": [
         "United States of America"

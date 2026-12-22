@@ -11,10 +11,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/s7o0gbvgpjwb8S0Uc5QaEdwJntb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
       "genres": [
-        "семейный",
-        "фэнтези",
-        "комедия",
-        "приключения"
+        "Семейный",
+        "Фэнтези",
+        "Комедия",
+        "Приключения"
       ],
       "countries": [
         "United States of America"
@@ -183,8 +183,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/opOHbNmV0VPOugSBxrRQKmPgfZL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/e2QAGrEmbpmZpMymDRkDisJkvg9.jpg",
       "genres": [
-        "боевик",
-        "триллер"
+        "Боевик",
+        "Триллер"
       ],
       "countries": [
         "United Kingdom",
@@ -617,11 +617,11 @@
       "poster": "https://image.tmdb.org/t/p/w500/42egzT6e4CIEdrEo4Xc31DKyGjA.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aRsmRuomE4vIGNUPIGLrp9ojM5a.jpg",
       "genres": [
-        "фантастика",
-        "боевик",
-        "криминал",
-        "фэнтези",
-        "триллер"
+        "Фантастика",
+        "Боевик",
+        "Криминал",
+        "Фэнтези",
+        "Триллер"
       ],
       "countries": [
         "Poland",
@@ -699,7 +699,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/lVdlQbkpnETCZXN76UwQzMiJH6m.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aZY17mncsi7zM8IcvucdxgnbM1C.jpg",
       "genres": [
-        "комедия"
+        "Комедия"
       ],
       "countries": [
         "United States of America",

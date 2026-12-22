@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/kQA44KCjcI284f3uxCRAdiS9blt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/9uMWGlxHR3bpyhzKQLYL83m5puq.jpg",
       "genres": [
-        "мультфильм",
-        "приключения"
+        "Мультфильм",
+        "Приключения"
       ],
       "countries": [
         "China"
@@ -83,9 +83,9 @@
       "poster": "https://images.metahub.space/poster/small/tt40210362/img",
       "backdrop": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Horror"
+        "Боевик",
+        "Комедия",
+        "Ужасы"
       ],
       "countries": [
         "United States"
@@ -289,8 +289,8 @@
       "poster": "https://images.metahub.space/poster/small/tt16112292/img",
       "backdrop": null,
       "genres": [
-        "Drama",
-        "Comedy"
+        "Драма",
+        "Комедия"
       ],
       "countries": [
         "United Kingdom"
@@ -350,7 +350,7 @@
       "poster": "https://images.metahub.space/poster/small/tt37020296/img",
       "backdrop": null,
       "genres": [
-        "Drama"
+        "Драма"
       ],
       "countries": [
         "Austria, Germany, France, Sweden"
@@ -560,9 +560,9 @@
       "poster": "https://images.metahub.space/poster/small/tt35856133/img",
       "backdrop": null,
       "genres": [
-        "Biography",
-        "Drama",
-        "History"
+        "Биография",
+        "Драма",
+        "История"
       ],
       "countries": [
         "France, Belgium, United States"
