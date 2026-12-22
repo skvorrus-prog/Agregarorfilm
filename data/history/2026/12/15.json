@@ -1,7 +1,81 @@
 {
   "date": "2026-12-15",
-  "count": 5,
+  "count": 6,
   "movies": [
+    {
+      "id": "tt50289081",
+      "title": "True to the Game: Quadir's Redemption",
+      "original_title": "True to the Game: Quadir's Redemption",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
+      "genres": [
+        "Криминал",
+        "Драма",
+        "Триллер"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 92,
+      "imdb_id": "tt50289081",
+      "tmdb_id": 1812061,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.667,
+      "tmdb_vote_count": 6,
+      "popularity": 4.3463,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-15",
+      "digital_release_date": "2026-12-15",
+      "first_detected_at": "2026-12-22T17:23:16.591353+00:00",
+      "last_updated_at": "2026-12-22T17:23:23.496962+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "d38e9c3b5b186b0a",
+          "movie_id": "tt50289081",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-15",
+          "detected_at": "2026-12-22T17:23:16.591353+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "True to the Game: Quadir's Redemption",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
+            "genres": [
+              "криминал",
+              "драма",
+              "триллер"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 92,
+            "popularity": 4.3463,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.667,
+            "tmdb_vote_count": 6,
+            "theatrical_release_date": "2026-12-15",
+            "digital_release_date": "2026-12-15"
+          }
+        }
+      ]
+    },
     {
       "id": "tt17055444",
       "title": "Херши",
@@ -30,12 +104,12 @@
       "theatrical_release_date": "2026-11-25",
       "digital_release_date": "2026-12-15",
       "first_detected_at": "2026-12-17T17:57:27.153712+00:00",
-      "last_updated_at": "2026-12-21T21:09:20.374007+00:00",
-      "status": "WEB_RELEASE",
+      "last_updated_at": "2026-12-22T17:23:26.489768+00:00",
+      "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
-      "best_resolution": "1080p",
-      "has_4k": false,
-      "has_hdr": false,
+      "best_resolution": "2160p",
+      "has_4k": true,
+      "has_hdr": true,
       "has_ru_audio": false,
       "events": [
         {
@@ -115,6 +189,54 @@
           "details": {
             "quality": "WEB-DL",
             "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "TVShows",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "fb290a989b1aba0d",
+          "movie_id": "tt17055444",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-22T12:29:56+00:00",
+          "detected_at": "2026-12-22T17:23:16.591353+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": "HDR10+",
+          "audio": null,
+          "language": null,
+          "release_group": "TVShows",
+          "raw_title": "Херши / Hershey (2026) UHD WEB-DL 2160p | 4K | HDR10+ | P | TVShows",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
+            "hdr": "HDR10+",
+            "audio": null,
+            "language": null,
+            "release_group": "TVShows",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "eba1df575db11bee",
+          "movie_id": "tt17055444",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-22T14:19:00+00:00",
+          "detected_at": "2026-12-22T17:23:16.591353+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "TVShows",
+          "raw_title": "Херши / Hershey (2026) WEB-DLRip-AVC от DoMiNo & селезень | P | TVShows",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
             "hdr": null,
             "audio": null,
             "language": null,

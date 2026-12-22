@@ -1,7 +1,77 @@
 {
   "date": "2026-12-18",
-  "count": 15,
+  "count": 16,
   "movies": [
+    {
+      "id": "tt51000136",
+      "title": "Избранные: Три волхва",
+      "original_title": "The Chosen: The Three Kings",
+      "year": 2026,
+      "overview": "Три волхва отправляются в Вифлеем, следуя пророческому знамению, и находят там новорождённого Царя.",
+      "poster": "https://image.tmdb.org/t/p/w500/ghADqghw0OOCRPuCQcjJb2g7Jgf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+      "genres": [
+        "Драма"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 57,
+      "imdb_id": "tt51000136",
+      "tmdb_id": 1822888,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 7.417,
+      "tmdb_vote_count": 6,
+      "popularity": 18.5164,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-12-14",
+      "digital_release_date": "2026-12-18",
+      "first_detected_at": "2026-12-22T17:23:16.591353+00:00",
+      "last_updated_at": "2026-12-22T17:23:23.634312+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "0f2d83cbd5851d81",
+          "movie_id": "tt51000136",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-18",
+          "detected_at": "2026-12-22T17:23:16.591353+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Избранные: Три волхва",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Три волхва отправляются в Вифлеем, следуя пророческому знамению, и находят там новорождённого Царя.",
+            "poster": "https://image.tmdb.org/t/p/w500/ghADqghw0OOCRPuCQcjJb2g7Jgf.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+            "genres": [
+              "драма"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 57,
+            "popularity": 18.5164,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.417,
+            "tmdb_vote_count": 6,
+            "theatrical_release_date": "2026-12-14",
+            "digital_release_date": "2026-12-18"
+          }
+        }
+      ]
+    },
     {
       "id": "tt32637236",
       "title": "After the Silence",
@@ -168,8 +238,8 @@
       "tmdb_id": 1092934,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.971,
-      "tmdb_vote_count": 17,
+      "tmdb_rating": 6.083,
+      "tmdb_vote_count": 18,
       "popularity": 6.7102,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-18",
@@ -240,8 +310,8 @@
       "tmdb_id": 1619544,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.1,
-      "tmdb_vote_count": 22,
+      "tmdb_rating": 5.174,
+      "tmdb_vote_count": 23,
       "popularity": 28.6891,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-12-18",
