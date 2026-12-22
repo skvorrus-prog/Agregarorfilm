@@ -1,7 +1,67 @@
 {
   "date": "2026-12-22",
-  "count": 1,
+  "count": 2,
   "movies": [
+    {
+      "id": "tt32634611",
+      "title": "Круг",
+      "original_title": "Daayra",
+      "year": 2026,
+      "overview": null,
+      "poster": "https://images.metahub.space/poster/small/tt32634611/img",
+      "backdrop": null,
+      "genres": [
+        "Драма"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": null,
+      "imdb_id": "tt32634611",
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-22T19:27:20.017280+00:00",
+      "last_updated_at": "2026-12-22T19:27:27.986751+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "ad71a0af02629290",
+          "movie_id": "tt32634611",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-22T17:46:13+00:00",
+          "detected_at": "2026-12-22T19:27:20.017280+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Круг / Daayra (2026) WEBRip 1080p | SUB",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
     {
       "id": "tt15366276",
       "title": "Таинственный лес. Родовое проклятие",

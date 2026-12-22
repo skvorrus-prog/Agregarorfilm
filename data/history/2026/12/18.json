@@ -92,7 +92,7 @@
       "tmdb_id": 1393964,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.083,
+      "tmdb_rating": 7.1,
       "tmdb_vote_count": 6,
       "popularity": 8.8989,
       "popularity_source": "TMDB",
@@ -572,7 +572,7 @@
       "theatrical_release_date": "2026-12-11",
       "digital_release_date": "2026-12-18",
       "first_detected_at": "2026-12-18T05:36:11.873167+00:00",
-      "last_updated_at": "2026-12-21T21:09:15.863790+00:00",
+      "last_updated_at": "2026-12-22T19:27:27.139168+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -792,6 +792,30 @@
             "tmdb_vote_count": 13,
             "theatrical_release_date": "2026-12-11",
             "digital_release_date": "2026-12-21"
+          }
+        },
+        {
+          "id": "3638dc0b2e520476",
+          "movie_id": "tt30057115",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-22T18:24:09+00:00",
+          "detected_at": "2026-12-22T19:27:20.017280+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDRezka Studio",
+          "raw_title": "Убить Кастро / Killing Castro (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDRezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDRezka Studio",
+            "is_secondary_signal": true
           }
         }
       ]
