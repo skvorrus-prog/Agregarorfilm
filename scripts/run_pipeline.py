@@ -46,6 +46,7 @@ def write_github_summary(results: dict) -> None:
         f"- **New Movies Added**: `{results['new_movies_count']}`",
         f"- **New Events Added**: `{results['new_events_count']}`",
         f"- **Telegram Notifications Sent**: `{results['notified_count']}`",
+        f"- **Pipeline Alert Sent**: `{results.get('alert_sent', False)}`",
         "",
         "### Source Execution Details",
         "| Source | Status | Items Fetched | Error |",

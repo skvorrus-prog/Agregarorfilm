@@ -1,8 +1,10 @@
 """Telegram notification service for newly detected digital releases."""
+import html
 import logging
-from typing import Optional, List
+from typing import Any, Dict, List
 import requests
 
+from src.models.enums import PipelineStatus
 from src.models.movie import Movie
 from src.config.settings import Settings, config
 
@@ -61,6 +63,57 @@ class TelegramNotifier:
 
         return "\n".join(lines)
 
+    def _send_message(self, text: str, disable_web_page_preview: bool = False) -> bool:
+        """Sends a single HTML message via Telegram Bot API."""
+        url = f"https://api.telegram.org/bot{self.bot_token}/sendMessage"
+        payload = {
+            "chat_id": self.chat_id,
+            "text": text,
+            "parse_mode": "HTML",
+            "disable_web_page_preview": disable_web_page_preview,
+        }
+        try:
+            resp = requests.post(url, json=payload, timeout=8.0)
+            if resp.status_code == 200:
+                return True
+            logger.warning(f"Telegram API warning: {resp.status_code} - {resp.text}")
+        except Exception as e:
+            logger.error(f"Failed to send Telegram notification: {e}")
+        return False
+
+    def format_alert_message(self, status: PipelineStatus, source_summaries: Dict[str, Any]) -> str:
+        """Constructs an HTML-escaped Telegram alert message for pipeline degradation/failure."""
+        icon = "🚨" if status == PipelineStatus.FAILED else "⚠️"
+        title = "Сбой пайплайна релизов" if status == PipelineStatus.FAILED else "Частичный сбой пайплайна релизов"
+
+        lines = [
+            f"{icon} <b>{title}</b>",
+            f"Статус: <code>{html.escape(status.value)}</code>",
+            "",
+            "<b>Источники:</b>",
+        ]
+
+        problem_sources = {
+            name: info
+            for name, info in source_summaries.items()
+            if info.get("status") != PipelineStatus.SUCCESS.value
+        }
+        entries = problem_sources or source_summaries
+
+        for src_name, info in entries.items():
+            src_status = html.escape(str(info.get("status", "UNKNOWN")))
+            items_count = info.get("count", 0)
+            line = f"• <b>{html.escape(str(src_name))}</b>: <code>{src_status}</code> ({items_count} items)"
+            error = info.get("error")
+            if error:
+                error_text = str(error)
+                if len(error_text) > 300:
+                    error_text = error_text[:297] + "..."
+                line += f"\n  <i>{html.escape(error_text)}</i>"
+            lines.append(line)
+
+        return "\n".join(lines)
+
     def notify_new_releases(self, new_movies: List[Movie]) -> int:
         """Sends notifications for newly detected movies. Returns count sent."""
         if not self.enabled:
@@ -68,24 +121,19 @@ class TelegramNotifier:
             return 0
 
         sent_count = 0
-        url = f"https://api.telegram.org/bot{self.bot_token}/sendMessage"
-
         # Limit to 10 per run to prevent flood limit
         for movie in new_movies[:10]:
             text = self.format_movie_message(movie)
-            payload = {
-                "chat_id": self.chat_id,
-                "text": text,
-                "parse_mode": "HTML",
-                "disable_web_page_preview": False,
-            }
-            try:
-                resp = requests.post(url, json=payload, timeout=8.0)
-                if resp.status_code == 200:
-                    sent_count += 1
-                else:
-                    logger.warning(f"Telegram API warning: {resp.status_code} - {resp.text}")
-            except Exception as e:
-                logger.error(f"Failed to send Telegram notification: {e}")
+            if self._send_message(text, disable_web_page_preview=False):
+                sent_count += 1
 
         return sent_count
+
+    def notify_pipeline_alert(self, status: PipelineStatus, source_summaries: Dict[str, Any]) -> bool:
+        """Sends a Telegram alert when pipeline finishes with PARTIAL_SUCCESS or FAILED."""
+        if not self.enabled:
+            logger.info("Telegram alert skipped: credentials not configured.")
+            return False
+
+        text = self.format_alert_message(status, source_summaries)
+        return self._send_message(text, disable_web_page_preview=True)

@@ -168,6 +168,7 @@ schedule:
 * Устойчивость к сбоям API и сетевым ошибкам.
 
 ```bash
+pip install -r requirements-dev.txt
 python -m pytest -v
 ```
 

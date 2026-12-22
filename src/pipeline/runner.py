@@ -75,7 +75,7 @@ class PipelineRunner:
                 if res.status in (PipelineStatus.SUCCESS, PipelineStatus.PARTIAL_SUCCESS):
                     any_success = True
                     all_raw_releases.extend(res.releases)
-                if res.status == PipelineStatus.FAILED:
+                if res.status in (PipelineStatus.FAILED, PipelineStatus.PARTIAL_SUCCESS):
                     overall_status = PipelineStatus.PARTIAL_SUCCESS
             except Exception as e:
                 logger.error(f"Source {src.name} unhandled exception: {e}")
@@ -330,16 +330,20 @@ class PipelineRunner:
         stats = StatsGenerator.generate(all_movies)
         self.exporter.export_all(all_movies, stats)
 
-        # 5. Notify new releases
+        # 5. Notify new releases & pipeline alerts
         notified_count = 0
         if new_movies:
             notified_count = self.notifier.notify_new_releases(new_movies)
+
+        alert_sent = False
+        if overall_status in (PipelineStatus.PARTIAL_SUCCESS, PipelineStatus.FAILED):
+            alert_sent = self.notifier.notify_pipeline_alert(overall_status, source_summaries)
 
         duration = (datetime.now(timezone.utc) - start_time).total_seconds()
         logger.info(
             f"Pipeline finished: status={overall_status.value}, "
             f"total_movies={len(all_movies)}, new_movies={len(new_movies)}, "
-            f"new_events={new_events_count}, time={duration:.2f}s"
+            f"new_events={new_events_count}, alert_sent={alert_sent}, time={duration:.2f}s"
         )
 
         return {
@@ -349,6 +353,7 @@ class PipelineRunner:
             "new_movies_count": len(new_movies),
             "new_events_count": new_events_count,
             "notified_count": notified_count,
+            "alert_sent": alert_sent,
             "sources": source_summaries,
             "stats": stats,
         }

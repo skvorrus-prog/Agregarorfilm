@@ -98,6 +98,9 @@ class MyCustomSource(BaseSource):
 Тестовый набор написан на `pytest`:
 
 ```bash
+# Установка dev-зависимостей (включая pytest)
+pip install -r requirements-dev.txt
+
 # Запуск всех тестов с подробным выводом
 python -m pytest -v
 
