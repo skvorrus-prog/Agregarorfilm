@@ -30,7 +30,7 @@
       "theatrical_release_date": "2026-11-25",
       "digital_release_date": "2026-12-23",
       "first_detected_at": "2026-12-08T18:45:17.050622+00:00",
-      "last_updated_at": "2026-12-23T15:03:10.649510+00:00",
+      "last_updated_at": "2026-12-23T15:18:47.257096+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -192,6 +192,37 @@
             "language": "RU",
             "release_group": "Movie Dubbing",
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "5b9ede159f2dce32",
+          "movie_id": "tt36408401",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-23T15:18:40.252233+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "The Further Mis-Adventures of Cliff Booth (2026)",
+          "details": {
+            "title": "The Further Mis-Adventures of Cliff Booth",
+            "year": 2026,
+            "overview": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+            "poster": "https://images.metahub.space/poster/small/tt36408401/img",
+            "genres": [
+              "Action",
+              "Comedy",
+              "Crime"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": null,
+            "runtime": null
           }
         }
       ]
