@@ -8,11 +8,20 @@ export class ReleaseCalendar {
     this.onDateSelected = onDateSelected;
     this.currentDate = new Date();
     this.calendarCounts = {};
+    this.selectedDate = null;
   }
 
   setCounts(counts) {
     this.calendarCounts = counts || {};
     this.render();
+  }
+
+  setSelectedDate(dateStr) {
+    this.selectedDate = dateStr || null;
+    if (!this.container) return;
+    this.container.querySelectorAll('.cal-day-cell[data-date]').forEach(cell => {
+      cell.classList.toggle('selected', cell.getAttribute('data-date') === this.selectedDate);
+    });
   }
 
   prevMonth() {
@@ -78,9 +87,16 @@ export class ReleaseCalendar {
       const dateKey = `${year}-${mm}-${dd}`;
       const count = this.calendarCounts[dateKey] || 0;
       const isToday = (dateKey === todayStr);
+      const isSelected = (dateKey === this.selectedDate);
+      const cls = [
+        'cal-day-cell',
+        isToday ? 'today' : '',
+        isSelected ? 'selected' : '',
+        count > 0 ? 'has-releases' : ''
+      ].filter(Boolean).join(' ');
 
       html += `
-        <div class="cal-day-cell ${isToday ? 'today' : ''}" data-date="${dateKey}">
+        <div class="${cls}" data-date="${dateKey}">
           <span class="cal-day-num">${day}</span>
           ${count > 0 ? `<span class="cal-day-count" title="${count} ${this._formatReleases(count)}"><span class="cal-count-num">${count}</span><span class="cal-count-word"> ${this._formatReleases(count)}</span></span>` : ''}
         </div>
@@ -98,6 +114,7 @@ export class ReleaseCalendar {
       cell.addEventListener("click", () => {
         const d = cell.getAttribute("data-date");
         if (this.onDateSelected && d) {
+          this.setSelectedDate(d);
           this.onDateSelected(d);
         }
       });

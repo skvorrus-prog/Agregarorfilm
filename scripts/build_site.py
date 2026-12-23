@@ -311,6 +311,17 @@ def generate_individual_movie_pages(movies, website_dir: Path) -> None:
         html = html.replace("{{YEAR}}", escaped_year)
         html = html.replace("{{OVERVIEW}}", escaped_overview)
         html = html.replace("{{POSTER}}", escaped_poster)
+
+        backdrop_val = _safe_media_url(m.backdrop, fallback="")
+        if backdrop_val:
+            escaped_backdrop = html_lib.escape(backdrop_val, quote=True)
+            backdrop_block = f'<div class="movie-backdrop" style="background-image: url(\'{escaped_backdrop}\')" aria-hidden="true"></div>'
+            has_backdrop_class = " has-backdrop"
+        else:
+            backdrop_block = ""
+            has_backdrop_class = ""
+        html = html.replace("{{BACKDROP_BLOCK}}", backdrop_block)
+        html = html.replace("{{HAS_BACKDROP_CLASS}}", has_backdrop_class)
         qual_text = m.best_quality if m.best_quality and m.best_quality != 'unknown' else ('Digital' if m.digital_release_date else '')
         escaped_qual = html_lib.escape(qual_text, quote=True)
         res_text = m.best_resolution if m.best_resolution and m.best_resolution != 'unknown' else ""
@@ -336,8 +347,10 @@ def generate_individual_movie_pages(movies, website_dir: Path) -> None:
             pop_badge = f'<span class="badge-pop" style="font-size: 0.82rem; padding: 0.25rem 0.6rem;">🔥 Популярность: {m.popularity:.1f} ({src})</span>'
         html = html.replace("{{POPULARITY_BADGE}}", pop_badge)
 
+        four_k_badge = '<span class="spec-badge spec-4k">4K</span>' if m.has_4k else ''
         hdr_badge = '<span class="spec-badge spec-hdr">HDR</span>' if m.has_hdr else ''
         ru_badge = '<span class="spec-badge spec-ru">RU</span>' if m.has_ru_audio else ''
+        html = html.replace("{{FOUR_K_BADGE}}", four_k_badge)
         html = html.replace("{{HDR_BADGE}}", hdr_badge)
         html = html.replace("{{RU_BADGE}}", ru_badge)
 

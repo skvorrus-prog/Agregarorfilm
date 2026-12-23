@@ -9,7 +9,7 @@
   <meta property="og:description" content="{{OVERVIEW}}">
   <meta property="og:image" content="{{POSTER}}">
   <meta property="og:type" content="video.movie">
-  <link rel="stylesheet" href="../css/style.css?v=20261223-1">
+  <link rel="stylesheet" href="../css/style.css?v=20261223-2">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="alternate icon" href="../favicon.ico">
 </head>
@@ -32,7 +32,8 @@
       ← Вернуться в каталог
     </a>
 
-    <div class="movie-detail-card">
+    <div class="movie-detail-card{{HAS_BACKDROP_CLASS}}">
+      {{BACKDROP_BLOCK}}
       <div class="modal-grid">
         <div>
           <img src="{{POSTER}}" alt="{{TITLE}}" style="width: 100%; border-radius: var(--radius-md); aspect-ratio: 2/3; object-fit: cover;" onerror="this.src='../images/no-poster.svg'">
@@ -81,6 +82,7 @@
           <div class="specs-row" style="margin-bottom: 1.25rem; border: none; padding-top: 0;">
             {{QUALITY_BADGE}}
             {{RESOLUTION_BADGE}}
+            {{FOUR_K_BADGE}}
             {{HDR_BADGE}}
             {{RU_BADGE}}
           </div>

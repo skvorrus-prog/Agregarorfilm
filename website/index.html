@@ -9,7 +9,7 @@
   <meta property="og:title" content="DIGITAL RELEASES — Агрегатор цифровых релизов">
   <meta property="og:description" content="Ежедневный автоматический мониторинг появления фильмов в цифре (WEB-DL, 4K, HDR, озвучка).">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="css/style.css?v=20261223-1">
+  <link rel="stylesheet" href="css/style.css?v=20261223-2">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" href="favicon.ico">
 </head>
@@ -77,17 +77,20 @@
           <option value="digital_date">📅 Дата релиза</option>
         </select>
 
-        <button id="toggle-filters-btn" class="tab-btn" onclick="document.getElementById('advanced-filters').classList.toggle('hidden'); this.classList.toggle('active');">
+        <button id="toggle-filters-btn" class="tab-btn" type="button">
           ⚙️ Фильтры
         </button>
       </div>
     </div>
 
+    <!-- Mobile Filters Backdrop -->
+    <div id="filters-backdrop" class="filters-backdrop hidden" aria-hidden="true"></div>
+
     <!-- Advanced Filters Drawer -->
     <div id="advanced-filters" class="filter-panel hidden">
       <div class="mobile-sheet-header">
         <span class="sheet-title">⚙️ Фильтры каталога</span>
-        <button id="close-filters-sheet-btn" type="button" class="tab-btn" onclick="document.getElementById('advanced-filters').classList.add('hidden'); document.getElementById('toggle-filters-btn').classList.remove('active');">✕ Закрыть</button>
+        <button id="close-filters-sheet-btn" type="button" class="tab-btn">✕ Закрыть</button>
       </div>
 
       <div class="filter-group">
@@ -191,6 +194,6 @@
   <!-- Floating Scroll-to-Top Button -->
   <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Наверх" title="Наверх">↑</button>
 
-  <script type="module" src="js/app.js?v=20261223-1"></script>
+  <script type="module" src="js/app.js?v=20261223-2"></script>
 </body>
 </html>

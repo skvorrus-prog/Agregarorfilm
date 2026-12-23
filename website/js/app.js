@@ -54,6 +54,10 @@ class App {
     this.fourKCheckbox = document.getElementById('filter-4k');
     this.hdrCheckbox = document.getElementById('filter-hdr');
     this.ruCheckbox = document.getElementById('filter-ru');
+    this.filtersPanel = document.getElementById('advanced-filters');
+    this.filtersBackdrop = document.getElementById('filters-backdrop');
+    this.toggleFiltersBtn = document.getElementById('toggle-filters-btn');
+    this.closeFiltersBtn = document.getElementById('close-filters-sheet-btn');
   }
 
   attachEvents() {
@@ -169,6 +173,11 @@ class App {
       this.render();
     });
 
+    // Filters sheet toggle / close
+    this.toggleFiltersBtn?.addEventListener('click', () => this.toggleFiltersSheet());
+    this.closeFiltersBtn?.addEventListener('click', () => this.closeFiltersSheet());
+    this.filtersBackdrop?.addEventListener('click', () => this.closeFiltersSheet());
+
     // Modal close
     this.modalClose?.addEventListener('click', () => this.closeModal());
     this.modalOverlay?.addEventListener('click', (e) => {
@@ -176,7 +185,13 @@ class App {
     });
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') this.closeModal();
+      if (e.key === 'Escape') {
+        if (this.modalOverlay?.classList.contains('open')) {
+          this.closeModal();
+        } else if (this.filtersPanel && !this.filtersPanel.classList.contains('hidden')) {
+          this.closeFiltersSheet();
+        }
+      }
     });
 
     // Floating Scroll-to-Top Button
@@ -298,8 +313,58 @@ class App {
     }
   }
 
+  toggleFiltersSheet() {
+    if (!this.filtersPanel) return;
+    if (this.filtersPanel.classList.contains('hidden')) {
+      this.openFiltersSheet();
+    } else {
+      this.closeFiltersSheet();
+    }
+  }
+
+  openFiltersSheet() {
+    if (!this.filtersPanel) return;
+    this.filtersPanel.classList.remove('hidden');
+    this.toggleFiltersBtn?.classList.add('active');
+    if (window.innerWidth <= 768) {
+      this.filtersBackdrop?.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+  }
+
+  closeFiltersSheet() {
+    if (!this.filtersPanel) return;
+    this.filtersPanel.classList.add('hidden');
+    this.toggleFiltersBtn?.classList.remove('active');
+    this.filtersBackdrop?.classList.add('hidden');
+    if (!this.modalOverlay?.classList.contains('open')) {
+      document.body.style.overflow = '';
+    }
+  }
+
+  countActiveFilters() {
+    let count = 0;
+    if (this.state.quality && this.state.quality !== 'all') count++;
+    if (this.state.genre && this.state.genre !== 'all') count++;
+    if (this.state.year && this.state.year !== 'all') count++;
+    if (this.state.min_imdb && Number(this.state.min_imdb) > 0) count++;
+    if (this.state.min_votes && Number(this.state.min_votes) > 0) count++;
+    if (this.state.four_k_only) count++;
+    if (this.state.hdr_only) count++;
+    if (this.state.ru_only) count++;
+    return count;
+  }
+
+  updateFiltersBadge() {
+    if (!this.toggleFiltersBtn) return;
+    const activeCount = this.countActiveFilters();
+    this.toggleFiltersBtn.textContent = activeCount > 0 ? `⚙️ Фильтры (${activeCount})` : '⚙️ Фильтры';
+    this.toggleFiltersBtn.classList.toggle('has-active-filters', activeCount > 0);
+  }
+
   render() {
     if (!this.cardsContainer) return;
+    this.updateFiltersBadge();
 
     if (this.state.period === 'on_this_day') {
       this.renderOnThisDay();

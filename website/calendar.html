@@ -6,7 +6,7 @@
   <title>📅 Календарь цифровых релизов — DIGITAL RELEASES</title>
   <meta name="description" content="Календарь выхода фильмов в цифровом качестве по дням и месяцам.">
   <meta name="data-version" content="376d8332bb12">
-  <link rel="stylesheet" href="css/style.css?v=20261223-1">
+  <link rel="stylesheet" href="css/style.css?v=20261223-2">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" href="favicon.ico">
 </head>
@@ -55,7 +55,7 @@
   </footer>
 
   <script type="module">
-    import { ReleaseCalendar } from './js/calendar.js?v=20261223-1';
+    import { ReleaseCalendar } from './js/calendar.js?v=20261223-2';
 
     let allMovies = [];
 
@@ -71,17 +71,23 @@
         allMovies = await catResp.json();
 
         const cal = new ReleaseCalendar('calendar-root', (dateStr) => {
-          showDayMovies(dateStr);
+          showDayMovies(dateStr, true);
         });
         cal.setCounts(counts);
 
         // Default to today
         const todayStr = new Date().toISOString().slice(0, 10);
-        showDayMovies(todayStr);
+        cal.setSelectedDate(todayStr);
+        showDayMovies(todayStr, false);
 
       } catch (err) {
         console.error('Failed to load calendar data', err);
       }
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
 
     function formatDate(dateStr) {
@@ -91,7 +97,7 @@
       return `${parts[2]}.${parts[1]}.${parts[0]}`;
     }
 
-    function showDayMovies(dateStr) {
+    function showDayMovies(dateStr, scrollToMovies = false) {
       const parts = dateStr.split('-');
       const formatted = `${parts[2]}.${parts[1]}.${parts[0]}`;
       const titleElem = document.getElementById('selected-day-title');
@@ -111,36 +117,46 @@
             В этот день релизов не зафиксировано.
           </div>
         `;
-        return;
+      } else {
+        grid.innerHTML = dayMovies.map(m => {
+          const votesFormatted = m.imdb_vote_count ? (m.imdb_vote_count > 999 ? (m.imdb_vote_count/1000).toFixed(1) + 'k' : m.imdb_vote_count) : '';
+          const ratingStr = m.imdb_rating ? `⭐ ${m.imdb_rating}${votesFormatted ? ` <span class="badge-votes">(${votesFormatted})</span>` : ''}` : '⭐ —';
+          const popStr = m.popularity ? `<span class="badge-pop">🔥 ${Math.round(m.popularity)}</span>` : '';
+          const relDate = m.digital_release_date || (m.first_detected_at ? m.first_detected_at.slice(0, 10) : '—');
+          const safeTitle = escapeHtml(m.title);
+          const safeOrig = escapeHtml(m.original_title || '');
+          const safePoster = escapeHtml(m.poster || 'images/no-poster.svg');
+          const safeId = escapeHtml(m.id);
+          return `
+          <div class="movie-card" onclick="window.location.href='movie/${safeId}.html'">
+            <div class="poster-wrap">
+              <img src="${safePoster}" alt="${safeTitle}" loading="lazy" class="poster-img" onerror="this.src='images/no-poster.svg'">
+              <div class="card-top-badges">
+                <span class="badge-imdb">${ratingStr}</span>
+                ${popStr}
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="movie-title">${safeTitle}</h3>
+              <p class="movie-orig-title">${safeOrig} ${m.year ? `(${escapeHtml(m.year)})` : ''}</p>
+              <div class="specs-row">
+                ${m.best_quality && m.best_quality !== 'unknown' ? `<span class="spec-badge spec-quality">${escapeHtml(m.best_quality)}</span>` : (m.digital_release_date ? `<span class="spec-badge spec-quality">Digital</span>` : '')}
+                ${m.best_resolution && m.best_resolution !== 'unknown' ? `<span class="spec-badge spec-res">${escapeHtml(m.best_resolution)}</span>` : ''}
+                ${m.has_4k ? '<span class="spec-badge spec-4k">4K</span>' : ''}
+                ${m.has_hdr ? '<span class="spec-badge spec-hdr">HDR</span>' : ''}
+                ${m.has_ru_audio ? '<span class="spec-badge spec-ru">RU</span>' : ''}
+              </div>
+              <div class="card-footer-date">Digital: ${formatDate(relDate)}</div>
+            </div>
+          </div>
+        `;
+        }).join('');
       }
 
-      grid.innerHTML = dayMovies.map(m => {
-        const votesFormatted = m.imdb_vote_count ? (m.imdb_vote_count > 999 ? (m.imdb_vote_count/1000).toFixed(1) + 'k' : m.imdb_vote_count) : '';
-        const ratingStr = m.imdb_rating ? `⭐ ${m.imdb_rating}${votesFormatted ? ` <span class="badge-votes">(${votesFormatted})</span>` : ''}` : '⭐ —';
-        const relDate = m.digital_release_date || (m.first_detected_at ? m.first_detected_at.slice(0, 10) : '—');
-        return `
-        <div class="movie-card" onclick="window.location.href='movie/${m.id}.html'">
-          <div class="poster-wrap">
-            <img src="${m.poster || 'images/no-poster.svg'}" alt="${m.title}" loading="lazy" class="poster-img" onerror="this.src='images/no-poster.svg'">
-            <div class="card-top-badges">
-              <span class="badge-imdb">${ratingStr}</span>
-            </div>
-          </div>
-          <div class="card-body">
-            <h3 class="movie-title">${m.title}</h3>
-            <p class="movie-orig-title">${m.original_title || ''} ${m.year ? `(${m.year})` : ''}</p>
-            <div class="specs-row">
-              ${m.best_quality && m.best_quality !== 'unknown' ? `<span class="spec-badge spec-quality">${m.best_quality}</span>` : (m.digital_release_date ? `<span class="spec-badge spec-quality">Digital</span>` : '')}
-              ${m.best_resolution && m.best_resolution !== 'unknown' ? `<span class="spec-badge spec-res">${m.best_resolution}</span>` : ''}
-              ${m.has_4k ? '<span class="spec-badge spec-4k">4K</span>' : ''}
-              ${m.has_hdr ? '<span class="spec-badge spec-hdr">HDR</span>' : ''}
-              ${m.has_ru_audio ? '<span class="spec-badge spec-ru">RU</span>' : ''}
-            </div>
-            <div class="card-footer-date">Digital: ${formatDate(relDate)}</div>
-          </div>
-        </div>
-      `;
-      }).join('');
+      if (scrollToMovies && window.innerWidth <= 768) {
+        const section = document.getElementById('day-movies-section');
+        if (section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
 
     // Scroll to top button
