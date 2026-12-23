@@ -597,12 +597,55 @@ button, input, select {
   color: #fff;
 }
 
+.movie-detail-page {
+  max-width: 900px;
+  padding-top: 2rem;
+}
+
 .movie-detail-card {
   background-color: var(--bg-secondary);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
   padding: 1.75rem;
   box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.movie-detail-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 0.25rem;
+}
+
+.movie-detail-metrics {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.movie-detail-metrics .votes-count {
+  display: inline;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.movie-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  font-size: 0.88rem;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.modal-dialog .movie-details-grid {
+  gap: 0.85rem;
+  font-size: 0.82rem;
+  padding-top: 0.85rem;
+  margin-bottom: 1.25rem;
 }
 
 .modal-grid {
@@ -712,6 +755,11 @@ button, input, select {
   color: #fff;
 }
 
+.trailer-close-inline-btn {
+  margin-left: 0.35rem;
+  color: #f87171;
+}
+
 .trailer-iframe-wrap {
   position: relative;
   width: 100%;
@@ -793,7 +841,27 @@ button, input, select {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
   margin-bottom: 1.25rem;
+}
+
+.cal-month-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+}
+
+.cal-nav-short {
+  display: none;
+}
+
+.cal-nav-full {
+  display: inline;
+}
+
+.cal-count-word {
+  display: inline;
 }
 
 .calendar-grid {
@@ -891,6 +959,12 @@ button, input, select {
   border-radius: var(--radius-lg);
   padding: 1.5rem;
   margin-bottom: 1.5rem;
+}
+
+.stats-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+  gap: 1.5rem;
 }
 
 .bar-row {
@@ -1122,9 +1196,14 @@ button, input, select {
 
   .search-input {
     width: 100% !important;
-    font-size: 0.9rem !important;
+    font-size: 16px !important;
     padding: 0.55rem 0.75rem 0.55rem 2.2rem !important;
     height: 42px;
+  }
+
+  .filter-panel input[type="number"],
+  .filter-panel .select-control {
+    font-size: 16px !important;
   }
 
   #sort-select {
@@ -1201,22 +1280,42 @@ button, input, select {
     transform: scale(0.975);
   }
 
-  .movie-card-content {
-    padding: 0.55rem;
+  .card-top-badges {
+    gap: 0.25rem;
   }
 
-  .movie-card-title {
+  .card-top-badges .badge-votes {
+    display: none;
+  }
+
+  .card-body {
+    padding: 0.45rem 0.5rem 0.5rem 0.5rem;
+  }
+
+  .movie-title {
     font-size: 0.86rem;
     line-height: 1.25;
   }
 
-  .movie-card-orig {
+  .movie-orig-title {
     font-size: 0.72rem;
   }
 
   /* Modal preview and detail pages on mobile */
+  .movie-detail-page {
+    padding-top: 1rem !important;
+  }
+
   .movie-detail-card {
     padding: 1rem 0.85rem !important;
+    overflow-x: hidden;
+  }
+
+  .movie-detail-title {
+    font-size: 1.4rem !important;
+    line-height: 1.25 !important;
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
   }
 
   .modal-overlay {
@@ -1288,6 +1387,10 @@ button, input, select {
     gap: 0.35rem !important;
   }
 
+  .trailer-close-inline-btn {
+    margin-left: 0 !important;
+  }
+
   .trailer-footer {
     flex-direction: column !important;
     align-items: flex-start !important;
@@ -1307,8 +1410,7 @@ button, input, select {
     word-break: break-word !important;
   }
 
-  .modal-dialog [style*="grid-template-columns: 1fr 1fr"] {
-    grid-template-columns: 1fr 1fr !important;
+  .movie-details-grid {
     min-width: 0 !important;
   }
 
@@ -1320,6 +1422,29 @@ button, input, select {
 
   .calendar-header {
     margin-bottom: 0.75rem !important;
+  }
+
+  .cal-month-title {
+    font-size: 1.05rem !important;
+  }
+
+  .cal-nav-full {
+    display: none !important;
+  }
+
+  .cal-nav-short {
+    display: inline !important;
+    font-size: 1.2rem;
+    line-height: 1;
+  }
+
+  .cal-nav-btn {
+    min-width: 40px;
+    height: 38px;
+    padding: 0 0.65rem !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .calendar-grid {
@@ -1342,8 +1467,20 @@ button, input, select {
   }
 
   .cal-day-count {
-    font-size: 0.62rem !important;
-    padding: 0.05rem 0.3rem !important;
+    font-size: 0.65rem !important;
+    padding: 0.08rem 0.35rem !important;
+    min-width: 20px;
+    text-align: center;
+    align-self: center;
+  }
+
+  .cal-count-word {
+    display: none !important;
+  }
+
+  .stats-charts-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.85rem !important;
   }
 
   /* Stats charts on mobile: bar label & value above full-width bar */
@@ -1397,7 +1534,7 @@ button, input, select {
 }
 
 @media (max-width: 480px) {
-  .modal-dialog [style*="grid-template-columns: 1fr 1fr"] {
+  .movie-details-grid {
     grid-template-columns: 1fr !important;
     gap: 0.5rem !important;
   }

@@ -6,7 +6,7 @@
   <title>📊 Статистика цифровых релизов — DIGITAL RELEASES</title>
   <meta name="description" content="Статистика цифровых релизов фильмов: качество WEB-DL, BluRay, 4K UHD, HDR, озвучки и распределение по месяцам.">
   <meta name="data-version" content="220a3b88698a">
-  <link rel="stylesheet" href="css/style.css?v=20261004-3">
+  <link rel="stylesheet" href="css/style.css?v=20261223-1">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" href="favicon.ico">
 </head>
@@ -61,7 +61,7 @@
     </div>
 
     <!-- Charts / Distributions -->
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem;">
+    <div class="stats-charts-grid">
       <!-- Releases by Month -->
       <div class="stat-bar-container">
         <h2 style="font-size: 1.15rem; font-weight: 700; color: #fff; margin-bottom: 0.5rem;">
@@ -139,11 +139,13 @@
 
       const maxVal = Math.max(...entries.map(e => e[1]), 1);
 
+      const labelsMap = { unknown: 'Не указано' };
       container.innerHTML = entries.map(([name, val]) => {
+        const displayName = labelsMap[name] || name;
         const pct = Math.round((val / maxVal) * 100);
         return `
           <div class="bar-row">
-            <span class="bar-name" title="${name}">${name}</span>
+            <span class="bar-name" title="${displayName}">${displayName}</span>
             <div class="bar-track">
               <div class="bar-fill" style="width: ${pct}%; background-color: ${barColor};"></div>
             </div>

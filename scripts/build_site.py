@@ -333,11 +333,11 @@ def generate_individual_movie_pages(movies, website_dir: Path) -> None:
         pop_badge = ""
         if m.popularity:
             src = html_lib.escape(m.popularity_source or "TMDB", quote=True)
-            pop_badge = f'<span class="bg-red-500/20 text-red-300 border border-red-500/30 px-3 py-1 rounded-lg text-sm font-semibold">🔥 Популярность: {m.popularity:.1f} ({src})</span>'
+            pop_badge = f'<span class="badge-pop" style="font-size: 0.82rem; padding: 0.25rem 0.6rem;">🔥 Популярность: {m.popularity:.1f} ({src})</span>'
         html = html.replace("{{POPULARITY_BADGE}}", pop_badge)
 
-        hdr_badge = '<span class="px-2.5 py-1 bg-purple-500/20 text-purple-300 border border-purple-500/30 rounded-md text-xs font-bold">HDR</span>' if m.has_hdr else ''
-        ru_badge = '<span class="px-2.5 py-1 bg-blue-500/20 text-blue-300 border border-blue-500/30 rounded-md text-xs font-bold">RU</span>' if m.has_ru_audio else ''
+        hdr_badge = '<span class="spec-badge spec-hdr">HDR</span>' if m.has_hdr else ''
+        ru_badge = '<span class="spec-badge spec-ru">RU</span>' if m.has_ru_audio else ''
         html = html.replace("{{HDR_BADGE}}", hdr_badge)
         html = html.replace("{{RU_BADGE}}", ru_badge)
 

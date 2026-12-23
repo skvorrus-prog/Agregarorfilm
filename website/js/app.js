@@ -491,7 +491,7 @@ class App {
               <div class="trailer-lang-group">
                 <button id="trailer-ru-btn" type="button" class="trailer-lang-btn active">🇷🇺 Русский</button>
                 <button id="trailer-en-btn" type="button" class="trailer-lang-btn">🇬🇧 English</button>
-                <button id="trailer-close-inline-btn" type="button" class="trailer-lang-btn" style="margin-left: 0.35rem; color: #f87171;">✕ Свернуть</button>
+                <button id="trailer-close-inline-btn" type="button" class="trailer-lang-btn trailer-close-inline-btn">✕ Свернуть</button>
               </div>
             </div>
             <div class="trailer-iframe-wrap">
@@ -509,7 +509,7 @@ class App {
             ${this.escapeHtml(movie.overview || 'Описание пока отсутствует.')}
           </p>
 
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; font-size: 0.82rem; border-top: 1px solid var(--border-subtle); padding-top: 0.85rem; margin-bottom: 1.25rem;">
+          <div class="movie-details-grid">
             <div>
               <span style="color: var(--text-muted); display: block;">Жанры:</span>
               <span style="color: #fff;">${(movie.genres || []).join(', ') || '—'}</span>

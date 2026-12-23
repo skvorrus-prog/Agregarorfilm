@@ -47,9 +47,13 @@ export class ReleaseCalendar {
     let html = `
       <div class="calendar-wrap">
         <div class="calendar-header">
-          <button id="cal-prev" class="tab-btn">← Предыдущий</button>
-          <h2 class="text-xl font-bold">${monthNames[month]} ${year}</h2>
-          <button id="cal-next" class="tab-btn">Следующий →</button>
+          <button id="cal-prev" class="tab-btn cal-nav-btn" aria-label="Предыдущий месяц">
+            <span class="cal-nav-full">← Предыдущий</span><span class="cal-nav-short">‹</span>
+          </button>
+          <h2 class="cal-month-title">${monthNames[month]} ${year}</h2>
+          <button id="cal-next" class="tab-btn cal-nav-btn" aria-label="Следующий месяц">
+            <span class="cal-nav-full">Следующий →</span><span class="cal-nav-short">›</span>
+          </button>
         </div>
         <div class="calendar-grid">
           <div class="cal-weekday">Пн</div>
@@ -78,7 +82,7 @@ export class ReleaseCalendar {
       html += `
         <div class="cal-day-cell ${isToday ? 'today' : ''}" data-date="${dateKey}">
           <span class="cal-day-num">${day}</span>
-          ${count > 0 ? `<span class="cal-day-count">${count} ${this._formatReleases(count)}</span>` : ''}
+          ${count > 0 ? `<span class="cal-day-count" title="${count} ${this._formatReleases(count)}"><span class="cal-count-num">${count}</span><span class="cal-count-word"> ${this._formatReleases(count)}</span></span>` : ''}
         </div>
       `;
     }

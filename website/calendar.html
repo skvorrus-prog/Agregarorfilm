@@ -6,7 +6,7 @@
   <title>📅 Календарь цифровых релизов — DIGITAL RELEASES</title>
   <meta name="description" content="Календарь выхода фильмов в цифровом качестве по дням и месяцам.">
   <meta name="data-version" content="220a3b88698a">
-  <link rel="stylesheet" href="css/style.css?v=20261004-3">
+  <link rel="stylesheet" href="css/style.css?v=20261223-1">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" href="favicon.ico">
 </head>
@@ -48,14 +48,6 @@
     </div>
   </main>
 
-  <!-- Modal Dialog -->
-  <div id="modal-overlay" class="modal-overlay">
-    <div class="modal-dialog">
-      <button id="modal-close" class="modal-close-btn">✕</button>
-      <div id="modal-body"></div>
-    </div>
-  </div>
-
   <footer class="footer">
     <div class="container">
       Digital Movie Releases — Календарь цифровых релизов
@@ -63,7 +55,7 @@
   </footer>
 
   <script type="module">
-    import { ReleaseCalendar } from './js/calendar.js';
+    import { ReleaseCalendar } from './js/calendar.js?v=20261223-1';
 
     let allMovies = [];
 
@@ -90,6 +82,13 @@
       } catch (err) {
         console.error('Failed to load calendar data', err);
       }
+    }
+
+    function formatDate(dateStr) {
+      if (!dateStr || dateStr.length < 10) return '—';
+      const parts = dateStr.slice(0, 10).split('-');
+      if (parts.length !== 3) return dateStr;
+      return `${parts[2]}.${parts[1]}.${parts[0]}`;
     }
 
     function showDayMovies(dateStr) {
@@ -137,7 +136,7 @@
               ${m.has_hdr ? '<span class="spec-badge spec-hdr">HDR</span>' : ''}
               ${m.has_ru_audio ? '<span class="spec-badge spec-ru">RU</span>' : ''}
             </div>
-            <div class="card-footer-date">Digital: ${relDate}</div>
+            <div class="card-footer-date">Digital: ${formatDate(relDate)}</div>
           </div>
         </div>
       `;
