@@ -4,7 +4,7 @@
   "bluray_count": 158,
   "four_k_count": 105,
   "hdr_count": 138,
-  "ru_audio_count": 327,
+  "ru_audio_count": 328,
   "avg_rating": 6.43,
   "rated_movies_count": 670,
   "by_year": {
@@ -33,8 +33,8 @@
     "REMUX": 15
   },
   "by_resolution": {
-    "unknown": 307,
-    "1080p": 270,
+    "unknown": 306,
+    "1080p": 271,
     "2160p": 105,
     "720p": 50
   },
