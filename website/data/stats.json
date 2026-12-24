@@ -1,14 +1,14 @@
 {
-  "total_releases": 733,
-  "web_dl_count": 542,
-  "bluray_count": 158,
-  "four_k_count": 106,
-  "hdr_count": 139,
-  "ru_audio_count": 329,
+  "total_releases": 735,
+  "web_dl_count": 543,
+  "bluray_count": 159,
+  "four_k_count": 108,
+  "hdr_count": 140,
+  "ru_audio_count": 330,
   "avg_rating": 6.43,
-  "rated_movies_count": 670,
+  "rated_movies_count": 672,
   "by_year": {
-    "2026": 732,
+    "2026": 734,
     "2025": 1
   },
   "by_month": {
@@ -23,27 +23,27 @@
     "2026-09": 86,
     "2026-10": 214,
     "2026-11": 169,
-    "2026-12": 116
+    "2026-12": 118
   },
   "by_quality": {
     "WEB-DL": 488,
     "BluRay": 143,
-    "WEBRip": 54,
+    "WEBRip": 55,
     "unknown": 33,
-    "REMUX": 15
+    "REMUX": 16
   },
   "by_resolution": {
-    "unknown": 306,
-    "1080p": 270,
-    "2160p": 106,
+    "unknown": 305,
+    "1080p": 271,
+    "2160p": 108,
     "720p": 51
   },
   "by_genre": {
-    "Драма": 260,
-    "Триллер": 202,
+    "Драма": 261,
+    "Триллер": 203,
     "Боевик": 187,
-    "Комедия": 184,
-    "Ужасы": 131,
+    "Комедия": 185,
+    "Ужасы": 132,
     "Криминал": 94,
     "Мелодрама": 84,
     "Приключения": 72,
