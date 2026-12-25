@@ -29,13 +29,13 @@
       "theatrical_release_date": "2026-06-26",
       "digital_release_date": "2026-08-11",
       "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-10-02T09:43:39.127591+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
+      "last_updated_at": "2026-12-25T18:49:31.561007+00:00",
+      "status": "BLURAY_RELEASE",
+      "best_quality": "REMUX",
+      "best_resolution": "1080p",
       "has_4k": false,
       "has_hdr": false,
-      "has_ru_audio": false,
+      "has_ru_audio": true,
       "events": [
         {
           "id": "f3f4c45180128b4b",
@@ -70,6 +70,102 @@
             "tmdb_vote_count": 52,
             "theatrical_release_date": "2026-06-26",
             "digital_release_date": "2026-08-11"
+          }
+        },
+        {
+          "id": "8c508e32a21b23e2",
+          "movie_id": "tt19035928",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-25T15:21:27+00:00",
+          "detected_at": "2026-12-25T18:49:15.713938+00:00",
+          "quality": "BluRay",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Последний рубеж / Lucky Strike (2026) BDRip от MegaPeer | D | Невафильм",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "feebd347fd7d714e",
+          "movie_id": "tt19035928",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-25T15:21:29+00:00",
+          "detected_at": "2026-12-25T18:49:15.713938+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Последний рубеж / Lucky Strike (2026) BDRip 720p от MegaPeer | D | Невафильм",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "360dea7a8e5fd722",
+          "movie_id": "tt19035928",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-25T15:21:31+00:00",
+          "detected_at": "2026-12-25T18:49:15.713938+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Последний рубеж / Lucky Strike (2026) BDRip 1080p от MegaPeer | D | Невафильм",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "fba0b79907edcafb",
+          "movie_id": "tt19035928",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-25T16:13:20+00:00",
+          "detected_at": "2026-12-25T18:49:15.713938+00:00",
+          "quality": "REMUX",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Последний рубеж / Lucky Strike (2026) Blu-Ray Remux 1080p от MegaPeer | D | Невафильм",
+          "details": {
+            "quality": "REMUX",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
           }
         }
       ]
