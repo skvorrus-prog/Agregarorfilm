@@ -1,7 +1,83 @@
 {
   "date": "2026-12-24",
-  "count": 3,
+  "count": 4,
   "movies": [
+    {
+      "id": "tt44090225",
+      "title": "ഹെയ്ൽ മേരി",
+      "original_title": "ഹെയ്ൽ മേരി",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "genres": [
+        "Триллер",
+        "Криминал",
+        "Детектив",
+        "Боевик"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 149,
+      "imdb_id": "tt44090225",
+      "tmdb_id": 1704200,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 7.0,
+      "tmdb_vote_count": 5,
+      "popularity": 11.6362,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-26",
+      "digital_release_date": "2026-12-24",
+      "first_detected_at": "2026-12-26T01:18:30.400600+00:00",
+      "last_updated_at": "2026-12-26T01:18:37.293130+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "76e88e13cc795021",
+          "movie_id": "tt44090225",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-24",
+          "detected_at": "2026-12-26T01:18:30.400600+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "ഹെയ്ൽ മേരി",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+            "genres": [
+              "триллер",
+              "криминал",
+              "детектив",
+              "боевик"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 149,
+            "popularity": 11.6362,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.0,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-11-26",
+            "digital_release_date": "2026-12-24"
+          }
+        }
+      ]
+    },
     {
       "id": "tt13652154",
       "title": "Мышь",

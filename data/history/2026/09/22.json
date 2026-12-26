@@ -230,13 +230,13 @@
       "theatrical_release_date": "2026-08-06",
       "digital_release_date": "2026-09-22",
       "first_detected_at": "2026-10-02T09:42:14.013589+00:00",
-      "last_updated_at": "2026-10-02T09:43:27.242263+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
+      "last_updated_at": "2026-12-26T01:18:37.367817+00:00",
+      "status": "BLURAY_RELEASE",
+      "best_quality": "BluRay",
+      "best_resolution": "1080p",
       "has_4k": false,
       "has_hdr": false,
-      "has_ru_audio": false,
+      "has_ru_audio": true,
       "events": [
         {
           "id": "3b86f4db3db6c564",
@@ -272,6 +272,30 @@
             "tmdb_vote_count": 36,
             "theatrical_release_date": "2026-08-06",
             "digital_release_date": "2026-09-22"
+          }
+        },
+        {
+          "id": "ffc6b55c3c48848c",
+          "movie_id": "tt8820258",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-25T23:48:41+00:00",
+          "detected_at": "2026-12-26T01:18:30.400600+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "MUZOBOZ",
+          "raw_title": "Суперполицейские 3 / Super Troopers 3 (2026) BDRip 1080p | L | MUZOBOZ",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "MUZOBOZ",
+            "is_secondary_signal": true
           }
         }
       ]

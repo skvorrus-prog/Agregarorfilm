@@ -1,7 +1,83 @@
 {
   "date": "2026-12-25",
-  "count": 7,
+  "count": 8,
   "movies": [
+    {
+      "id": "tt39139918",
+      "title": "കോസ്മിക് സാംസൺ",
+      "original_title": "കോസ്മിക് സാംസൺ",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
+      "genres": [
+        "Фантастика",
+        "Фэнтези",
+        "Комедия",
+        "Боевик"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 123,
+      "imdb_id": "tt39139918",
+      "tmdb_id": 1179380,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.9,
+      "tmdb_vote_count": 5,
+      "popularity": 4.2906,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-27",
+      "digital_release_date": "2026-12-25",
+      "first_detected_at": "2026-12-26T01:18:30.400600+00:00",
+      "last_updated_at": "2026-12-26T01:18:37.213084+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "16f6fad4edde13b2",
+          "movie_id": "tt39139918",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-25",
+          "detected_at": "2026-12-26T01:18:30.400600+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "കോസ്മിക് സാംസൺ",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
+            "genres": [
+              "фантастика",
+              "фэнтези",
+              "комедия",
+              "боевик"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 123,
+            "popularity": 4.2906,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.9,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-11-27",
+            "digital_release_date": "2026-12-25"
+          }
+        }
+      ]
+    },
     {
       "id": "tt38807889",
       "title": "Миа и монстры",
@@ -492,7 +568,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-25T10:46:42.629742+00:00",
-      "last_updated_at": "2026-12-25T10:46:52.079553+00:00",
+      "last_updated_at": "2026-12-26T01:18:40.929931+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -538,6 +614,30 @@
           "language": "RU",
           "release_group": "Akimbo Production",
           "raw_title": "Как поймать Деда Мороза / À la poursuite du Père Noël! (2025) WEB-DLRip | D | Akimbo Production",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Akimbo Production",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "68cd1a82206f1d6d",
+          "movie_id": "tt38783079",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-25T19:33:48+00:00",
+          "detected_at": "2026-12-26T01:18:30.400600+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Akimbo Production",
+          "raw_title": "Как поймать Деда Мороза / À la poursuite du Père Noël! (2025) WEB-DLRip-AVC от DoMiNo & селезень | D | Akimbo Production",
           "details": {
             "quality": "WEB-DL",
             "resolution": "unknown",
