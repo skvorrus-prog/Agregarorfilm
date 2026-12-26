@@ -1,7 +1,67 @@
 {
   "date": "2026-12-26",
-  "count": 6,
+  "count": 7,
   "movies": [
+    {
+      "id": "tt41783274",
+      "title": "Город снежных шаров",
+      "original_title": "Snow Globe Town",
+      "year": 2026,
+      "overview": "Фильм «Город в снежном шаре» рассказывает о женщине, которая помогает организовать рождественскую помолвку своей сестры и неожиданно влюбляется в скептически настроенного журналиста в городе, известном своими праздничными предложениями руки и сердца.",
+      "poster": "https://images.metahub.space/poster/small/tt41783274/img",
+      "backdrop": null,
+      "genres": [
+        "Комедия"
+      ],
+      "countries": [
+        "United States, Canada"
+      ],
+      "runtime": null,
+      "imdb_id": "tt41783274",
+      "tmdb_id": null,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-26T22:01:15.934852+00:00",
+      "last_updated_at": "2026-12-26T22:01:25.469981+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "720p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "74b3bac7e48956be",
+          "movie_id": "tt41783274",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-26T18:07:05+00:00",
+          "detected_at": "2026-12-26T22:01:15.934852+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "L",
+          "raw_title": "Город снежных шаров / Snow Globe Town (2026) WEB-DL 720p | L",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "L",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
     {
       "id": "m_7f2557758aea",
       "title": "Наездник в маске Зетц: Прощальная миссия",
@@ -86,7 +146,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-26T17:44:06.332249+00:00",
-      "last_updated_at": "2026-12-26T17:44:18.503833+00:00",
+      "last_updated_at": "2026-12-26T22:01:22.736323+00:00",
       "status": "BLURAY_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "1080p",
@@ -159,6 +219,30 @@
           "details": {
             "quality": "BluRay",
             "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "fa786611ef4bc575",
+          "movie_id": "tt10712788",
+          "event_type": "BLURAY_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-26T20:18:28+00:00",
+          "detected_at": "2026-12-26T22:01:15.934852+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Операция «Охота на лис» / Lie hu xing dong / Fox Hunt (2025) BDRip 720p от DoMiNo & селезень | P | Велес",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
             "hdr": null,
             "audio": null,
             "language": null,
