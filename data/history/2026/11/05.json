@@ -153,7 +153,7 @@
       "title": "The 12 Dates of Christmas",
       "original_title": "The 12 Dates of Christmas",
       "year": 2026,
-      "overview": "",
+      "overview": "Кристина Уокер (Люси Хейл) - успешная владелица магазина, которая всю жизнь строила карьеру, а не личную жизнь. Пообещав семье прийти на Рождество не одной, она запускает марафон: 12 свиданий за 12 недель до праздника. Среди кавалеров - блогер с прямым эфиром за ужином, мужчина, пришедший на свидание с мамой, и даже беглый преступник. А тем временем в город возвращается школьная любовь Кристины - Питер Грант (Иэн Хардинг), на которого уже положила глаз её соперница Бриджит.",
       "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
       "genres": [
@@ -163,19 +163,19 @@
       "countries": [
         "United States of America"
       ],
-      "runtime": 0,
+      "runtime": 96,
       "imdb_id": "tt39219651",
       "tmdb_id": 1600653,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 5.733,
-      "tmdb_vote_count": 15,
-      "popularity": 6.5252,
+      "tmdb_rating": 4.4,
+      "tmdb_vote_count": 5,
+      "popularity": 17.8697,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-05",
       "digital_release_date": "2026-11-05",
       "first_detected_at": "2026-11-09T22:29:14.622093+00:00",
-      "last_updated_at": "2026-11-09T22:29:21.686086+00:00",
+      "last_updated_at": "2026-12-26T17:44:13.152601+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "unknown",
@@ -216,6 +216,41 @@
             "tmdb_vote_count": 6,
             "theatrical_release_date": "2026-11-05",
             "digital_release_date": "2026-11-05"
+          }
+        },
+        {
+          "id": "4a6259add10f117c",
+          "movie_id": "tt39219651",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-17",
+          "detected_at": "2026-12-26T17:44:06.332249+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Двенадцать рождественских свиданий",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Кристина Уокер (Люси Хейл) - успешная владелица магазина, которая всю жизнь строила карьеру, а не личную жизнь. Пообещав семье прийти на Рождество не одной, она запускает марафон: 12 свиданий за 12 недель до праздника. Среди кавалеров - блогер с прямым эфиром за ужином, мужчина, пришедший на свидание с мамой, и даже беглый преступник. А тем временем в город возвращается школьная любовь Кристины - Питер Грант (Иэн Хардинг), на которого уже положила глаз её соперница Бриджит.",
+            "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+            "genres": [
+              "комедия",
+              "мелодрама"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 96,
+            "popularity": 17.8697,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 4.4,
+            "tmdb_vote_count": 5,
+            "theatrical_release_date": "2026-12-31",
+            "digital_release_date": "2026-12-17"
           }
         }
       ]
