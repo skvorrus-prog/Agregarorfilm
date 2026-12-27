@@ -29,10 +29,10 @@
       "theatrical_release_date": "2026-10-22",
       "digital_release_date": "2026-11-20",
       "first_detected_at": "2026-11-28T08:01:24.606360+00:00",
-      "last_updated_at": "2026-11-28T08:01:32.222653+00:00",
+      "last_updated_at": "2026-12-27T13:36:27.951221+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
-      "best_resolution": "unknown",
+      "best_resolution": "1080p",
       "has_4k": false,
       "has_hdr": false,
       "has_ru_audio": false,
@@ -70,6 +70,30 @@
             "tmdb_vote_count": 7,
             "theatrical_release_date": "2026-10-22",
             "digital_release_date": "2026-11-20"
+          }
+        },
+        {
+          "id": "0383cf669445995a",
+          "movie_id": "tt38984184",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-27T13:21:23+00:00",
+          "detected_at": "2026-12-27T13:36:20.817803+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Комната 418 / 418 (2026) WEBRip 1080p | SUB",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
           }
         }
       ]
