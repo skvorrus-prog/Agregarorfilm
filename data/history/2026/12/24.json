@@ -347,7 +347,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-24T01:33:26.357370+00:00",
-      "last_updated_at": "2026-12-26T10:16:36.776070+00:00",
+      "last_updated_at": "2026-12-27T05:58:31.279047+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEBRip",
       "best_resolution": "720p",
@@ -400,6 +400,30 @@
             "audio": null,
             "language": "RU",
             "release_group": "HDrezka Studio",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "d433394b933f6dcd",
+          "movie_id": "tt31450459",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-27T05:19:35+00:00",
+          "detected_at": "2026-12-27T05:58:24.257327+00:00",
+          "quality": "WEBRip",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Диггер / Digger (2026) WEBRip 720p | D, Р | HDrezka Studio, Dragon Studio",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
             "is_secondary_signal": true
           }
         }

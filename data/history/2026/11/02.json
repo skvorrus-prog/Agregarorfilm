@@ -193,7 +193,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-11-02T19:35:04.294235+00:00",
-      "last_updated_at": "2026-12-19T17:10:57.025337+00:00",
+      "last_updated_at": "2026-12-27T05:58:31.300677+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "2160p",
@@ -709,6 +709,30 @@
             "audio": null,
             "language": "RU",
             "release_group": "D",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "c90a75ed40264f89",
+          "movie_id": "m_dabef0503101",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-27T01:51:26+00:00",
+          "detected_at": "2026-12-27T05:58:24.257327+00:00",
+          "quality": "unknown",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Обитель зла / Resident Evil (2026) BDRemux 1080p | D, P, L, A | MovieDalen, HDRezka Studio, LostFilm, GoLTFilm, TVShows, Кубик в Кубе, Яроцкий, LeDoyen",
+          "details": {
+            "quality": "unknown",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
             "is_secondary_signal": true
           }
         }
