@@ -1,7 +1,7 @@
 {
   "total_releases": 759,
-  "web_dl_count": 557,
-  "bluray_count": 168,
+  "web_dl_count": 556,
+  "bluray_count": 169,
   "four_k_count": 113,
   "hdr_count": 144,
   "ru_audio_count": 346,
@@ -27,16 +27,16 @@
   },
   "by_quality": {
     "WEB-DL": 499,
-    "BluRay": 151,
-    "WEBRip": 58,
+    "BluRay": 152,
+    "WEBRip": 57,
     "unknown": 34,
     "REMUX": 17
   },
   "by_resolution": {
     "unknown": 310,
-    "1080p": 284,
+    "1080p": 285,
     "2160p": 113,
-    "720p": 52
+    "720p": 51
   },
   "by_genre": {
     "Драма": 265,
