@@ -1,7 +1,161 @@
 {
   "date": "2026-12-28",
-  "count": 1,
+  "count": 3,
   "movies": [
+    {
+      "id": "tt30582271",
+      "title": "Любовь убивает",
+      "original_title": "Love Kills",
+      "year": 2025,
+      "overview": "В центре Сан-Паулу, полностью опустошенном крэком, Хелена, молодая чернокожая вампирша, бродит по грязному кафе, пытаясь очаровать Маркоса, наивного официанта. По мере того как она начинает узнавать его секреты и тонкости жизни в мегаполисе, девушка оказывается втянутой в опасный мир интриг бессмертных, которые ставят под угрозу ее собственную смертность.",
+      "poster": "https://images.metahub.space/poster/small/tt30582271/img",
+      "backdrop": null,
+      "genres": [
+        "Ужасы",
+        "Мелодрама"
+      ],
+      "countries": [
+        "Brazil"
+      ],
+      "runtime": null,
+      "imdb_id": "tt30582271",
+      "tmdb_id": null,
+      "imdb_rating": 4.5,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-28T22:41:18.273944+00:00",
+      "last_updated_at": "2026-12-28T22:41:30.578648+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "e3bf9bea6e13c77e",
+          "movie_id": "tt30582271",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-28T19:01:30+00:00",
+          "detected_at": "2026-12-28T22:41:18.273944+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Любовь убивает / Love Kills (2025) WEBRip 1080p | SUB",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt32558705",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "overview": "Вернитесь в мир Панема за 24 года до событий «Голодных игр», начиная с утра жеребьевки 50-х Голодных игр, также известных как Вторая квартская бойня.",
+      "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+      "backdrop": null,
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Фэнтези"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt32558705",
+      "tmdb_id": null,
+      "imdb_rating": 7.6,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-28T22:41:18.273944+00:00",
+      "last_updated_at": "2026-12-28T22:41:30.636509+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "31c6758d7d053244",
+          "movie_id": "tt32558705",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-28T17:13:41+00:00",
+          "detected_at": "2026-12-28T22:41:18.273944+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Голодные игры: Рассвет жатвы / The Hunger Games: Sunrise on the Reaping (2026) WEB-DL 1080p | SUB",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "49ff6ec760221007",
+          "movie_id": "tt32558705",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-28T22:41:18.273944+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "The Hunger Games: Sunrise on the Reaping (2026)",
+          "details": {
+            "title": "The Hunger Games: Sunrise on the Reaping",
+            "year": 2026,
+            "overview": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+            "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+            "genres": [
+              "Action",
+              "Adventure",
+              "Fantasy"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": 7.6,
+            "runtime": null
+          }
+        }
+      ]
+    },
     {
       "id": "tt39675455",
       "title": "Бочка",

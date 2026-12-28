@@ -147,11 +147,13 @@
       "genres": [
         "Фэнтези"
       ],
-      "countries": [],
+      "countries": [
+        "United Kingdom, United States, Canada"
+      ],
       "runtime": null,
       "imdb_id": "tt38773219",
       "tmdb_id": null,
-      "imdb_rating": null,
+      "imdb_rating": 7.2,
       "imdb_vote_count": null,
       "tmdb_rating": null,
       "tmdb_vote_count": null,
@@ -160,7 +162,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-19T17:10:48.348303+00:00",
-      "last_updated_at": "2026-12-28T11:50:45.601326+00:00",
+      "last_updated_at": "2026-12-28T22:41:30.661569+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -502,6 +504,109 @@
             "language": "RU",
             "release_group": null,
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "25bfb820489bb57f",
+          "movie_id": "m_335426fb9697",
+          "event_type": "UHD_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-28T15:26:11+00:00",
+          "detected_at": "2026-12-28T22:41:18.273944+00:00",
+          "quality": "WEB-DL",
+          "resolution": "2160p",
+          "hdr": "Dolby Vision / HDR10",
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Скрудж / Ebenezer (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, Р | ПроДубляж, HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "2160p",
+            "hdr": "Dolby Vision / HDR10",
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "1ac47c57600d299b",
+          "movie_id": "m_335426fb9697",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-28T16:42:13+00:00",
+          "detected_at": "2026-12-28T22:41:18.273944+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Скрудж / Ebenezer (2026) WEB-DL 720p | D, Р | ПроДубляж, HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "5aa14b87ef367b6e",
+          "movie_id": "m_335426fb9697",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-28T17:14:57+00:00",
+          "detected_at": "2026-12-28T22:41:18.273944+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Скрудж / Ebenezer (2026) WEB-DLRip-AVC | D, Р | ПроДубляж, HDrezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "294510ec967a658d",
+          "movie_id": "m_335426fb9697",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-28T22:41:18.273944+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Ebenezer (2026)",
+          "details": {
+            "title": "Ebenezer",
+            "year": 2026,
+            "overview": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+            "poster": "https://images.metahub.space/poster/small/tt38773219/img",
+            "genres": [
+              "Adventure",
+              "Comedy",
+              "Drama"
+            ],
+            "countries": [
+              "United Kingdom, United States, Canada"
+            ],
+            "imdb_rating": 7.2,
+            "runtime": null
           }
         }
       ]
