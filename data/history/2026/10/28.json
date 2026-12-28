@@ -345,7 +345,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-10-28T20:21:21.760563+00:00",
-      "last_updated_at": "2026-11-06T11:06:43.255562+00:00",
+      "last_updated_at": "2026-12-28T01:20:25.300970+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -428,6 +428,30 @@
             ],
             "imdb_rating": null,
             "runtime": null
+          }
+        },
+        {
+          "id": "2e655a067f618b68",
+          "movie_id": "m_18ebb58a7cac",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-27T22:02:05+00:00",
+          "detected_at": "2026-12-28T01:20:17.026575+00:00",
+          "quality": "unknown",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Paragraph Media",
+          "raw_title": "Демонолог / Neba afuta daku / Never After Dark (2026) BDRemux 1080p от ELEKTRI4KA | D | Paragraph Media",
+          "details": {
+            "quality": "unknown",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Paragraph Media",
+            "is_secondary_signal": true
           }
         }
       ]
