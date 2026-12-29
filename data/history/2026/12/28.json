@@ -91,7 +91,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-28T22:41:18.273944+00:00",
-      "last_updated_at": "2026-12-28T22:41:30.636509+00:00",
+      "last_updated_at": "2026-12-29T17:23:29.968925+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -152,6 +152,30 @@
             ],
             "imdb_rating": 7.6,
             "runtime": null
+          }
+        },
+        {
+          "id": "0060baab14895622",
+          "movie_id": "tt32558705",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-29T09:39:20+00:00",
+          "detected_at": "2026-12-29T17:23:19.849509+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Голодные игры: Рассвет жатвы / The Hunger Games: Sunrise on the Reaping (2026) WEB-DLRip-AVC от DoMiNo & селезень | SUB",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
           }
         }
       ]

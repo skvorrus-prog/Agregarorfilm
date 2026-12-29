@@ -1,7 +1,91 @@
 {
   "date": "2026-12-29",
-  "count": 4,
+  "count": 5,
   "movies": [
+    {
+      "id": "tt32368068",
+      "title": "Легенды леса",
+      "original_title": "Le chant des forêts / Whispers in the Woods",
+      "year": 2025,
+      "overview": "В самом сердце тихих вогезских лесов, где свободно бродят рыси, медведи и олени, Венсан Мюнье сопровождает своего отца в экспедициях. Он стремится не только запечатлеть визуальные чудеса этого лесного царства, но и сделать его звуки слышимыми. Каждый шепот леса напоминает о знаниях о природе, которыми когда-то наделил его отец, — знаниях, которые Винсент теперь передает своему сыну. Винсент Мюнье сочетает захватывающие дух",
+      "poster": "https://images.metahub.space/poster/small/tt32368068/img",
+      "backdrop": null,
+      "genres": [
+        "Документальный"
+      ],
+      "countries": [
+        "France"
+      ],
+      "runtime": null,
+      "imdb_id": "tt32368068",
+      "tmdb_id": null,
+      "imdb_rating": 7.8,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-29T17:23:19.849509+00:00",
+      "last_updated_at": "2026-12-29T17:23:29.958787+00:00",
+      "status": "BLURAY_RELEASE",
+      "best_quality": "BluRay",
+      "best_resolution": "720p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "31c8c04d63340047",
+          "movie_id": "tt32368068",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-29T11:55:50+00:00",
+          "detected_at": "2026-12-29T17:23:19.849509+00:00",
+          "quality": "BluRay",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "D",
+          "raw_title": "Легенды леса / Le chant des forêts / Whispers in the Woods (2025) BDRip-AVC | D",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "D",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "c3ff3106c3ae73d4",
+          "movie_id": "tt32368068",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-29T13:37:39+00:00",
+          "detected_at": "2026-12-29T17:23:19.849509+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "D",
+          "raw_title": "Легенды леса / Le chant des forêts / Whispers in the Woods (2025) BDRip 720p | D",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "D",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
     {
       "id": "tt29003256",
       "title": "Невероятные приключения в стране чудес",
