@@ -405,7 +405,7 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-14T01:05:44.419891+00:00",
-      "last_updated_at": "2026-12-14T01:05:51.861749+00:00",
+      "last_updated_at": "2026-12-29T07:22:41.852459+00:00",
       "status": "BLURAY_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "unknown",
@@ -435,6 +435,37 @@
             "language": "RU",
             "release_group": "Whiskey Sound",
             "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "4d8f9808c941da2a",
+          "movie_id": "m_0d26c07f2afa",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-29T07:22:32.726588+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Nosferatu (2024)",
+          "details": {
+            "title": "Nosferatu",
+            "year": 2024,
+            "overview": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake.",
+            "poster": "https://images.metahub.space/poster/small/tt5040012/img",
+            "genres": [
+              "Fantasy",
+              "Horror",
+              "Mystery"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": 7.1,
+            "runtime": null
           }
         }
       ]

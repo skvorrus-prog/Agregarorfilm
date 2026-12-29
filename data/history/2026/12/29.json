@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-29",
+  "count": 4,
+  "movies": [
+    {
+      "id": "tt29003256",
+      "title": "Невероятные приключения в стране чудес",
+      "original_title": "Tonttu / The Elf and the Christmas Wonder",
+      "year": 2025,
+      "overview": "Брат и сестра Луми и Талви разлучены в детстве. В поисках своей сестры Люми оказывается в Стране эльфов, где эльфы готовят рождественские подарки для всех детей мира. Сначала эльфы с подозрением относятся к человеческому ребенку, появившемуся из ниоткуда, но Пири, мальчик-эльф, с интересом встречает Люми. Пюри жаждет новых приключений, и его дружба с Люми кажется ему возможностью отправиться в захватывающее путешествие.",
+      "poster": "https://images.metahub.space/poster/small/tt29003256/img",
+      "backdrop": null,
+      "genres": [
+        "Семейный",
+        "Фэнтези",
+        "Приключения"
+      ],
+      "countries": [
+        "Norway, Finland, Belgium"
+      ],
+      "runtime": null,
+      "imdb_id": "tt29003256",
+      "tmdb_id": null,
+      "imdb_rating": 5.8,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-29T07:22:32.726588+00:00",
+      "last_updated_at": "2026-12-29T07:22:53.126876+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "ed9e7761f0cb9297",
+          "movie_id": "tt29003256",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-28T23:05:50+00:00",
+          "detected_at": "2026-12-29T07:22:32.726588+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Lucky Production",
+          "raw_title": "Невероятные приключения в стране чудес / Tonttu / The Elf and the Christmas Wonder (2025) WEB-DL 1080p | D | Lucky Production",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Lucky Production",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "3f8d04d5fe39165f",
+          "movie_id": "tt29003256",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-28T23:20:08+00:00",
+          "detected_at": "2026-12-29T07:22:32.726588+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Lucky Production",
+          "raw_title": "Невероятные приключения в стране чудес / Tonttu / The Elf and the Christmas Wonder (2025) WEB-DLRip | D | Lucky Production",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Lucky Production",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt26733325",
+      "title": "Мечтатели из трущоб",
+      "original_title": "Возвращение домой / Homebound",
+      "year": 2025,
+      "overview": "Два друга из деревни на севере Индии стремятся устроиться на работу в полицию, чтобы обрести достойную жизнь, но их дружба дает трещину по мере того, как они все больше отчаиваются в своих поисках.",
+      "poster": "https://images.metahub.space/poster/small/tt26733325/img",
+      "backdrop": null,
+      "genres": [
+        "Драма"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": null,
+      "imdb_id": "tt26733325",
+      "tmdb_id": null,
+      "imdb_rating": 7.9,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-29T07:22:32.726588+00:00",
+      "last_updated_at": "2026-12-29T07:22:47.731334+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "33b52ae1c5664d9a",
+          "movie_id": "tt26733325",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-29T00:32:19+00:00",
+          "detected_at": "2026-12-29T07:22:32.726588+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "OKKO",
+          "raw_title": "Мечтатели из трущоб / Возвращение домой / Homebound (2025) WEB-DL 1080p | D | OKKO",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "OKKO",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "ec1c51a8f5369322",
+          "movie_id": "tt26733325",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-29T00:47:39+00:00",
+          "detected_at": "2026-12-29T07:22:32.726588+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "OKKO",
+          "raw_title": "Мечтатели из трущоб / Возвращение домой / Homebound (2025) WEB-DLRip | D | OKKO",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "OKKO",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt34371249",
+      "title": "Выходные на высоте",
+      "original_title": "Cortina Express",
+      "year": 2024,
+      "overview": "Во время рождественских каникул в Кортине-д’Ампеццо убежденный холостяк Лучо пытается отговорить своего племянника от женитьбы; увядающая рок-звезда Дино ищет расположения своей дочери; а музыкальный продюсер Патриция борется с банкротством и ленивым мужем.",
+      "poster": "https://images.metahub.space/poster/small/tt34371249/img",
+      "backdrop": null,
+      "genres": [
+        "Комедия"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "runtime": null,
+      "imdb_id": "tt34371249",
+      "tmdb_id": null,
+      "imdb_rating": 5.0,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-29T07:22:32.726588+00:00",
+      "last_updated_at": "2026-12-29T07:22:44.507338+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "90a72dd07beff08a",
+          "movie_id": "tt34371249",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-29T02:07:52+00:00",
+          "detected_at": "2026-12-29T07:22:32.726588+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "IVI",
+          "raw_title": "Выходные на высоте / Cortina Express (2024) WEB-DLRip | D | IVI",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "IVI",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt38058097",
+      "title": "Club Kid",
+      "original_title": "Club Kid",
+      "year": 2026,
+      "overview": "Жизнь промоутера ночных клубов из Нью-Йорка, любящего веселиться, переворачивается с ног на голову, когда у него появляется 10-летний сын, о существовании которого он даже не подозревал.",
+      "poster": "https://images.metahub.space/poster/small/tt38058097/img",
+      "backdrop": null,
+      "genres": [
+        "Комедия",
+        "Драма"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt38058097",
+      "tmdb_id": null,
+      "imdb_rating": 8.0,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-29T07:22:32.726588+00:00",
+      "last_updated_at": "2026-12-29T07:22:41.835216+00:00",
+      "status": "ANNOUNCED",
+      "best_quality": "unknown",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "7746c1da1438ef2b",
+          "movie_id": "tt38058097",
+          "event_type": "RELEASE_DETECTED",
+          "source_name": "Cinemeta",
+          "source_release_date": null,
+          "detected_at": "2026-12-29T07:22:32.726588+00:00",
+          "quality": "unknown",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Club Kid (2026)",
+          "details": {
+            "title": "Club Kid",
+            "year": 2026,
+            "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+            "poster": "https://images.metahub.space/poster/small/tt38058097/img",
+            "genres": [
+              "Comedy",
+              "Drama"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "imdb_rating": 8.0,
+            "runtime": null
+          }
+        }
+      ]
+    }
+  ]
+}
