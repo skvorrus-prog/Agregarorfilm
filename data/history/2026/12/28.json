@@ -91,13 +91,13 @@
       "theatrical_release_date": null,
       "digital_release_date": null,
       "first_detected_at": "2026-12-28T22:41:18.273944+00:00",
-      "last_updated_at": "2026-12-29T17:23:29.968925+00:00",
+      "last_updated_at": "2026-12-30T21:42:14.005047+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
       "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
+      "has_hdr": true,
+      "has_ru_audio": true,
       "events": [
         {
           "id": "31c6758d7d053244",
@@ -175,6 +175,54 @@
             "audio": null,
             "language": null,
             "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "55afc3ebb33bb874",
+          "movie_id": "tt32558705",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-30T11:26:43+00:00",
+          "detected_at": "2026-12-30T21:42:01.925084+00:00",
+          "quality": "WEB-DL",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDRezka Studio",
+          "raw_title": "Голодные игры: Рассвет Жатвы / The Hunger Games: Sunrise on the Reaping (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDRezka Studio",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "b1d148929e1672bf",
+          "movie_id": "tt32558705",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-30T13:28:39+00:00",
+          "detected_at": "2026-12-30T21:42:01.925084+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "HDRezka Studio",
+          "raw_title": "Голодные игры: Рассвет жатвы / The Hunger Games: Sunrise on the Reaping (2026) WEB-DLRip-AVC от DoMiNo & селезень | D, P | HDRezka Studio",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "HDRezka Studio",
             "is_secondary_signal": true
           }
         }
