@@ -16,8 +16,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://skvorrus-prog.github.io/Agregarorfilm/movie/tt34966140.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://skvorrus-prog.github.io/Agregarorfilm/movie/tt46076940.html</loc>
     <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://skvorrus-prog.github.io/Agregarorfilm/movie/tt33044571.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -221,7 +233,7 @@
   </url>
   <url>
     <loc>https://skvorrus-prog.github.io/Agregarorfilm/movie/tt38973703.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -665,7 +677,7 @@
   </url>
   <url>
     <loc>https://skvorrus-prog.github.io/Agregarorfilm/movie/tt39219651.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2532,12 +2544,6 @@
   <url>
     <loc>https://skvorrus-prog.github.io/Agregarorfilm/movie/tt10712788.html</loc>
     <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://skvorrus-prog.github.io/Agregarorfilm/movie/tt34966140.html</loc>
-    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -1,7 +1,79 @@
 {
   "date": "2026-12-25",
-  "count": 10,
+  "count": 11,
   "movies": [
+    {
+      "id": "tt33044571",
+      "title": "ఆకాశం లో ఒక తార",
+      "original_title": "ఆకాశం లో ఒక తార",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+      "genres": [
+        "Драма",
+        "Мелодрама"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 159,
+      "imdb_id": "tt33044571",
+      "tmdb_id": 1322273,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.194,
+      "tmdb_vote_count": 18,
+      "popularity": 103.0187,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-20",
+      "digital_release_date": "2026-12-25",
+      "first_detected_at": "2026-12-31T06:47:31.851855+00:00",
+      "last_updated_at": "2026-12-31T06:47:38.714752+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "8b5dce390b2edf51",
+          "movie_id": "tt33044571",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-25",
+          "detected_at": "2026-12-31T06:47:31.851855+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "ఆకాశం లో ఒక తార",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+            "genres": [
+              "драма",
+              "мелодрама"
+            ],
+            "countries": [
+              "India"
+            ],
+            "runtime": 159,
+            "popularity": 103.0187,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.194,
+            "tmdb_vote_count": 18,
+            "theatrical_release_date": "2026-11-20",
+            "digital_release_date": "2026-12-25"
+          }
+        }
+      ]
+    },
     {
       "id": "tt28666886",
       "title": "వృషకర్మ",
@@ -120,9 +192,9 @@
       "tmdb_id": 1579433,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.1,
-      "tmdb_vote_count": 23,
-      "popularity": 58.1174,
+      "tmdb_rating": 6.885,
+      "tmdb_vote_count": 26,
+      "popularity": 57.5111,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-12-25",
@@ -292,7 +364,7 @@
       "imdb_vote_count": null,
       "tmdb_rating": 6.4,
       "tmdb_vote_count": 7,
-      "popularity": 12.7268,
+      "popularity": 12.4611,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-27",
       "digital_release_date": "2026-12-25",
