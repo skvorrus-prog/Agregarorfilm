@@ -35,7 +35,7 @@
       "theatrical_release_date": "2026-10-23",
       "digital_release_date": "2026-11-17",
       "first_detected_at": "2026-11-18T11:54:42.142174+00:00",
-      "last_updated_at": "2026-12-29T17:23:29.962263+00:00",
+      "last_updated_at": "2026-12-31T17:19:54.983349+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "REMUX",
       "best_resolution": "2160p",
@@ -232,6 +232,78 @@
             "audio": null,
             "language": null,
             "release_group": "TVShows",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "cba5085d55375ced",
+          "movie_id": "tt14129116",
+          "event_type": "BLURAY_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-31T10:13:38+00:00",
+          "detected_at": "2026-12-31T17:19:45.331664+00:00",
+          "quality": "BluRay",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "P",
+          "raw_title": "Талант к убийству / Последнее убийство мистера Рипли / A Talent for Murder (2026) BDRip-AVC | P",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "P",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "c514e6a4dc701a69",
+          "movie_id": "tt14129116",
+          "event_type": "BLURAY_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-31T10:54:11+00:00",
+          "detected_at": "2026-12-31T17:19:45.331664+00:00",
+          "quality": "BluRay",
+          "resolution": "720p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "P",
+          "raw_title": "Талант к убийству / Последнее убийство мистера Рипли / A Talent for Murder (2026) BDRip 720p | P",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "720p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "P",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "e665fc4b0ecbfaec",
+          "movie_id": "tt14129116",
+          "event_type": "BLURAY_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-31T11:38:10+00:00",
+          "detected_at": "2026-12-31T17:19:45.331664+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "P",
+          "raw_title": "Талант к убийству / Последнее убийство мистера Рипли / A Talent for Murder (2026) BDRip 1080p | P",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "P",
             "is_secondary_signal": true
           }
         }
