@@ -2,8 +2,8 @@
   "total_releases": 773,
   "web_dl_count": 565,
   "bluray_count": 173,
-  "four_k_count": 115,
-  "hdr_count": 146,
+  "four_k_count": 116,
+  "hdr_count": 147,
   "ru_audio_count": 359,
   "avg_rating": 6.43,
   "rated_movies_count": 706,
@@ -34,8 +34,8 @@
   },
   "by_resolution": {
     "unknown": 313,
-    "1080p": 293,
-    "2160p": 115,
+    "1080p": 292,
+    "2160p": 116,
     "720p": 52
   },
   "by_genre": {
