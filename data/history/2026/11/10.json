@@ -94,7 +94,7 @@
       "theatrical_release_date": "2026-10-07",
       "digital_release_date": "2026-11-10",
       "first_detected_at": "2026-11-10T07:28:33.749122+00:00",
-      "last_updated_at": "2027-01-01T17:35:04.438316+00:00",
+      "last_updated_at": "2027-01-01T23:50:28.909890+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "2160p",
@@ -781,6 +781,30 @@
             "audio": null,
             "language": "RU",
             "release_group": "D",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "5af723a36ea23043",
+          "movie_id": "tt36586020",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2027-01-01T20:32:13+00:00",
+          "detected_at": "2027-01-01T23:50:21.818493+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Чужая мама / Other Mommy (2026) BDRip 1080p | D, P | Продубляж, HDRezka Studio, TVShows, LeDoyen",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
             "is_secondary_signal": true
           }
         }

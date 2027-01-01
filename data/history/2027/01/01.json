@@ -1,0 +1,130 @@
+{
+  "date": "2027-01-01",
+  "count": 2,
+  "movies": [
+    {
+      "id": "tt51012870",
+      "title": "Транс-чудаки",
+      "original_title": "Tranny Jackass",
+      "year": 2026,
+      "overview": "Группа друзей-трансгендеров участвует в некоторых фирменных выходках «Чудаков», подвергая свои тела серии физических трюков, шуток и розыгрышей.",
+      "poster": "https://images.metahub.space/poster/small/tt51012870/img",
+      "backdrop": null,
+      "genres": [
+        "Комедия",
+        "Документальный",
+        "Боевик"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt51012870",
+      "tmdb_id": null,
+      "imdb_rating": 7.7,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2027-01-01T23:50:21.818493+00:00",
+      "last_updated_at": "2027-01-01T23:50:32.489149+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "d9183bf8b4df6baa",
+          "movie_id": "tt51012870",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2027-01-01T17:34:35+00:00",
+          "detected_at": "2027-01-01T23:50:21.818493+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Транс-чудаки / Tranny Jackass (2026) WEB-DL 1080p | SUB",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt21357150",
+      "title": "Мстители: Доктор Дум",
+      "original_title": "Avengers: Doomsday",
+      "year": 2026,
+      "overview": "«Мсти́тели: До́ктор Дум» — американский художественный фильм, основанный на комиксах Marvel о приключениях команды супергероев Мстителей. Кинокомикс является сиквелом «Мстителей: Финал», 39-й по счёту кинокартиной в медиафраншизе «Киновселенная Marvel» (КВМ) и третьей в Шестой фазе. Режиссёрами выступили Энтони и Джо Руссо, сценаристами — Майкл Уолдрон и Стивен Макфили. По сюжету Мстители, вакандцы, Фантастическая четвёрка, Новые Мстители и Люди Икс объединяются в борьбе против Доктора Дума. Последний фильм с участием британского актёра Патрика Стюарта, скончавшегося 28 октября 2026 года.",
+      "poster": "https://images.metahub.space/poster/small/tt21357150/img",
+      "backdrop": null,
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Фантастика"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt21357150",
+      "tmdb_id": null,
+      "imdb_rating": 6.9,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2027-01-01T23:50:21.818493+00:00",
+      "last_updated_at": "2027-01-01T23:50:29.611609+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "24bf31874384ffcb",
+          "movie_id": "tt21357150",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2027-01-01T20:01:18+00:00",
+          "detected_at": "2027-01-01T23:50:21.818493+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Мстители: Доктор Дум / Avengers: Doomsday (2026) WEBRip 1080p | SUB",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    }
+  ]
+}
