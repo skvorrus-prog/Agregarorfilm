@@ -3,74 +3,13 @@
   "count": 3,
   "movies": [
     {
-      "id": "tt30582271",
-      "title": "Любовь убивает",
-      "original_title": "Love Kills",
-      "year": 2025,
-      "overview": "В центре Сан-Паулу, полностью опустошенном крэком, Хелена, молодая чернокожая вампирша, бродит по грязному кафе, пытаясь очаровать Маркоса, наивного официанта. По мере того как она начинает узнавать его секреты и тонкости жизни в мегаполисе, девушка оказывается втянутой в опасный мир интриг бессмертных, которые ставят под угрозу ее собственную смертность.",
-      "poster": "https://images.metahub.space/poster/small/tt30582271/img",
-      "backdrop": null,
-      "genres": [
-        "Ужасы",
-        "Мелодрама"
-      ],
-      "countries": [
-        "Brazil"
-      ],
-      "runtime": null,
-      "imdb_id": "tt30582271",
-      "tmdb_id": null,
-      "imdb_rating": 4.5,
-      "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
-      "theatrical_release_date": null,
-      "digital_release_date": null,
-      "first_detected_at": "2026-12-28T22:41:18.273944+00:00",
-      "last_updated_at": "2026-12-28T22:41:30.578648+00:00",
-      "status": "WEB_RELEASE",
-      "best_quality": "WEBRip",
-      "best_resolution": "1080p",
-      "has_4k": false,
-      "has_hdr": false,
-      "has_ru_audio": false,
-      "events": [
-        {
-          "id": "e3bf9bea6e13c77e",
-          "movie_id": "tt30582271",
-          "event_type": "WEB_DL_DETECTED",
-          "source_name": "ReleaseRSS",
-          "source_release_date": "2026-12-28T19:01:30+00:00",
-          "detected_at": "2026-12-28T22:41:18.273944+00:00",
-          "quality": "WEBRip",
-          "resolution": "1080p",
-          "hdr": null,
-          "audio": null,
-          "language": null,
-          "release_group": "SUB",
-          "raw_title": "Любовь убивает / Love Kills (2025) WEBRip 1080p | SUB",
-          "details": {
-            "quality": "WEBRip",
-            "resolution": "1080p",
-            "hdr": null,
-            "audio": null,
-            "language": null,
-            "release_group": "SUB",
-            "is_secondary_signal": true
-          }
-        }
-      ]
-    },
-    {
       "id": "tt32558705",
       "title": "The Hunger Games: Sunrise on the Reaping",
       "original_title": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
       "overview": "Вернитесь в мир Панема за 24 года до событий «Голодных игр», начиная с утра жеребьевки 50-х Голодных игр, также известных как Вторая квартская бойня.",
       "poster": "https://images.metahub.space/poster/small/tt32558705/img",
-      "backdrop": null,
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "genres": [
         "Боевик",
         "Приключения",
@@ -79,19 +18,19 @@
       "countries": [
         "United States"
       ],
-      "runtime": null,
+      "runtime": 158,
       "imdb_id": "tt32558705",
-      "tmdb_id": null,
+      "tmdb_id": 1300968,
       "imdb_rating": 7.6,
       "imdb_vote_count": null,
-      "tmdb_rating": null,
-      "tmdb_vote_count": null,
-      "popularity": null,
-      "popularity_source": null,
+      "tmdb_rating": 7.6,
+      "tmdb_vote_count": 1003,
+      "popularity": 273.0866,
+      "popularity_source": "TMDB",
       "theatrical_release_date": null,
-      "digital_release_date": null,
+      "digital_release_date": "2026-12-28",
       "first_detected_at": "2026-12-28T22:41:18.273944+00:00",
-      "last_updated_at": "2026-12-31T23:42:42.155186+00:00",
+      "last_updated_at": "2027-01-01T07:13:05.389492+00:00",
       "status": "WEB_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "1080p",
@@ -99,6 +38,43 @@
       "has_hdr": true,
       "has_ru_audio": true,
       "events": [
+        {
+          "id": "82af1382fe32b58a",
+          "movie_id": "tt32558705",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-28",
+          "detected_at": "2027-01-01T07:12:58.160588+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Голодные игры: Рассвет жатвы",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Молодой Хеймитч Эбернети из 12-го дистрикта участвует в легендарных 50-х Голодных играх. Но шансов уцелеть у него немного — в последний раз трибут из его района побеждал на играх сорок лет назад.",
+            "poster": "https://image.tmdb.org/t/p/w500/tD4kBIthK1NFxesGT5Pj42fM5u5.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+            "genres": [
+              "фантастика",
+              "боевик",
+              "приключения"
+            ],
+            "countries": [
+              "United States",
+              "Germany"
+            ],
+            "runtime": 158,
+            "popularity": 273.0866,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.6,
+            "tmdb_vote_count": 1003,
+            "theatrical_release_date": "2026-11-18",
+            "digital_release_date": "2026-12-28"
+          }
+        },
         {
           "id": "31c6758d7d053244",
           "movie_id": "tt32558705",
@@ -271,6 +247,67 @@
             "audio": null,
             "language": "RU",
             "release_group": "HDRezka Studio",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tt30582271",
+      "title": "Любовь убивает",
+      "original_title": "Love Kills",
+      "year": 2025,
+      "overview": "В центре Сан-Паулу, полностью опустошенном крэком, Хелена, молодая чернокожая вампирша, бродит по грязному кафе, пытаясь очаровать Маркоса, наивного официанта. По мере того как она начинает узнавать его секреты и тонкости жизни в мегаполисе, девушка оказывается втянутой в опасный мир интриг бессмертных, которые ставят под угрозу ее собственную смертность.",
+      "poster": "https://images.metahub.space/poster/small/tt30582271/img",
+      "backdrop": null,
+      "genres": [
+        "Ужасы",
+        "Мелодрама"
+      ],
+      "countries": [
+        "Brazil"
+      ],
+      "runtime": null,
+      "imdb_id": "tt30582271",
+      "tmdb_id": null,
+      "imdb_rating": 4.5,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2026-12-28T22:41:18.273944+00:00",
+      "last_updated_at": "2026-12-28T22:41:30.578648+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEBRip",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "e3bf9bea6e13c77e",
+          "movie_id": "tt30582271",
+          "event_type": "WEB_DL_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2026-12-28T19:01:30+00:00",
+          "detected_at": "2026-12-28T22:41:18.273944+00:00",
+          "quality": "WEBRip",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "SUB",
+          "raw_title": "Любовь убивает / Love Kills (2025) WEBRip 1080p | SUB",
+          "details": {
+            "quality": "WEBRip",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": null,
+            "release_group": "SUB",
             "is_secondary_signal": true
           }
         }
