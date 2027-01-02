@@ -1,7 +1,81 @@
 {
   "date": "2026-11-26",
-  "count": 10,
+  "count": 11,
   "movies": [
+    {
+      "id": "tt50017070",
+      "title": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
+      "original_title": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
+      "year": 2026,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hu0kzpG1FqFqJJquU8QSu49JQHx.jpg",
+      "genres": [
+        "Музыка",
+        "Мелодрама",
+        "Комедия"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "runtime": 122,
+      "imdb_id": "tt50017070",
+      "tmdb_id": 1748001,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 6.7,
+      "tmdb_vote_count": 6,
+      "popularity": 2.348,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-26",
+      "digital_release_date": "2026-11-26",
+      "first_detected_at": "2027-01-02T06:43:47.645584+00:00",
+      "last_updated_at": "2027-01-02T06:43:54.748319+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "49313ca5f1c6837c",
+          "movie_id": "tt50017070",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-11-26",
+          "detected_at": "2027-01-02T06:43:47.645584+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": "Stage",
+          "raw_title": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "",
+            "poster": "https://image.tmdb.org/t/p/w500/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/hu0kzpG1FqFqJJquU8QSu49JQHx.jpg",
+            "genres": [
+              "музыка",
+              "мелодрама",
+              "комедия"
+            ],
+            "countries": [
+              "United Kingdom"
+            ],
+            "runtime": 122,
+            "popularity": 2.348,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.7,
+            "tmdb_vote_count": 6,
+            "theatrical_release_date": "2026-11-26",
+            "digital_release_date": "2026-11-26"
+          }
+        }
+      ]
+    },
     {
       "id": "tt28769441",
       "title": "The Pond",
@@ -164,7 +238,7 @@
       "imdb_vote_count": null,
       "tmdb_rating": 6.5,
       "tmdb_vote_count": 15,
-      "popularity": 8.3324,
+      "popularity": 8.7135,
       "popularity_source": "TMDB",
       "theatrical_release_date": "2026-11-26",
       "digital_release_date": "2026-11-26",

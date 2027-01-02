@@ -1,7 +1,79 @@
 {
   "date": "2026-12-22",
-  "count": 2,
+  "count": 3,
   "movies": [
+    {
+      "id": "tt31179962",
+      "title": "Джимми",
+      "original_title": "Jimmy",
+      "year": 2026,
+      "overview": "1941 год. Актёр Джеймс Стюарт - лауреат «Оскара» за лучшую мужскую роль - находится на пике славы, но сталкивается с внутренними противоречиями: он задаётся вопросом, чего стоит реальный героизм. После начала войны Джимми становится одним из первых актёров, кто отправляется на фронт. Несмотря на то что знакомые пытаются его отговорить, а чиновники хотят лишь использовать его образ и известность для пропаганды и привлечения добровольцев, Стюарт решает стать настоящим боевым пилотом.",
+      "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7Y3eizu3cv21fI7B7barz2x1L5g.jpg",
+      "genres": [
+        "Драма",
+        "История"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "runtime": 120,
+      "imdb_id": "tt31179962",
+      "tmdb_id": 1241478,
+      "imdb_rating": null,
+      "imdb_vote_count": null,
+      "tmdb_rating": 8.5,
+      "tmdb_vote_count": 16,
+      "popularity": 9.0588,
+      "popularity_source": "TMDB",
+      "theatrical_release_date": "2026-11-06",
+      "digital_release_date": "2026-12-22",
+      "first_detected_at": "2027-01-02T06:43:47.645584+00:00",
+      "last_updated_at": "2027-01-02T06:43:54.954213+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "unknown",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": false,
+      "events": [
+        {
+          "id": "0529349f0869787b",
+          "movie_id": "tt31179962",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-22",
+          "detected_at": "2027-01-02T06:43:47.645584+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Джимми",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "1941 год. Актёр Джеймс Стюарт - лауреат «Оскара» за лучшую мужскую роль - находится на пике славы, но сталкивается с внутренними противоречиями: он задаётся вопросом, чего стоит реальный героизм. После начала войны Джимми становится одним из первых актёров, кто отправляется на фронт. Несмотря на то что знакомые пытаются его отговорить, а чиновники хотят лишь использовать его образ и известность для пропаганды и привлечения добровольцев, Стюарт решает стать настоящим боевым пилотом.",
+            "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/7Y3eizu3cv21fI7B7barz2x1L5g.jpg",
+            "genres": [
+              "драма",
+              "история"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 120,
+            "popularity": 9.0588,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 8.5,
+            "tmdb_vote_count": 16,
+            "theatrical_release_date": "2026-11-06",
+            "digital_release_date": "2026-12-22"
+          }
+        }
+      ]
+    },
     {
       "id": "tt32634611",
       "title": "Круг",

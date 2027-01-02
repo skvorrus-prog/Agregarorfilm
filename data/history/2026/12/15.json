@@ -339,14 +339,14 @@
       "tmdb_id": 1381273,
       "imdb_rating": 6.7,
       "imdb_vote_count": null,
-      "tmdb_rating": 7.1,
-      "tmdb_vote_count": 158,
-      "popularity": 70.9755,
+      "tmdb_rating": 7.031,
+      "tmdb_vote_count": 241,
+      "popularity": 28.2975,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-12-15",
       "first_detected_at": "2026-12-16T19:30:29.784310+00:00",
-      "last_updated_at": "2026-12-24T18:55:19.353452+00:00",
+      "last_updated_at": "2027-01-02T06:43:54.805337+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -545,6 +545,48 @@
             ],
             "imdb_rating": 6.9,
             "runtime": null
+          }
+        },
+        {
+          "id": "96e055d3b05aadbc",
+          "movie_id": "m_2a03a3bd42a2",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-22",
+          "detected_at": "2027-01-02T06:43:47.645584+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Бумажный тигр",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Нью-Йорк, 1986 год. Бывший коп Гарри и его брат, инженер Айзек, изо всех сил стремятся преуспеть в жизни и в итоге случайно оказываются втянуты в рискованную схему. Пытаясь проложить себе путь через опасный мир коррупции и насилия, братья вскоре попадают в поле зрения жестокой русской мафии, из-за чего их крепкая связь начинает рушиться, а предательство становится не таким уж немыслимым.",
+            "poster": "https://image.tmdb.org/t/p/w500/aPcKpUolnr296qpEqCZhHXqq7BB.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+            "genres": [
+              "криминал",
+              "драма",
+              "триллер"
+            ],
+            "countries": [
+              "United States",
+              "Brazil",
+              "Italy",
+              "France",
+              "Cyprus",
+              "United Kingdom",
+              "Qatar"
+            ],
+            "runtime": 115,
+            "popularity": 28.2975,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 7.031,
+            "tmdb_vote_count": 241,
+            "theatrical_release_date": "2026-11-13",
+            "digital_release_date": "2026-12-22"
           }
         },
         {

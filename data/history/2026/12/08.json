@@ -318,14 +318,14 @@
       "tmdb_id": 1437511,
       "imdb_rating": null,
       "imdb_vote_count": null,
-      "tmdb_rating": 6.602,
-      "tmdb_vote_count": 201,
-      "popularity": 123.3761,
+      "tmdb_rating": 6.657,
+      "tmdb_vote_count": 340,
+      "popularity": 20.0583,
       "popularity_source": "TMDB",
       "theatrical_release_date": null,
       "digital_release_date": "2026-12-08",
       "first_detected_at": "2026-12-08T18:45:17.050622+00:00",
-      "last_updated_at": "2026-12-15T15:29:01.938624+00:00",
+      "last_updated_at": "2027-01-02T06:43:54.811395+00:00",
       "status": "UHD_RELEASE",
       "best_quality": "WEB-DL",
       "best_resolution": "2160p",
@@ -566,6 +566,42 @@
             ],
             "imdb_rating": null,
             "runtime": null
+          }
+        },
+        {
+          "id": "54d883274ca01991",
+          "movie_id": "m_25ce2eb718e1",
+          "event_type": "DIGITAL_PREMIERE",
+          "source_name": "TMDB",
+          "source_release_date": "2026-12-27",
+          "detected_at": "2027-01-02T06:43:47.645584+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": null,
+          "release_group": null,
+          "raw_title": "Как ограбить банк",
+          "details": {
+            "quality": "WEB-DL",
+            "overview": "Райан и его команда грабителей банков становятся настоящими интернет-знаменитостями, снимая свои дерзкие ограбления и публикуя видеоролики в социальных сетях. Они не просто присваивают деньги, но и стремятся разоблачить несправедливость финансовой системы, делясь частью добычи с нуждающимися. Однако растущая популярность привлекает внимание опытного агента ФБР Джона Веста, который вместе с талантливой хакером Рейган Гарднер начинает расследование, пытаясь установить личности преступников и предугадать их следующие шаги. Пока преследователи постепенно приближаются к банде, Райан и его сообщники готовят самое масштабное ограбление в своей жизни, ставя на кон собственную свободу, отношения и всё, во что верят.",
+            "poster": "https://image.tmdb.org/t/p/w500/bROcFOiRQBKZ6JeVmg2q4nMTxkW.jpg",
+            "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+            "genres": [
+              "боевик",
+              "криминал",
+              "триллер"
+            ],
+            "countries": [
+              "United States"
+            ],
+            "runtime": 122,
+            "popularity": 20.0583,
+            "popularity_source": "TMDB",
+            "tmdb_rating": 6.657,
+            "tmdb_vote_count": 340,
+            "theatrical_release_date": "2026-11-10",
+            "digital_release_date": "2026-12-27"
           }
         }
       ]
