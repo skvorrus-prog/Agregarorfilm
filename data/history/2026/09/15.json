@@ -370,7 +370,7 @@
       "theatrical_release_date": null,
       "digital_release_date": "2026-09-15",
       "first_detected_at": "2026-09-30T12:13:51.123441+00:00",
-      "last_updated_at": "2026-11-03T19:35:38.829959+00:00",
+      "last_updated_at": "2027-01-02T16:24:56.564507+00:00",
       "status": "BLURAY_RELEASE",
       "best_quality": "BluRay",
       "best_resolution": "1080p",
@@ -490,6 +490,30 @@
             "audio": null,
             "language": "RU",
             "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "f9af0e7cfcdff8a0",
+          "movie_id": "tt27706593",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2027-01-02T10:49:47+00:00",
+          "detected_at": "2027-01-02T16:24:48.946253+00:00",
+          "quality": "BluRay",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "CPI Films",
+          "raw_title": "Гнев улья / The Rivals of Amziah King (2025) BDRip 1080p от EniaHD | D | CPI Films",
+          "details": {
+            "quality": "BluRay",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "CPI Films",
             "is_secondary_signal": true
           }
         }

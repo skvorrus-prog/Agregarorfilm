@@ -1,0 +1,138 @@
+{
+  "date": "2027-01-02",
+  "count": 1,
+  "movies": [
+    {
+      "id": "tt42643242",
+      "title": "Инфлюенсер",
+      "original_title": "The Influencer Project",
+      "year": 2026,
+      "overview": "Инфлюэ́нсер, также инфлюе́нсер — человек, мнение которого является важным для большого числа людей, «лидер мнений»; лицо, которое может влиять на мнение многих; обычно это знаменитость, эксперт в своей области, в социальных сетях — пользователь (блогер), имеющий обширную и лояльную аудиторию. Процесс создания дискуссии, управления её структурой и динамикой со стороны инфлюэнсера иногда называют инфлюэ́нсингом.",
+      "poster": "https://images.metahub.space/poster/small/tt42643242/img",
+      "backdrop": null,
+      "genres": [
+        "Ужасы"
+      ],
+      "countries": [
+        "Denmark, United States"
+      ],
+      "runtime": null,
+      "imdb_id": "tt42643242",
+      "tmdb_id": null,
+      "imdb_rating": 4.5,
+      "imdb_vote_count": null,
+      "tmdb_rating": null,
+      "tmdb_vote_count": null,
+      "popularity": null,
+      "popularity_source": null,
+      "theatrical_release_date": null,
+      "digital_release_date": null,
+      "first_detected_at": "2027-01-02T16:24:48.946253+00:00",
+      "last_updated_at": "2027-01-02T16:24:56.607240+00:00",
+      "status": "WEB_RELEASE",
+      "best_quality": "WEB-DL",
+      "best_resolution": "1080p",
+      "has_4k": false,
+      "has_hdr": false,
+      "has_ru_audio": true,
+      "events": [
+        {
+          "id": "1cba85cc2c56fc99",
+          "movie_id": "tt42643242",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2027-01-02T09:58:25+00:00",
+          "detected_at": "2027-01-02T16:24:48.946253+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Инфлюенсер / The Influencer Project (2026) WEB-DL 1080p от ELEKTRI4KA | D | Paragraph Media | Локализованная версия",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "3a0a3dd31b2d92b5",
+          "movie_id": "tt42643242",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2027-01-02T10:16:43+00:00",
+          "detected_at": "2027-01-02T16:24:48.946253+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": null,
+          "raw_title": "Инфлюенсер / The Influencer Project (2026) WEB-DLRip от ELEKTRI4KA | D | Paragraph Media | Локализованная версия",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": null,
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "96e2e2072ff34180",
+          "movie_id": "tt42643242",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2027-01-02T11:16:21+00:00",
+          "detected_at": "2027-01-02T16:24:48.946253+00:00",
+          "quality": "WEB-DL",
+          "resolution": "1080p",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Paragraph Media",
+          "raw_title": "Инфлюенсер / The Influencer Project (2026) WEB-DL 1080p от селезень | D | Paragraph Media",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "1080p",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Paragraph Media",
+            "is_secondary_signal": true
+          }
+        },
+        {
+          "id": "d9fcd7a56f173dba",
+          "movie_id": "tt42643242",
+          "event_type": "RU_AUDIO_DETECTED",
+          "source_name": "ReleaseRSS",
+          "source_release_date": "2027-01-02T12:23:05+00:00",
+          "detected_at": "2027-01-02T16:24:48.946253+00:00",
+          "quality": "WEB-DL",
+          "resolution": "unknown",
+          "hdr": null,
+          "audio": null,
+          "language": "RU",
+          "release_group": "Paragraph Media",
+          "raw_title": "Инфлюенсер / The Influencer Project (2026) WEB-DLRip-AVC от DoMiNo & селезень | D | Paragraph Media",
+          "details": {
+            "quality": "WEB-DL",
+            "resolution": "unknown",
+            "hdr": null,
+            "audio": null,
+            "language": "RU",
+            "release_group": "Paragraph Media",
+            "is_secondary_signal": true
+          }
+        }
+      ]
+    }
+  ]
+}
